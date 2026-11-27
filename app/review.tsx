@@ -1,110 +1,158 @@
 import { MaterialCommunityIcons } from '@expo/vector-icons';
 import * as Haptics from 'expo-haptics';
 import { useRouter } from 'expo-router';
-import React, { forwardRef, useEffect, useImperativeHandle, useRef, useState } from 'react';
-import { Dimensions, Platform, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
-// @ts-ignore
-import Swiper from 'react-native-deck-swiper';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
+import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-const { width, height } = Dimensions.get('window');
+import { FlashcardItem } from '../components/FlashcardItem';
+import { SwipeCardDeck, SwipeCardDeckHandle } from '../components/SwipeCardDeck';
+import { Word, useVocabularyStore } from '../store/useVocabularyStore';
+import { stopSpeech } from '../utils/speech';
+import { toEnUpper } from '../utils/text';
+import { getHardWordsSorted } from '../utils/wordHelper';
 
-import { useVocabularyStore, Word } from '../store/useVocabularyStore';
-import { getWordsByIds } from '../utils/wordHelper';
-
-// Kart bileşeni (flashcards ile aynı tasarım, tap-to-flip)
-const CardItem = forwardRef(({ card }: { card: Word }, ref) => {
-  const [flipped, setFlipped] = useState(false);
-
-  useImperativeHandle(ref, () => ({
-    flip: () => {
-      Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
-      setFlipped(prev => !prev);
-    }
-  }));
-
-  useEffect(() => { setFlipped(false); }, [card.id]);
-
-  return (
-    <View style={styles.cardWrapper}>
-      <View style={[styles.card, flipped ? styles.cardBack : styles.cardFront]}>
-        {!flipped ? (
-          <>
-            <Text style={styles.wordTitle}>{card.word}</Text>
-            <Text style={styles.label}>EXAMPLE SENTENCE</Text>
-            <Text style={styles.sentenceText}>"{card.sentence}"</Text>
-            <View style={styles.grammarTag}>
-              <Text style={styles.grammarHeader}>TAP TO FLIP</Text>
-            </View>
-          </>
-        ) : (
-          <>
-            <Text style={styles.translationText}>{card.translation}</Text>
-            <Text style={styles.meaningText}>{card.meanings[0]}</Text>
-            {(card.synonyms?.length > 0 || card.opposites?.length > 0) && (
-              <View style={styles.infoBox}>
-                {card.synonyms?.length > 0 && (
-                  <>
-                    <Text style={styles.infoLabel}>SYNONYMS</Text>
-                    <Text style={styles.infoValue}>{card.synonyms.join(', ')}</Text>
-                  </>
-                )}
-                {card.synonyms?.length > 0 && card.opposites?.length > 0 && <View style={styles.line} />}
-                {card.opposites?.length > 0 && (
-                  <>
-                    <Text style={styles.infoLabel}>OPPOSITES</Text>
-                    <Text style={styles.infoValue}>{card.opposites.join(', ')}</Text>
-                  </>
-                )}
-              </View>
-            )}
-          </>
-        )}
-      </View>
-    </View>
-  );
-});
+interface ReviewUndoEntry {
+  cardIndex: number;
+  cardId: string;
+  direction: -1 | 1;
+  prevFailCount: number | undefined;
+}
 
 export default function ReviewScreen() {
   const router = useRouter();
-  const failedWords = useVocabularyStore(state => state.failedWords);
-  const removeFailedWord = useVocabularyStore(state => state.removeFailedWord);
+  const insets = useSafeAreaInsets();
 
-  // Ekran açıldığındaki zor kelime listesini sabitle (review sırasında değişmesin)
-  const [deck] = useState<Word[]>(() => getWordsByIds(Object.keys(failedWords)));
+  const failedWords = useVocabularyStore((state) => state.failedWords);
+  const removeFailedWord = useVocabularyStore((state) => state.removeFailedWord);
+  const addFailedWord = useVocabularyStore((state) => state.addFailedWord);
+  const restoreFailedWordCount = useVocabularyStore((state) => state.restoreFailedWordCount);
+
+  // En çok hata yapılan kelimeleri en üstte sırala (Smart Spaced-Review Sorting)
+  const [failSnapshot, setFailSnapshot] = useState<Record<string, number>>(() => ({
+    ...failedWords,
+  }));
+  const [deck, setDeck] = useState<Word[]>(() => getHardWordsSorted(failedWords));
+  const [roundCounter, setRoundCounter] = useState(0);
+  const [reviewedCount, setReviewedCount] = useState(0);
+  const [masteredCount, setMasteredCount] = useState(0);
+  const [canUndo, setCanUndo] = useState(false);
   const [done, setDone] = useState(false);
-  const cardRefs = useRef<Record<string, any>>({});
 
-  const handleSwipeRight = (cardIndex: number) => {
-    // Doğru bilindi → zor kelimeler listesinden çıkar
-    Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success);
-    const card = deck[cardIndex];
-    if (card) removeFailedWord(card.id);
-  };
+  const deckRef = useRef<SwipeCardDeckHandle>(null);
+  const undoStackRef = useRef<ReviewUndoEntry[]>([]);
+  const isClosingRef = useRef(false);
 
-  const handleSwipeLeft = () => {
-    // Hâlâ zor → listede kalsın (bir şey yapma)
+  useEffect(() => {
+    return () => {
+      stopSpeech();
+    };
+  }, []);
+
+  const handleSwipeRight = useCallback(
+    (card: Word, index: number) => {
+      stopSpeech();
+      Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success);
+      const prevFailCount = useVocabularyStore.getState().failedWords[card.id];
+      removeFailedWord(card.id);
+
+      undoStackRef.current.push({
+        cardIndex: index,
+        cardId: card.id,
+        direction: 1,
+        prevFailCount,
+      });
+      setCanUndo(true);
+      setMasteredCount((c) => c + 1);
+      setReviewedCount((c) => c + 1);
+    },
+    [removeFailedWord]
+  );
+
+  const handleSwipeLeft = useCallback(
+    (card: Word, index: number) => {
+      stopSpeech();
+      Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
+      const prevFailCount = useVocabularyStore.getState().failedWords[card.id];
+      addFailedWord(card.id);
+
+      undoStackRef.current.push({
+        cardIndex: index,
+        cardId: card.id,
+        direction: -1,
+        prevFailCount,
+      });
+      setCanUndo(true);
+      setReviewedCount((c) => c + 1);
+    },
+    [addFailedWord]
+  );
+
+  const handleUndo = () => {
+    if (undoStackRef.current.length === 0) return;
+    const last = undoStackRef.current[undoStackRef.current.length - 1];
+    const ok = deckRef.current?.undoToCard(last.cardIndex, last.direction);
+    if (!ok) return;
+
+    stopSpeech();
     Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
-  };
+    undoStackRef.current.pop();
+    setCanUndo(undoStackRef.current.length > 0);
 
-  const handleTapCard = (cardIndex: number) => {
-    const card = deck[cardIndex];
-    if (card && cardRefs.current[card.id]) cardRefs.current[card.id].flip();
+    restoreFailedWordCount(last.cardId, last.prevFailCount);
+    if (last.direction === 1) {
+      setMasteredCount((c) => Math.max(0, c - 1));
+    }
+    setReviewedCount((c) => Math.max(0, c - 1));
   };
 
   const handleFinish = () => {
+    if (isClosingRef.current) return;
+    isClosingRef.current = true;
+    stopSpeech();
     Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium);
     router.back();
   };
 
-  // Hiç zor kelime yoksa
+  const handlePracticeRemaining = () => {
+    const latestFailed = useVocabularyStore.getState().failedWords;
+    const nextWords = getHardWordsSorted(latestFailed);
+    if (nextWords.length === 0) {
+      handleFinish();
+      return;
+    }
+    Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
+    undoStackRef.current = [];
+    setCanUndo(false);
+    setFailSnapshot({ ...latestFailed });
+    setDeck(nextWords);
+    setReviewedCount(0);
+    setMasteredCount(0);
+    setDone(false);
+    setRoundCounter((prev) => prev + 1);
+  };
+
+  const remainingHardCount = Object.keys(failedWords).length;
+  const progressPct = deck.length > 0 ? Math.min(100, Math.round((reviewedCount / deck.length) * 100)) : 0;
+
   if (deck.length === 0) {
     return (
-      <View style={styles.emptyContainer}>
-        <MaterialCommunityIcons name="check-circle-outline" size={80} color="#4CAF50" />
+      <View
+        style={[
+          styles.emptyContainer,
+          {
+            paddingTop: Math.max(insets.top, 20) + 20,
+            paddingBottom: Math.max(insets.bottom, 20) + 20,
+          },
+        ]}
+      >
+        <MaterialCommunityIcons name="check-circle-outline" size={84} color="#4CAF50" />
         <Text style={styles.emptyTitle}>No words to review!</Text>
-        <Text style={styles.emptySub}>Words you swipe "Again" will appear here for practice.</Text>
+        <Text style={styles.emptySub}>
+          Words you mark as &quot;Don&apos;t Know&quot; during study sessions will appear here, prioritized by difficulty.
+        </Text>
         <TouchableOpacity style={styles.finishBtn} onPress={handleFinish}>
-          <Text style={styles.finishBtnText}>BACK</Text>
+          <Text style={styles.finishBtnText}>{toEnUpper('Back')}</Text>
         </TouchableOpacity>
       </View>
     );
@@ -112,49 +160,122 @@ export default function ReviewScreen() {
 
   return (
     <View style={styles.container}>
-      <View style={styles.header}>
-        <TouchableOpacity onPress={handleFinish}>
-          <MaterialCommunityIcons name="close" size={30} color="#FFF" />
+      {/* Üst Header */}
+      <View style={[styles.header, { paddingTop: Math.max(insets.top, 16) + 8 }]}>
+        <TouchableOpacity
+          onPress={handleFinish}
+          style={styles.closeBtn}
+          hitSlop={{ top: 10, bottom: 10, left: 10, right: 10 }}
+        >
+          <MaterialCommunityIcons name="close" size={28} color="#FFF" />
         </TouchableOpacity>
-        <Text style={styles.headerTitle}>Review · Hard Words</Text>
-        <View style={{ width: 30 }} />
+
+        <View style={styles.headerCenter}>
+          <Text style={styles.headerTitle}>Review · Hard Words</Text>
+          {!done && (
+            <Text style={styles.headerSub}>
+              Priority Order  ·  {Math.min(reviewedCount + 1, deck.length)} / {deck.length}
+            </Text>
+          )}
+        </View>
+
+        <View style={{ width: 38 }} />
       </View>
 
       {!done ? (
-        <Swiper
-          cards={deck}
-          containerStyle={styles.swiperContainer}
-          renderCard={(card: Word) => {
-            if (!card) return <View />;
-            return (
-              <CardItem
-                key={`review-${card.id}`}
-                card={card}
-                ref={(el) => { if (el) cardRefs.current[card.id] = el; }}
-              />
-            );
-          }}
-          onSwipedRight={handleSwipeRight}
-          onSwipedLeft={handleSwipeLeft}
-          onSwipedTop={handleSwipeRight}
-          onSwipedBottom={handleSwipeLeft}
-          onTapCard={handleTapCard}
-          onSwipedAll={() => setDone(true)}
-          overlayLabels={{
-            left: { title: 'STILL HARD', style: { label: styles.overlayLeft, wrapper: styles.overlayWrapperLeft } },
-            right: { title: 'GOT IT', style: { label: styles.overlayRight, wrapper: styles.overlayWrapperRight } },
-          }}
-          backgroundColor={'#000'}
-          stackSize={3}
-          cardVerticalMargin={25}
-        />
+        <>
+          <View style={styles.progressTrackWrap}>
+            <View style={styles.progressTrack}>
+              <View style={[styles.progressFill, { width: `${progressPct}%` }]} />
+            </View>
+          </View>
+
+          <View style={styles.deckWrapper}>
+            <SwipeCardDeck
+              ref={deckRef}
+              cards={deck}
+              deckKey={`review-deck-${roundCounter}`}
+              leftLabel={toEnUpper('Still Hard')}
+              rightLabel={toEnUpper('Got It')}
+              onSwipeLeft={handleSwipeLeft}
+              onSwipeRight={handleSwipeRight}
+              onSwipedAll={() => setDone(true)}
+              renderCard={(card, _idx, isTop) => (
+                <FlashcardItem
+                  card={card}
+                  isTopCard={isTop}
+                  missedCount={failSnapshot[card.id] || 1}
+                />
+              )}
+            />
+          </View>
+
+          <View style={[styles.footerArea, { paddingBottom: Math.max(insets.bottom, 16) + 8 }]}>
+            <View style={styles.actionRow}>
+              <TouchableOpacity
+                style={[styles.actionBtn, styles.actionBtnNo]}
+                activeOpacity={0.8}
+                onPress={() => deckRef.current?.swipeLeft()}
+              >
+                <MaterialCommunityIcons name="refresh" size={20} color="#F44336" />
+                <Text style={[styles.actionBtnText, { color: '#F44336' }]}>
+                  {toEnUpper('Still Hard')}
+                </Text>
+              </TouchableOpacity>
+
+              <TouchableOpacity
+                style={[styles.undoBtn, !canUndo && styles.undoBtnDisabled]}
+                disabled={!canUndo}
+                activeOpacity={0.75}
+                onPress={handleUndo}
+              >
+                <MaterialCommunityIcons
+                  name="undo-variant"
+                  size={22}
+                  color={canUndo ? '#FFD700' : '#444'}
+                />
+              </TouchableOpacity>
+
+              <TouchableOpacity
+                style={[styles.actionBtn, styles.actionBtnYes]}
+                activeOpacity={0.8}
+                onPress={() => deckRef.current?.swipeRight()}
+              >
+                <MaterialCommunityIcons name="check" size={20} color="#4CAF50" />
+                <Text style={[styles.actionBtnText, { color: '#4CAF50' }]}>
+                  {toEnUpper('Got It')}
+                </Text>
+              </TouchableOpacity>
+            </View>
+          </View>
+        </>
       ) : (
-        <View style={styles.emptyContainer}>
-          <MaterialCommunityIcons name="trophy-award" size={80} color="#FFD700" />
-          <Text style={styles.emptyTitle}>Review complete!</Text>
-          <Text style={styles.emptySub}>Great job practicing your hard words.</Text>
+        <View
+          style={[
+            styles.emptyContainer,
+            { paddingBottom: Math.max(insets.bottom, 24) + 20 },
+          ]}
+        >
+          <MaterialCommunityIcons name="trophy-award" size={84} color="#FFD700" />
+          <Text style={styles.emptyTitle}>Review Complete!</Text>
+          <Text style={styles.emptySub}>
+            You mastered {masteredCount} of {deck.length} reviewed words.
+            {remainingHardCount > 0
+              ? ` ${remainingHardCount} word${remainingHardCount === 1 ? '' : 's'} still left to practice.`
+              : ' Your hard words list is now completely clear!'}
+          </Text>
+
+          {remainingHardCount > 0 && (
+            <TouchableOpacity style={styles.retryBtn} onPress={handlePracticeRemaining}>
+              <MaterialCommunityIcons name="refresh" size={20} color="#FFD700" />
+              <Text style={styles.retryBtnText}>
+                {toEnUpper(`Practice Remaining (${remainingHardCount})`)}
+              </Text>
+            </TouchableOpacity>
+          )}
+
           <TouchableOpacity style={styles.finishBtn} onPress={handleFinish}>
-            <Text style={styles.finishBtnText}>DONE</Text>
+            <Text style={styles.finishBtnText}>{toEnUpper('Done')}</Text>
           </TouchableOpacity>
         </View>
       )}
@@ -163,48 +284,116 @@ export default function ReviewScreen() {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: '#000', paddingTop: 10 },
-  swiperContainer: {
-    position: 'absolute',
-    top: Platform.OS === 'ios' ? 130 : 120,
-    bottom: 0, left: 0, right: 0,
-    backgroundColor: 'transparent',
-  },
+  container: { flex: 1, backgroundColor: '#000' },
   header: {
-    flexDirection: 'row', justifyContent: 'space-between',
-    paddingHorizontal: 25, paddingTop: Platform.OS === 'ios' ? 60 : 50, paddingBottom: 18,
-    alignItems: 'center', zIndex: 10, minHeight: 110, backgroundColor: 'rgba(0,0,0,0.18)',
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    paddingHorizontal: 22,
+    paddingBottom: 10,
+    alignItems: 'center',
+    zIndex: 10,
   },
+  closeBtn: {
+    width: 38,
+    height: 38,
+    borderRadius: 19,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  headerCenter: { alignItems: 'center' },
   headerTitle: { color: '#FFF', fontSize: 16, fontWeight: 'bold' },
+  headerSub: { color: '#888', fontSize: 12, marginTop: 3 },
 
-  emptyContainer: { flex: 1, backgroundColor: '#000', justifyContent: 'center', alignItems: 'center', padding: 40 },
+  progressTrackWrap: {
+    paddingHorizontal: 24,
+    marginBottom: 4,
+  },
+  progressTrack: {
+    height: 5,
+    borderRadius: 3,
+    backgroundColor: '#1E1E1E',
+    overflow: 'hidden',
+  },
+  progressFill: {
+    height: '100%',
+    borderRadius: 3,
+    backgroundColor: '#FFD700',
+  },
+
+  deckWrapper: { flex: 1, marginVertical: 4 },
+
+  footerArea: {
+    paddingHorizontal: 20,
+    paddingTop: 10,
+  },
+  actionRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    gap: 10,
+  },
+  actionBtn: {
+    flex: 1,
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    paddingVertical: 15,
+    borderRadius: 30,
+    borderWidth: 2,
+  },
+  actionBtnNo: { borderColor: '#F44336', backgroundColor: '#240B0B' },
+  actionBtnYes: { borderColor: '#4CAF50', backgroundColor: '#0C1E0E' },
+  actionBtnText: { fontSize: 13, fontWeight: 'bold', marginLeft: 6 },
+
+  undoBtn: {
+    width: 48,
+    height: 48,
+    borderRadius: 24,
+    backgroundColor: '#1A1800',
+    borderWidth: 1.5,
+    borderColor: '#FFD700',
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  undoBtnDisabled: {
+    backgroundColor: '#111',
+    borderColor: '#252525',
+  },
+
+  emptyContainer: {
+    flex: 1,
+    backgroundColor: '#000',
+    justifyContent: 'center',
+    alignItems: 'center',
+    paddingHorizontal: 36,
+  },
   emptyTitle: { color: '#FFF', fontSize: 26, fontWeight: 'bold', marginTop: 20, textAlign: 'center' },
-  emptySub: { color: '#888', fontSize: 15, marginTop: 12, textAlign: 'center', lineHeight: 22 },
-
-  cardWrapper: { height: height * 0.68, justifyContent: 'center', alignItems: 'center' },
-  card: { width: width * 0.9, height: height * 0.62, borderRadius: 45, padding: 35, justifyContent: 'center' },
-  cardFront: { backgroundColor: '#0D0D0D', borderWidth: 1, borderColor: '#222' },
-  cardBack: { backgroundColor: '#030303', borderWidth: 2, borderColor: '#FFD700' },
-
-  wordTitle: { fontSize: 45, color: '#FFF', fontWeight: 'bold', textAlign: 'center' },
-  label: { color: '#444', fontSize: 11, marginTop: 40, fontWeight: 'bold' },
-  sentenceText: { color: '#DDD', fontSize: 21, fontStyle: 'italic', marginTop: 10 },
-  grammarTag: { marginTop: 40, backgroundColor: '#151515', padding: 18, borderRadius: 15, alignItems: 'center' },
-  grammarHeader: { color: '#FFD700', fontSize: 13, fontWeight: 'bold' },
-
-  translationText: { fontSize: 40, color: '#FFD700', fontWeight: 'bold', fontStyle: 'italic', textAlign: 'center', marginBottom: 20 },
-  meaningText: { color: '#CCC', fontSize: 15, marginBottom: 5, textAlign: 'center' },
-
-  infoBox: { marginTop: 20, backgroundColor: '#111', padding: 20, borderRadius: 25 },
-  infoLabel: { color: '#555', fontSize: 11, fontWeight: 'bold' },
-  infoValue: { color: '#FFF', fontSize: 17, marginBottom: 5 },
-  line: { height: 1, backgroundColor: '#222', marginVertical: 10 },
-
-  overlayWrapperLeft: { flexDirection: 'column', alignItems: 'flex-end', justifyContent: 'flex-start', marginTop: 30, marginRight: 30 },
-  overlayWrapperRight: { flexDirection: 'column', alignItems: 'flex-start', justifyContent: 'flex-start', marginTop: 30, marginLeft: 30 },
-  overlayLeft: { backgroundColor: '#F44336', color: 'white', fontSize: 22, fontWeight: 'bold', padding: 10, borderRadius: 10 },
-  overlayRight: { backgroundColor: '#4CAF50', color: 'white', fontSize: 22, fontWeight: 'bold', padding: 10, borderRadius: 10 },
-
-  finishBtn: { backgroundColor: '#FFD700', paddingVertical: 16, paddingHorizontal: 50, borderRadius: 30, marginTop: 30 },
+  emptySub: {
+    color: '#999',
+    fontSize: 15,
+    marginTop: 12,
+    textAlign: 'center',
+    lineHeight: 22,
+  },
+  retryBtn: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 8,
+    marginTop: 28,
+    paddingVertical: 15,
+    paddingHorizontal: 28,
+    borderRadius: 30,
+    borderWidth: 2,
+    borderColor: '#FFD700',
+    backgroundColor: '#1A1800',
+  },
+  retryBtnText: { color: '#FFD700', fontSize: 14, fontWeight: 'bold' },
+  finishBtn: {
+    backgroundColor: '#FFD700',
+    paddingVertical: 16,
+    paddingHorizontal: 56,
+    borderRadius: 30,
+    marginTop: 16,
+  },
   finishBtnText: { color: '#000', fontSize: 16, fontWeight: 'bold' },
 });

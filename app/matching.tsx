@@ -1,12 +1,19 @@
+import { MaterialCommunityIcons } from '@expo/vector-icons';
 import * as Haptics from 'expo-haptics';
 import { useLocalSearchParams, useRouter } from 'expo-router';
-import React, { useEffect, useState } from 'react';
-import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { useVocabularyStore } from '../store/useVocabularyStore';
-import { GROUPS_PER_CHAPTER } from '../utils/wordHelper';
+import { toEnUpper } from '../utils/text';
+import { GROUPS_PER_CHAPTER, getGroupWords } from '../utils/wordHelper';
 
-// Fisher-Yates: tarafsız (uniform) karıştırma. sort(()=>Math.random()-0.5) taraflıdır.
+interface MatchItem {
+  id: string;
+  text: string;
+}
+
 function shuffle<T>(array: T[]): T[] {
   const a = [...array];
   for (let i = a.length - 1; i > 0; i--) {
@@ -18,133 +25,215 @@ function shuffle<T>(array: T[]): T[] {
 
 export default function MatchingGame() {
   const router = useRouter();
+  const insets = useSafeAreaInsets();
   const { level, chapter } = useLocalSearchParams<{ level: string; chapter: string }>();
-  const currentBatch = useVocabularyStore(state => state.currentBatch);
-  const groupIndex = useVocabularyStore(state => state.groupIndex);
-  const nextGroup = useVocabularyStore(state => state.nextGroup);
-  const recordStepResult = useVocabularyStore(state => state.recordStepResult);
 
-  const [leftWords, setLeftWords] = useState<any[]>([]);
-  const [rightWords, setRightWords] = useState<any[]>([]);
+  const currentBatch = useVocabularyStore((state) => state.currentBatch);
+  const groupIndex = useVocabularyStore((state) => state.groupIndex);
+  const nextGroup = useVocabularyStore((state) => state.nextGroup);
+  const recordStepResult = useVocabularyStore((state) => state.recordStepResult);
+
+  const effectiveBatch = useMemo(() => {
+    if (currentBatch && currentBatch.length > 0) return currentBatch;
+    if (level && chapter) return getGroupWords(String(level), Number(chapter), groupIndex);
+    return [];
+  }, [chapter, currentBatch, groupIndex, level]);
+
+  const [leftWords, setLeftWords] = useState<MatchItem[]>([]);
+  const [rightWords, setRightWords] = useState<MatchItem[]>([]);
   const [selectedLeft, setSelectedLeft] = useState<string | null>(null);
   const [selectedRight, setSelectedRight] = useState<string | null>(null);
   const [matchedPairs, setMatchedPairs] = useState<string[]>([]);
-  const [errorPair, setErrorPair] = useState<{left: string, right: string} | null>(null);
+  const [errorPair, setErrorPair] = useState<{ left: string; right: string } | null>(null);
+
+  const isContinuingRef = useRef(false);
+  const errorTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   useEffect(() => {
-    if (currentBatch && currentBatch.length > 0) {
-      const left = currentBatch.map(w => ({ id: w.id, text: w.word }));
-      const right = currentBatch.map(w => ({ id: w.id, text: w.translation }));
+    return () => {
+      if (errorTimerRef.current) clearTimeout(errorTimerRef.current);
+    };
+  }, []);
+
+  useEffect(() => {
+    if (effectiveBatch.length > 0) {
+      const left = effectiveBatch.map((w) => ({ id: w.id, text: w.word }));
+      const right = effectiveBatch.map((w) => ({ id: w.id, text: w.translation }));
 
       setLeftWords(shuffle(left));
       setRightWords(shuffle(right));
+      setMatchedPairs([]);
+      setSelectedLeft(null);
+      setSelectedRight(null);
+      setErrorPair(null);
+      isContinuingRef.current = false;
     }
-  }, [currentBatch]);
+  }, [effectiveBatch]);
 
   useEffect(() => {
-    if (selectedLeft && selectedRight) {
-      // Doğru mu kontrol et (ID'leri aynıysa doğrudur)
-      if (selectedLeft === selectedRight) {
-        recordStepResult(true);
-        Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success);
-        setMatchedPairs(prev => [...prev, selectedLeft]);
+    if (!selectedLeft || !selectedRight) return;
+
+    if (selectedLeft === selectedRight) {
+      recordStepResult(true);
+      Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success);
+      setMatchedPairs((prev) => (prev.includes(selectedLeft) ? prev : [...prev, selectedLeft]));
+      setSelectedLeft(null);
+      setSelectedRight(null);
+    } else {
+      recordStepResult(false);
+      Haptics.notificationAsync(Haptics.NotificationFeedbackType.Error);
+      setErrorPair({ left: selectedLeft, right: selectedRight });
+
+      errorTimerRef.current = setTimeout(() => {
+        setErrorPair(null);
         setSelectedLeft(null);
         setSelectedRight(null);
-      } else {
-        recordStepResult(false);
-        Haptics.notificationAsync(Haptics.NotificationFeedbackType.Error);
-        setErrorPair({ left: selectedLeft, right: selectedRight });
-        
-        // Yarım saniye sonra hatayı temizle
-        setTimeout(() => {
-          setErrorPair(null);
-          setSelectedLeft(null);
-          setSelectedRight(null);
-        }, 500);
-      }
+      }, 450);
     }
-  }, [selectedLeft, selectedRight]);
+  }, [selectedLeft, selectedRight, recordStepResult]);
 
-  const allMatched = matchedPairs.length > 0 && matchedPairs.length === leftWords.length;
+  const allMatched = leftWords.length > 0 && matchedPairs.length === leftWords.length;
+
+  const handleSelectLeft = (id: string) => {
+    if (errorPair) return;
+    Haptics.selectionAsync();
+    setSelectedLeft((prev) => (prev === id ? null : id));
+  };
+
+  const handleSelectRight = (id: string) => {
+    if (errorPair) return;
+    Haptics.selectionAsync();
+    setSelectedRight((prev) => (prev === id ? null : id));
+  };
 
   const handleContinue = () => {
-    // Bölümün son mini-turu (0,1,2) bittiyse başarı ekranına geç
+    if (isContinuingRef.current) return;
+    isContinuingRef.current = true;
+    Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium);
+
     if (groupIndex >= GROUPS_PER_CHAPTER - 1) {
       router.push({
         pathname: '/success',
-        params: { level, chapter }
-      } as any);
+        params: { level: String(level), chapter: String(chapter) },
+      });
     } else {
-      // Sıradaki 5'li gruba geç ve kartlara dön
       nextGroup();
       router.back();
     }
   };
 
+  const handleExit = () => {
+    if (isContinuingRef.current) return;
+    Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
+    router.dismissAll();
+    router.push('/');
+  };
+
   return (
-    <View style={styles.container}>
-      <Text style={styles.title}>MATCH THE WORDS</Text>
-      <Text style={styles.subtitle}>Tap one from each side to match</Text>
-
-      <View style={styles.gameArea}>
-        {/* SOL SÜTUN (İNGİLİZCE) */}
-        <View style={styles.column}>
-          {leftWords.map((item) => {
-            const isMatched = matchedPairs.includes(item.id);
-            const isSelected = selectedLeft === item.id;
-            const isError = errorPair?.left === item.id;
-
-            return (
-              <TouchableOpacity
-                key={`left-${item.id}`}
-                disabled={isMatched}
-                style={[
-                  styles.card,
-                  isSelected && styles.cardSelected,
-                  isMatched && styles.cardMatched,
-                  isError && styles.cardError
-                ]}
-                onPress={() => setSelectedLeft(item.id)}
-              >
-                <Text style={[styles.cardText, isMatched && styles.textMatched]}>
-                  {item.text}
-                </Text>
-              </TouchableOpacity>
-            );
-          })}
-        </View>
-
-        {/* SAĞ SÜTUN (TÜRKÇE) */}
-        <View style={styles.column}>
-          {rightWords.map((item) => {
-            const isMatched = matchedPairs.includes(item.id);
-            const isSelected = selectedRight === item.id;
-            const isError = errorPair?.right === item.id;
-
-            return (
-              <TouchableOpacity
-                key={`right-${item.id}`}
-                disabled={isMatched}
-                style={[
-                  styles.card,
-                  isSelected && styles.cardSelected,
-                  isMatched && styles.cardMatched,
-                  isError && styles.cardError
-                ]}
-                onPress={() => setSelectedRight(item.id)}
-              >
-                <Text style={[styles.cardText, isMatched && styles.textMatched]}>
-                  {item.text}
-                </Text>
-              </TouchableOpacity>
-            );
-          })}
-        </View>
+    <View
+      style={[
+        styles.container,
+        {
+          paddingTop: Math.max(insets.top, 16) + 10,
+          paddingBottom: Math.max(insets.bottom, 16) + 12,
+        },
+      ]}
+    >
+      <View style={styles.topBar}>
+        <TouchableOpacity
+          onPress={handleExit}
+          hitSlop={{ top: 10, bottom: 10, left: 10, right: 10 }}
+        >
+          <MaterialCommunityIcons name="close" size={28} color="#FFF" />
+        </TouchableOpacity>
+        <Text style={styles.setIndicator}>
+          {level} - Ch {chapter}  ·  Set {groupIndex + 1} / {GROUPS_PER_CHAPTER}
+        </Text>
+        <View style={{ width: 28 }} />
       </View>
 
+      <Text style={styles.title}>{toEnUpper('Match the Words')}</Text>
+      <Text style={styles.subtitle}>Tap one from each side to match</Text>
+
+      <ScrollView
+        contentContainerStyle={styles.scrollArea}
+        showsVerticalScrollIndicator={false}
+        bounces={false}
+      >
+        <View style={styles.gameArea}>
+          {/* SOL SÜTUN (İNGİLİZCE) */}
+          <View style={styles.column}>
+            {leftWords.map((item) => {
+              const isMatched = matchedPairs.includes(item.id);
+              const isSelected = selectedLeft === item.id;
+              const isError = errorPair?.left === item.id;
+
+              return (
+                <TouchableOpacity
+                  key={`left-${item.id}`}
+                  disabled={isMatched || !!errorPair}
+                  activeOpacity={0.8}
+                  style={[
+                    styles.card,
+                    isSelected && styles.cardSelected,
+                    isMatched && styles.cardMatched,
+                    isError && styles.cardError,
+                  ]}
+                  onPress={() => handleSelectLeft(item.id)}
+                >
+                  <Text
+                    style={[styles.cardText, isMatched && styles.textMatched]}
+                    numberOfLines={2}
+                    adjustsFontSizeToFit
+                  >
+                    {item.text}
+                  </Text>
+                </TouchableOpacity>
+              );
+            })}
+          </View>
+
+          {/* SAĞ SÜTUN (TÜRKÇE) */}
+          <View style={styles.column}>
+            {rightWords.map((item) => {
+              const isMatched = matchedPairs.includes(item.id);
+              const isSelected = selectedRight === item.id;
+              const isError = errorPair?.right === item.id;
+
+              return (
+                <TouchableOpacity
+                  key={`right-${item.id}`}
+                  disabled={isMatched || !!errorPair}
+                  activeOpacity={0.8}
+                  style={[
+                    styles.card,
+                    isSelected && styles.cardSelected,
+                    isMatched && styles.cardMatched,
+                    isError && styles.cardError,
+                  ]}
+                  onPress={() => handleSelectRight(item.id)}
+                >
+                  <Text
+                    style={[styles.cardText, isMatched && styles.textMatched]}
+                    numberOfLines={2}
+                    adjustsFontSizeToFit
+                  >
+                    {item.text}
+                  </Text>
+                </TouchableOpacity>
+              );
+            })}
+          </View>
+        </View>
+      </ScrollView>
+
       {allMatched && (
-        <TouchableOpacity style={styles.continueBtn} onPress={handleContinue}>
-          <Text style={styles.continueText}>CONTINUE</Text>
+        <TouchableOpacity
+          style={styles.continueBtn}
+          activeOpacity={0.85}
+          onPress={handleContinue}
+        >
+          <Text style={styles.continueText}>{toEnUpper('Continue')}</Text>
         </TouchableOpacity>
       )}
     </View>
@@ -152,55 +241,64 @@ export default function MatchingGame() {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: '#000', paddingTop: 80, paddingHorizontal: 20 },
-  title: { color: '#FFD700', fontSize: 28, fontWeight: 'bold', textAlign: 'center' },
-  subtitle: { color: '#888', fontSize: 14, textAlign: 'center', marginBottom: 40, marginTop: 10 },
+  container: { flex: 1, backgroundColor: '#000', paddingHorizontal: 20 },
+  topBar: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    marginBottom: 14,
+  },
+  setIndicator: { color: '#888', fontSize: 13, fontWeight: '600' },
+  title: { color: '#FFD700', fontSize: 26, fontWeight: 'bold', textAlign: 'center' },
+  subtitle: { color: '#888', fontSize: 14, textAlign: 'center', marginBottom: 26, marginTop: 6 },
+  scrollArea: { flexGrow: 1, justifyContent: 'center' },
   gameArea: { flexDirection: 'row', justifyContent: 'space-between' },
   column: { width: '48%' },
-  
+
   card: {
     backgroundColor: '#111',
-    paddingVertical: 20,
-    borderRadius: 15,
-    marginBottom: 15,
+    paddingHorizontal: 10,
+    paddingVertical: 14,
+    borderRadius: 16,
+    marginBottom: 14,
     borderWidth: 2,
     borderColor: '#333',
     alignItems: 'center',
     justifyContent: 'center',
-    height: 70
+    minHeight: 72,
   },
   cardSelected: {
     borderColor: '#FFD700',
-    backgroundColor: '#1A1800'
+    backgroundColor: '#1A1800',
   },
   cardMatched: {
     borderColor: '#4CAF50',
-    backgroundColor: '#0E2010'
+    backgroundColor: '#0E2010',
   },
   cardError: {
     borderColor: '#F44336',
-    backgroundColor: '#2A0D0D'
+    backgroundColor: '#2A0D0D',
   },
   cardText: {
     color: '#FFF',
-    fontSize: 16,
+    fontSize: 15,
     fontWeight: 'bold',
-    textAlign: 'center'
+    textAlign: 'center',
   },
   textMatched: {
-    color: '#4CAF50'
+    color: '#4CAF50',
   },
-  
+
   continueBtn: {
     backgroundColor: '#FFD700',
     paddingVertical: 18,
     borderRadius: 30,
-    marginTop: 40,
-    alignItems: 'center'
+    marginTop: 12,
+    alignItems: 'center',
   },
   continueText: {
     color: '#000',
-    fontSize: 18,
-    fontWeight: 'bold'
-  }
+    fontSize: 17,
+    fontWeight: 'bold',
+  },
 });
