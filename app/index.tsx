@@ -61,7 +61,7 @@ export default function LevelsScreen() {
       <ScrollView contentContainerStyle={styles.scrollContent}>
         <View style={styles.headerPadding} />
         
-        {/* Ortalanmış Arı Görseli */}
+        {/* Ortalanmış Uygulama Logosu */}
         <Image 
           // @ts-ignore
           source={require('../assets/bee.png')}
