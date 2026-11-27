@@ -6,7 +6,6 @@
       "word": "Curriculum",
       "translation": "Müfredat",
       "meanings": [
-        "Müfredat",
         "Öğretim programı",
         "Ders programı"
       ],
@@ -22,7 +21,6 @@
       "word": "Float",
       "translation": "Su üstünde yüzmek",
       "meanings": [
-        "Su üstünde yüzmek",
         "Süzülmek",
         "Batmadan durmak"
       ],
@@ -42,7 +40,6 @@
       "word": "Marker",
       "translation": "İşaretleyici",
       "meanings": [
-        "İşaretleyici",
         "Tahta kalemi",
         "Belirteç"
       ],
@@ -58,7 +55,6 @@
       "word": "Opponent",
       "translation": "Rakip",
       "meanings": [
-        "Rakip",
         "Muhalif",
         "Karşıt"
       ],
@@ -75,7 +71,6 @@
       "word": "Donation",
       "translation": "Bağış",
       "meanings": [
-        "Bağış",
         "Hibe",
         "Teberru"
       ],
@@ -91,7 +86,6 @@
       "word": "Ethnic",
       "translation": "Etnik",
       "meanings": [
-        "Etnik",
         "Etnik grup üyesi",
         "Irksal"
       ],
@@ -108,7 +102,6 @@
       "word": "Jail",
       "translation": "Hapishane",
       "meanings": [
-        "Hapishane",
         "Hapis",
         "Cezaevi"
       ],
@@ -124,7 +117,6 @@
       "word": "Obstacle",
       "translation": "Mani",
       "meanings": [
-        "Mani",
         "Engel",
         "Tebelleş"
       ],
@@ -140,7 +132,6 @@
       "word": "Pitch",
       "translation": "Saha",
       "meanings": [
-        "Saha",
         "Ses perdesi",
         "Atış yapmak"
       ],
@@ -157,7 +148,6 @@
       "word": "Assume",
       "translation": "Varsaymak",
       "meanings": [
-        "Varsaymak",
         "Üstlenmek",
         "Farz etmek"
       ],
@@ -174,7 +164,6 @@
       "word": "Comic",
       "translation": "Komik",
       "meanings": [
-        "Komik",
         "Komedi oyuncusu",
         "Mizah dergisi"
       ],
@@ -191,7 +180,6 @@
       "word": "Passionate",
       "translation": "Tutkulu",
       "meanings": [
-        "Tutkulu",
         "Coşkulu",
         "Ateşli, hırslı"
       ],
@@ -208,7 +196,6 @@
       "word": "Infer",
       "translation": "Anlam çıkarmak",
       "meanings": [
-        "Anlam çıkarmak",
         "Anlamak",
         "Anlamına gelmek"
       ],
@@ -225,7 +212,6 @@
       "word": "Approach",
       "translation": "Yaklaşım",
       "meanings": [
-        "Yaklaşım",
         "Yaklaşmak",
         "Yöntem"
       ],
@@ -242,7 +228,6 @@
       "word": "Plain",
       "translation": "Sade",
       "meanings": [
-        "Sade",
         "Açık, net",
         "Ova, düzlük"
       ],
@@ -262,7 +247,6 @@
       "word": "Overnight",
       "translation": "Gecelemek",
       "meanings": [
-        "Gecelemek",
         "Bir gece için olan",
         "Bir gecelik"
       ],
@@ -278,7 +262,6 @@
       "word": "Largely",
       "translation": "Büyük bir ölçüde",
       "meanings": [
-        "Büyük bir ölçüde",
         "Büyük ölçüde",
         "Avuç avuç"
       ],
@@ -294,7 +277,6 @@
       "word": "Parallel",
       "translation": "Aynı doğrultuda olan",
       "meanings": [
-        "Aynı doğrultuda olan",
         "Paralel",
         "Benzetmek"
       ],
@@ -314,7 +296,6 @@
       "word": "Increasingly",
       "translation": "Gitgide artarak",
       "meanings": [
-        "Gitgide artarak",
         "Gitgide",
         "Gittikçe artarak"
       ],
@@ -329,9 +310,7 @@
       "id": "B2-36-2",
       "word": "Gene",
       "translation": "Gen",
-      "meanings": [
-        "Gen"
-      ],
+      "meanings": [],
       "sentence": "Scientists identified a specific gene linked to early resistance against certain viral diseases.",
       "synonyms": [],
       "opposites": [],
@@ -342,7 +321,6 @@
       "word": "Creature",
       "translation": "Varlık",
       "meanings": [
-        "Varlık",
         "Yaratık",
         "Mahluk"
       ],
@@ -359,7 +337,6 @@
       "word": "Concern",
       "translation": "İlgilendirmek",
       "meanings": [
-        "İlgilendirmek",
         "Kaygı",
         "Endişe"
       ],
@@ -376,7 +353,6 @@
       "word": "Identical",
       "translation": "Özdeş",
       "meanings": [
-        "Özdeş",
         "Aynı",
         "Tıpkı"
       ],
@@ -393,7 +369,6 @@
       "word": "Automatically",
       "translation": "Özdevimlice",
       "meanings": [
-        "Özdevimlice",
         "İstemsiz olarak",
         "Kendiliğinden"
       ],
@@ -407,7 +382,6 @@
       "word": "Military",
       "translation": "Askeri",
       "meanings": [
-        "Askeri",
         "Ordu",
         "Militer"
       ],
@@ -425,7 +399,6 @@
       "word": "Enable",
       "translation": "Olanak vermek",
       "meanings": [
-        "Olanak vermek",
         "Olanak tanımak",
         "Olanak sağlamak"
       ],
@@ -439,7 +412,6 @@
       "word": "Magnificent",
       "translation": "Fevkalade",
       "meanings": [
-        "Fevkalade",
         "Muhteşem",
         "Görkemli"
       ],
@@ -456,7 +428,6 @@
       "word": "Duration",
       "translation": "Müddet",
       "meanings": [
-        "Müddet",
         "Süre",
         "Devam süresi"
       ],
@@ -472,7 +443,6 @@
       "word": "Defence",
       "translation": "Müdafaa",
       "meanings": [
-        "Müdafaa",
         "Savunma",
         "Savunma silahları"
       ],
@@ -492,7 +462,6 @@
       "word": "Bat",
       "translation": "Yarasa",
       "meanings": [
-        "Yarasa",
         "Kırpmak (göz)",
         "Sopa ile vurmak"
       ],
@@ -508,7 +477,6 @@
       "word": "Elsewhere",
       "translation": "Başka yere",
       "meanings": [
-        "Başka yere",
         "Başka bir yer",
         "Başka yere başka yerde"
       ],
@@ -522,7 +490,6 @@
       "word": "Offensive",
       "translation": "Saldıran",
       "meanings": [
-        "Saldıran",
         "Saldırgan",
         "Saldırı"
       ],
@@ -541,7 +508,6 @@
       "word": "Cancel",
       "translation": "Feshetmek",
       "meanings": [
-        "Feshetmek",
         "İptal etmek",
         "İptal"
       ],
@@ -558,7 +524,6 @@
       "word": "Defender",
       "translation": "Muhafız",
       "meanings": [
-        "Muhafız",
         "Müdafi",
         "Savunucu"
       ],
@@ -574,7 +539,6 @@
       "word": "Ambulance",
       "translation": "Ambulans",
       "meanings": [
-        "Ambulans",
         "Cankurtaran",
         "Ambülans"
       ],
@@ -588,7 +552,6 @@
       "word": "Clinic",
       "translation": "Klinik",
       "meanings": [
-        "Klinik",
         "Muayenehane",
         "Çözüm toplantısı"
       ],
@@ -602,7 +565,6 @@
       "word": "Medication",
       "translation": "İlaç",
       "meanings": [
-        "İlaç",
         "İlaç tedavisi"
       ],
       "sentence": "Patients taking this blood pressure medication should avoid drinking grapefruit juice entirely.",
@@ -617,7 +579,6 @@
       "word": "Emphasis",
       "translation": "Vurgu",
       "meanings": [
-        "Vurgu",
         "Şiddet",
         "Kuvvet"
       ],
@@ -634,7 +595,6 @@
       "word": "Accidentally",
       "translation": "Kazara",
       "meanings": [
-        "Kazara",
         "Tesadüfen",
         "Hasbelkader"
       ],
@@ -652,7 +612,6 @@
       "word": "Lens",
       "translation": "Mercek",
       "meanings": [
-        "Mercek",
         "Objektif",
         "Gözlük camı"
       ],
@@ -666,7 +625,6 @@
       "word": "Carbon",
       "translation": "Karbon",
       "meanings": [
-        "Karbon",
         "Karbon kağıdı",
         "Karbon kömür"
       ],
@@ -680,7 +638,6 @@
       "word": "Criticism",
       "translation": "Tenkit",
       "meanings": [
-        "Tenkit",
         "Eleştiri"
       ],
       "sentence": "Constructive criticism from experienced editors helped the young journalist sharpen her writing style.",
@@ -695,7 +652,6 @@
       "word": "Cancer",
       "translation": "Kanser",
       "meanings": [
-        "Kanser",
         "Yengeç burcu",
         "Kötü şey"
       ],
@@ -709,7 +665,6 @@
       "word": "Fundamentally",
       "translation": "Esasen",
       "meanings": [
-        "Esasen",
         "Aşırı tutucu olarak"
       ],
       "sentence": "Although they share similar goals, the two economists disagree fundamentally on tax policy.",
@@ -725,7 +680,6 @@
       "word": "Differ",
       "translation": "Ters düşmek",
       "meanings": [
-        "Ters düşmek",
         "Değişik olmak",
         "Anlaşamamak"
       ],
@@ -744,7 +698,6 @@
       "word": "Fond",
       "translation": "Düşkün",
       "meanings": [
-        "Düşkün",
         "İptila",
         "Merak"
       ],
@@ -761,7 +714,6 @@
       "word": "Budget",
       "translation": "Bütçe",
       "meanings": [
-        "Bütçe",
         "Bütçelemek",
         "Bütçeye uygun"
       ],
@@ -775,7 +727,6 @@
       "word": "Mosque",
       "translation": "Mescit",
       "meanings": [
-        "Mescit",
         "Cami"
       ],
       "sentence": "Visitors removed their shoes respectfully before stepping into the historic stone mosque.",
@@ -788,7 +739,6 @@
       "word": "Install",
       "translation": "Kurmak",
       "meanings": [
-        "Kurmak",
         "Düzenlemek",
         "Takmak (bir aygıtı)"
       ],
@@ -804,7 +754,6 @@
       "word": "Disc",
       "translation": "Disk",
       "meanings": [
-        "Disk",
         "Daire",
         "Ağırşak"
       ],
@@ -821,7 +770,6 @@
       "word": "Delight",
       "translation": "Haz",
       "meanings": [
-        "Haz",
         "Sevindirmek",
         "Zevk vermek"
       ],
@@ -838,7 +786,6 @@
       "word": "Classic",
       "translation": "Klasik",
       "meanings": [
-        "Klasik",
         "Klas",
         "Değerini kanıtlamış yapıt"
       ],
@@ -854,7 +801,6 @@
       "word": "Extend",
       "translation": "Sunmak (taziye/kutlama)",
       "meanings": [
-        "Sunmak (taziye/kutlama)",
         "Genişletmek",
         "Uzatmak"
       ],
@@ -871,7 +817,6 @@
       "word": "Corporation",
       "translation": "Kurum",
       "meanings": [
-        "Kurum",
         "Dernek"
       ],
       "sentence": "The multinational corporation pledged to eliminate single-use plastics across its global supply chain.",
@@ -886,7 +831,6 @@
       "word": "Appropriate",
       "translation": "El koymak",
       "meanings": [
-        "El koymak",
         "Münasip",
         "Uygun"
       ],
@@ -903,7 +847,6 @@
       "word": "Opposition",
       "translation": "Aykırılık",
       "meanings": [
-        "Aykırılık",
         "Muhalefet",
         "Karşı koyma"
       ],
@@ -920,7 +863,6 @@
       "word": "Delay",
       "translation": "Gecikmek",
       "meanings": [
-        "Gecikmek",
         "Ertelemek",
         "Rötar"
       ],
@@ -940,7 +882,6 @@
       "word": "Hopefully",
       "translation": "Ümitle",
       "meanings": [
-        "Ümitle",
         "Umutla",
         "Umarım"
       ],
@@ -954,7 +895,6 @@
       "word": "Incident",
       "translation": "Hadise",
       "meanings": [
-        "Hadise",
         "Olay",
         "Yük"
       ],
@@ -973,7 +913,6 @@
       "word": "Occasionally",
       "translation": "Ara sıra",
       "meanings": [
-        "Ara sıra",
         "Arada sırada",
         "Sık görülmeyen"
       ],
@@ -987,7 +926,6 @@
       "word": "Load",
       "translation": "Yüklemek",
       "meanings": [
-        "Yüklemek",
         "Yük",
         "Yük olmak"
       ],
@@ -1004,7 +942,6 @@
       "word": "Gesture",
       "translation": "El/kol/baş hareketi yapmak",
       "meanings": [
-        "El/kol/baş hareketi yapmak",
         "Jest yapmak",
         "İşaret etmek"
       ],
@@ -1020,7 +957,6 @@
       "word": "Occupy",
       "translation": "İşgal etmek",
       "meanings": [
-        "İşgal etmek",
         "Meşgul etmek",
         "Yatmak (yatakta)"
       ],
@@ -1037,7 +973,6 @@
       "word": "Hollow",
       "translation": "Oyuk",
       "meanings": [
-        "Oyuk",
         "Çukur",
         "İçi boş"
       ],
@@ -1056,7 +991,6 @@
       "word": "Implication",
       "translation": "Karıştırma/bulaştırma",
       "meanings": [
-        "Karıştırma/bulaştırma",
         "Saklı olan anlam",
         "İma"
       ],
@@ -1073,7 +1007,6 @@
       "word": "Impress",
       "translation": "İz bırakmak",
       "meanings": [
-        "İz bırakmak",
         "Hayran bırakmak",
         "Etkilemek"
       ],
@@ -1090,7 +1023,6 @@
       "word": "Challenging",
       "translation": "Dürtücü",
       "meanings": [
-        "Dürtücü",
         "Zorlu",
         "Meydan okuma"
       ],
@@ -1107,7 +1039,6 @@
       "word": "Cope",
       "translation": "Başa çıkmak",
       "meanings": [
-        "Başa çıkmak",
         "Çare bulmak",
         "Başarmak"
       ],
@@ -1124,7 +1055,6 @@
       "word": "Justify",
       "translation": "Savunmak",
       "meanings": [
-        "Savunmak",
         "Suçsuzluğunu kanıtlamak",
         "Hak vermek"
       ],
@@ -1144,7 +1074,6 @@
       "word": "Collector",
       "translation": "Toplaç",
       "meanings": [
-        "Toplaç",
         "Koleksiyoncu",
         "Yardım toplayan kimse"
       ],
@@ -1158,7 +1087,6 @@
       "word": "Participation",
       "translation": "Katılım",
       "meanings": [
-        "Katılım",
         "İştirak",
         "Katılımcılık"
       ],
@@ -1175,7 +1103,6 @@
       "word": "Angle",
       "translation": "Açı",
       "meanings": [
-        "Açı",
         "Olta ile balık tutmak",
         "Saptırmak"
       ],
@@ -1192,7 +1119,6 @@
       "word": "Extensively",
       "translation": "Uzatılmış olarak",
       "meanings": [
-        "Uzatılmış olarak",
         "Geniş olarak",
         "Geniş ölçüde"
       ],
@@ -1206,7 +1132,6 @@
       "word": "Output",
       "translation": "Faaliyet",
       "meanings": [
-        "Faaliyet",
         "Ürün"
       ],
       "sentence": "Factory output rose by twelve percent after engineers upgraded the assembly line.",
@@ -1221,7 +1146,6 @@
       "word": "Acceptable",
       "translation": "Kabul edilir",
       "meanings": [
-        "Kabul edilir",
         "Kabul edilebilir",
         "Makbul"
       ],
@@ -1238,7 +1162,6 @@
       "word": "Invasion",
       "translation": "İstila",
       "meanings": [
-        "İstila",
         "İhlal"
       ],
       "sentence": "Ancient stone walls protected the coastal fortress against sudden naval invasion.",
@@ -1251,7 +1174,6 @@
       "word": "Passage",
       "translation": "Pasaj",
       "meanings": [
-        "Pasaj",
         "Geçit",
         "Geçiş"
       ],
@@ -1268,7 +1190,6 @@
       "word": "Commission",
       "translation": "Komisyon",
       "meanings": [
-        "Komisyon",
         "Yıkmak",
         "Sipariş vermek"
       ],
@@ -1285,7 +1206,6 @@
       "word": "Artwork",
       "translation": "Sanat eseri",
       "meanings": [
-        "Sanat eseri",
         "Çizim"
       ],
       "sentence": "Museum conservators restored every damaged piece of artwork before the autumn exhibition opened.",
@@ -1300,7 +1220,6 @@
       "word": "Gig",
       "translation": "Zıpkın ile balık yakalamak",
       "meanings": [
-        "Zıpkın ile balık yakalamak",
         "Sahneye çıkma",
         "Çalgı"
       ],
@@ -1314,7 +1233,6 @@
       "word": "Multiply",
       "translation": "Yayılmak",
       "meanings": [
-        "Yayılmak",
         "Artmak",
         "Türemek"
       ],
@@ -1334,7 +1252,6 @@
       "word": "Limited",
       "translation": "Kısıtlı",
       "meanings": [
-        "Kısıtlı",
         "Sınırlı",
         "Belirlenmiş"
       ],
@@ -1351,7 +1268,6 @@
       "word": "Orchestra",
       "translation": "Orkestra",
       "meanings": [
-        "Orkestra",
         "Saz takımı",
         "Çalgı takımı"
       ],
@@ -1365,7 +1281,6 @@
       "word": "Alter",
       "translation": "Değiştirmek",
       "meanings": [
-        "Değiştirmek",
         "Değişiklik yapmak",
         "Hadım etmek"
       ],
@@ -1384,7 +1299,6 @@
       "word": "Praise",
       "translation": "Methetmek",
       "meanings": [
-        "Methetmek",
         "Övmek",
         "Övgü"
       ],
@@ -1398,7 +1312,6 @@
       "word": "Construct",
       "translation": "İnşa etmek",
       "meanings": [
-        "İnşa etmek",
         "Dikmek",
         "Resmetmek"
       ],
@@ -1415,7 +1328,6 @@
       "word": "Curious",
       "translation": "Meraklı",
       "meanings": [
-        "Meraklı",
         "Nadir"
       ],
       "sentence": "Curious neighbours gathered on the pavement to watch the archaeological team uncover Roman tiles.",
@@ -1431,7 +1343,6 @@
       "word": "Detect",
       "translation": "Keşfetmek",
       "meanings": [
-        "Keşfetmek",
         "Sezmek",
         "Belirlemek"
       ],
@@ -1448,7 +1359,6 @@
       "word": "Discipline",
       "translation": "Disiplin",
       "meanings": [
-        "Disiplin",
         "Disiplin sağlamak",
         "Cezalandırmak"
       ],
@@ -1465,7 +1375,6 @@
       "word": "Negotiation",
       "translation": "Müzakere",
       "meanings": [
-        "Müzakere",
         "Paraya çevirme",
         "Uzlaşma"
       ],
@@ -1481,7 +1390,6 @@
       "word": "District",
       "translation": "Semt",
       "meanings": [
-        "Semt",
         "İlçe",
         "Bölge"
       ],
@@ -1498,7 +1406,6 @@
       "word": "Placement",
       "translation": "Atama",
       "meanings": [
-        "Atama",
         "Para yatırma",
         "Sipariş verme"
       ],
@@ -1515,7 +1422,6 @@
       "word": "Greatly",
       "translation": "Çok",
       "meanings": [
-        "Çok",
         "Adamakıllı",
         "Fazlasıyla"
       ],
@@ -1529,7 +1435,6 @@
       "word": "Indication",
       "translation": "Belirti",
       "meanings": [
-        "Belirti",
         "Anlatma",
         "Ölçüm"
       ],
@@ -1545,7 +1450,6 @@
       "word": "Fully",
       "translation": "Tamamıyla",
       "meanings": [
-        "Tamamıyla",
         "İyice",
         "İyiden iyiye"
       ],
@@ -1559,7 +1463,6 @@
       "word": "Potentially",
       "translation": "İmkan dahilinde",
       "meanings": [
-        "İmkan dahilinde",
         "Potansiyel olarak"
       ],
       "sentence": "This experimental battery design could potentially double the range of electric buses.",
@@ -1574,7 +1477,6 @@
       "word": "Fee",
       "translation": "Harç",
       "meanings": [
-        "Harç",
         "Ücret",
         "Ücretini vermek"
       ],
@@ -1591,7 +1493,6 @@
       "word": "Inevitable",
       "translation": "Kaçınılmaz",
       "meanings": [
-        "Kaçınılmaz",
         "Malum",
         "Çaresiz"
       ],
@@ -1608,7 +1509,6 @@
       "word": "Fundamental",
       "translation": "Esas",
       "meanings": [
-        "Esas",
         "Asli"
       ],
       "sentence": "Freedom of expression remains a fundamental right in every democratic society.",
@@ -1624,7 +1524,6 @@
       "word": "Forum",
       "translation": "Toplantı",
       "meanings": [
-        "Toplantı",
         "Oturum",
         "Forum"
       ],
@@ -1640,7 +1539,6 @@
       "word": "Fragment",
       "translation": "Fragman",
       "meanings": [
-        "Fragman",
         "Parçalanmak",
         "Kırık parça"
       ],
@@ -1654,7 +1552,6 @@
       "word": "Lottery",
       "translation": "Piyango",
       "meanings": [
-        "Piyango",
         "Tesadüf",
         "Kur'a"
       ],
@@ -1670,7 +1567,6 @@
       "word": "Blind",
       "translation": "Kör",
       "meanings": [
-        "Kör",
         "Körletmek",
         "Kör etmek"
       ],
@@ -1687,7 +1583,6 @@
       "word": "Offence",
       "translation": "Darılmak",
       "meanings": [
-        "Darılmak",
         "İncitme",
         "Saldırı"
       ],
@@ -1704,7 +1599,6 @@
       "word": "Auction",
       "translation": "Mezat",
       "meanings": [
-        "Mezat",
         "Müzayede",
         "Açık artırma"
       ],
@@ -1718,7 +1612,6 @@
       "word": "Distant",
       "translation": "Uzakta",
       "meanings": [
-        "Uzakta",
         "Uzak",
         "Mesafeli"
       ],
@@ -1737,7 +1630,6 @@
       "word": "Editorial",
       "translation": "Başmakale",
       "meanings": [
-        "Başmakale",
         "Başyazı",
         "Baş yazı"
       ],
@@ -1753,7 +1645,6 @@
       "word": "Lane",
       "translation": "(yol) şerit",
       "meanings": [
-        "(yol) şerit",
         "Patika",
         "Keçi yolu"
       ],
@@ -1767,7 +1658,6 @@
       "word": "Extraordinary",
       "translation": "Fevkalade",
       "meanings": [
-        "Fevkalade",
         "Olağandışı",
         "Olağanüstü"
       ],
@@ -1784,7 +1674,6 @@
       "word": "Booking",
       "translation": "Rezervasyon",
       "meanings": [
-        "Rezervasyon",
         "Rezervasyon yapma",
         "Yazma (bir kimsenin hesabına)"
       ],
@@ -1801,7 +1690,6 @@
       "word": "Enjoyable",
       "translation": "Zevkli",
       "meanings": [
-        "Zevkli",
         "Hoş",
         "Güzel"
       ],
@@ -1817,7 +1705,6 @@
       "word": "Furthermore",
       "translation": "Üstelik",
       "meanings": [
-        "Üstelik",
         "Ayriyetten",
         "Buna ek olarak"
       ],
@@ -1832,9 +1719,7 @@
       "id": "B2-47-12",
       "word": "Long-term",
       "translation": "Uzun vadeli",
-      "meanings": [
-        "Uzun vadeli"
-      ],
+      "meanings": [],
       "sentence": "Planting drought-resistant trees offers a practical long-term solution for eroding hillsides.",
       "synonyms": [],
       "opposites": [],
@@ -1845,7 +1730,6 @@
       "word": "Flash",
       "translation": "Işık tutmak",
       "meanings": [
-        "Işık tutmak",
         "Parlama",
         "Işıltı"
       ],
@@ -1859,7 +1743,6 @@
       "word": "Aid",
       "translation": "Yardım etmek",
       "meanings": [
-        "Yardım etmek",
         "Yardım",
         "Yardımcı olmak"
       ],
@@ -1876,7 +1759,6 @@
       "word": "Courage",
       "translation": "Cesurluk",
       "meanings": [
-        "Cesurluk",
         "Yüreklilik",
         "Cesaret"
       ],
@@ -1890,7 +1772,6 @@
       "word": "Principle",
       "translation": "Prensip",
       "meanings": [
-        "Prensip",
         "İlke",
         "Ahlak"
       ],
@@ -1907,7 +1788,6 @@
       "word": "Frequency",
       "translation": "Sıklık",
       "meanings": [
-        "Sıklık",
         "Sık sık tekrarlanma",
         "Sık sık olma"
       ],
@@ -1921,7 +1801,6 @@
       "word": "Extensive",
       "translation": "Yaygın",
       "meanings": [
-        "Yaygın",
         "Geniş",
         "Kapsamlı"
       ],
@@ -1940,7 +1819,6 @@
       "word": "Interrupt",
       "translation": "Sekte vurmak",
       "meanings": [
-        "Sekte vurmak",
         "Söze karışmak",
         "Kesmek"
       ],
@@ -1956,7 +1834,6 @@
       "word": "Brief",
       "translation": "Kısa",
       "meanings": [
-        "Kısa",
         "Kısa ve öz",
         "Talimat veya bilgi vermek"
       ],
@@ -1973,7 +1850,6 @@
       "word": "Associate",
       "translation": "İlişkilendirmek",
       "meanings": [
-        "İlişkilendirmek",
         "Birleştirmek",
         "İş arkadaşı"
       ],
@@ -1990,7 +1866,6 @@
       "word": "Confusion",
       "translation": "Karmaşa",
       "meanings": [
-        "Karmaşa",
         "Kargaşa",
         "Şaşkınlık"
       ],
@@ -2004,7 +1879,6 @@
       "word": "Arise",
       "translation": "Kaynaklanmak",
       "meanings": [
-        "Kaynaklanmak",
         "Kalkmak"
       ],
       "sentence": "Serious legal disputes frequently arise when business partners neglect to sign written contracts.",
@@ -2023,7 +1897,6 @@
       "word": "Openly",
       "translation": "Açıkça",
       "meanings": [
-        "Açıkça",
         "Resmen",
         "Açık"
       ],
@@ -2037,7 +1910,6 @@
       "word": "Accuse",
       "translation": "Suçlamak",
       "meanings": [
-        "Suçlamak",
         "İtham etmek"
       ],
       "sentence": "Prosecutors cannot accuse a suspect of fraud without presenting reliable financial evidence.",
@@ -2052,7 +1924,6 @@
       "word": "Distinct",
       "translation": "Belirgin",
       "meanings": [
-        "Belirgin",
         "Seçik",
         "Şüphesiz"
       ],
@@ -2069,7 +1940,6 @@
       "word": "Entire",
       "translation": "Bütün",
       "meanings": [
-        "Bütün",
         "Tüm",
         "Tamam"
       ],
@@ -2086,7 +1956,6 @@
       "word": "Panel",
       "translation": "Pano",
       "meanings": [
-        "Pano",
         "Panellerle süslemek",
         "Lambri ile kaplamak"
       ],
@@ -2103,7 +1972,6 @@
       "word": "Abandon",
       "translation": "Terk etmek",
       "meanings": [
-        "Terk etmek",
         "Bırakmak",
         "Vazgeçmek"
       ],
@@ -2120,7 +1988,6 @@
       "word": "Preference",
       "translation": "Tercih",
       "meanings": [
-        "Tercih",
         "Rüçhan hakkı",
         "Tercih edilen şey"
       ],
@@ -2136,7 +2003,6 @@
       "word": "Appeal",
       "translation": "Başvurmak",
       "meanings": [
-        "Başvurmak",
         "Çağrı",
         "Cazibe"
       ],
@@ -2153,7 +2019,6 @@
       "word": "Deeply",
       "translation": "Son derece",
       "meanings": [
-        "Son derece",
         "Derinlemesine",
         "İçten"
       ],
@@ -2169,7 +2034,6 @@
       "word": "Fortunate",
       "translation": "Akgünlü",
       "meanings": [
-        "Akgünlü",
         "Şanslı",
         "Kısmetli"
       ],
@@ -2186,7 +2050,6 @@
       "word": "Lung",
       "translation": "Akciğer",
       "meanings": [
-        "Akciğer",
         "Ciğer"
       ],
       "sentence": "Decades of coal dust exposure severely damaged the retired miner's left lung.",
@@ -2199,7 +2062,6 @@
       "word": "Interact",
       "translation": "Etkileşmek",
       "meanings": [
-        "Etkileşmek",
         "Birbirini etkilemek",
         "Reaksiyon göstermek"
       ],
@@ -2213,7 +2075,6 @@
       "word": "Habitat",
       "translation": "Bitkilerin doğal yetiştiği yer",
       "meanings": [
-        "Bitkilerin doğal yetiştiği yer",
         "Ortam",
         "Hayvan"
       ],
@@ -2227,7 +2088,6 @@
       "word": "League",
       "translation": "Lig",
       "meanings": [
-        "Lig",
         "Birleştirmek",
         "Küme"
       ],
@@ -2243,7 +2103,6 @@
       "word": "Animation",
       "translation": "Çizgi film yapma",
       "meanings": [
-        "Çizgi film yapma",
         "Canlılık",
         "Şevk"
       ],
@@ -2260,7 +2119,6 @@
       "word": "Imply",
       "translation": "İma etmek",
       "meanings": [
-        "İma etmek",
         "Kastetmek",
         "Göstermek (dolaylı olarak)"
       ],
@@ -2277,7 +2135,6 @@
       "word": "Finding",
       "translation": "Bulma",
       "meanings": [
-        "Bulma",
         "Bulgu",
         "Keşfedilmiş şey"
       ],
@@ -2293,7 +2150,6 @@
       "word": "Crack",
       "translation": "Yarılmak",
       "meanings": [
-        "Yarılmak",
         "Çatlamak",
         "Çatırtı"
       ],
@@ -2310,7 +2166,6 @@
       "word": "Heaven",
       "translation": "Cennet",
       "meanings": [
-        "Cennet",
         "Gökyüzü",
         "Tanrı"
       ],
@@ -2329,7 +2184,6 @@
       "word": "Kit",
       "translation": "Pılı pırtı",
       "meanings": [
-        "Pılı pırtı",
         "Donanım",
         "Alet çantası"
       ],
@@ -2343,7 +2197,6 @@
       "word": "Convention",
       "translation": "Düzen",
       "meanings": [
-        "Düzen",
         "Toplama",
         "Gelenek"
       ],
@@ -2360,7 +2213,6 @@
       "word": "Investigation",
       "translation": "Soruşturma",
       "meanings": [
-        "Soruşturma",
         "Araştırma",
         "Teftiş"
       ],
@@ -2377,7 +2229,6 @@
       "word": "Automatic",
       "translation": "Otomatik",
       "meanings": [
-        "Otomatik",
         "Otomatik tabanca",
         "Otomatik tabanca/tüfek"
       ],
@@ -2396,7 +2247,6 @@
       "word": "Accounting",
       "translation": "Muhasebe",
       "meanings": [
-        "Muhasebe",
         "Saymanlık",
         "Hesap verme"
       ],
@@ -2410,7 +2260,6 @@
       "word": "Compulsory",
       "translation": "Zorunlu",
       "meanings": [
-        "Zorunlu",
         "Yükümlü",
         "Zorlayıcı"
       ],
@@ -2427,7 +2276,6 @@
       "word": "Globe",
       "translation": "Küre",
       "meanings": [
-        "Küre",
         "Küre biçimine getirmek",
         "Yeryuvarlağı"
       ],
@@ -2444,7 +2292,6 @@
       "word": "Instant",
       "translation": "Anlık",
       "meanings": [
-        "Anlık",
         "Esna",
         "Dakika"
       ],
@@ -2461,7 +2308,6 @@
       "word": "Lower",
       "translation": "Düşürmek",
       "meanings": [
-        "Düşürmek",
         "Alçaltmak",
         "İndirmek"
       ],
@@ -2481,7 +2327,6 @@
       "word": "Panic",
       "translation": "Panik yapmak",
       "meanings": [
-        "Panik yapmak",
         "Panik",
         "Paniğe kapılmak"
       ],
@@ -2497,7 +2342,6 @@
       "word": "Chairman",
       "translation": "Başkan (yönetim kurulu)",
       "meanings": [
-        "Başkan (yönetim kurulu)",
         "Başkan",
         "Başkan olarak görev yapmak"
       ],
@@ -2513,7 +2357,6 @@
       "word": "Flavour",
       "translation": "Tat",
       "meanings": [
-        "Tat",
         "Lezzet",
         "Tat duyusu"
       ],
@@ -2530,7 +2373,6 @@
       "word": "Mechanism",
       "translation": "Yöntem",
       "meanings": [
-        "Yöntem",
         "Teknik",
         "Düzenek"
       ],
@@ -2546,7 +2388,6 @@
       "word": "Feedback",
       "translation": "Geri bildirim",
       "meanings": [
-        "Geri bildirim",
         "Geri beslemek",
         "Destek"
       ],
@@ -2560,7 +2401,6 @@
       "word": "Overall",
       "translation": "Bir uçtan bir uca",
       "meanings": [
-        "Bir uçtan bir uca",
         "Etraflı",
         "Tüm"
       ],
@@ -2577,7 +2417,6 @@
       "word": "County",
       "translation": "İlçe",
       "meanings": [
-        "İlçe",
         "İdari bölge",
         "Yerel idarelerin en küçük birimleri"
       ],
@@ -2591,7 +2430,6 @@
       "word": "Evaluate",
       "translation": "Değerlendirmek",
       "meanings": [
-        "Değerlendirmek",
         "Değerlendirmek (test etme vb)",
         "Ölçmek"
       ],
@@ -2608,7 +2446,6 @@
       "word": "Championship",
       "translation": "Şampiyona",
       "meanings": [
-        "Şampiyona",
         "Üstünlük",
         "Şampiyonluk"
       ],
@@ -2625,7 +2462,6 @@
       "word": "Derive",
       "translation": "Türemek",
       "meanings": [
-        "Türemek",
         "-den elde etmek",
         "Yola çıkmak"
       ],
@@ -2642,7 +2478,6 @@
       "word": "Accommodate",
       "translation": "Yaşayacak yer temin etmek",
       "meanings": [
-        "Yaşayacak yer temin etmek",
         "Kalacak yer vermek",
         "Telif etmek"
       ],
@@ -2659,7 +2494,6 @@
       "word": "Dominate",
       "translation": "Hükmetmek",
       "meanings": [
-        "Hükmetmek",
         "Hakim olmak",
         "Egemen olmak"
       ],
@@ -2676,7 +2510,6 @@
       "word": "Phase",
       "translation": "Aşama",
       "meanings": [
-        "Aşama",
         "Safha",
         "Evre"
       ],
@@ -2692,7 +2525,6 @@
       "word": "Committee",
       "translation": "Kurul",
       "meanings": [
-        "Kurul",
         "Komisyon",
         "Komite"
       ],
@@ -2708,7 +2540,6 @@
       "word": "Loyal",
       "translation": "Vefalı",
       "meanings": [
-        "Vefalı",
         "Sadık",
         "Vefakar"
       ],
@@ -2725,7 +2556,6 @@
       "word": "Imagination",
       "translation": "Hayal gücü",
       "meanings": [
-        "Hayal gücü",
         "Hayal"
       ],
       "sentence": "Good science fiction captures the public imagination while raising serious ethical questions.",
@@ -2741,7 +2571,6 @@
       "word": "Matching",
       "translation": "Karşılaştırma",
       "meanings": [
-        "Karşılaştırma",
         "Eşleme",
         "Eşleştirme"
       ],
@@ -2757,9 +2586,7 @@
       "id": "B2-41-2",
       "word": "Impressed",
       "translation": "Etkilenmiş",
-      "meanings": [
-        "Etkilenmiş"
-      ],
+      "meanings": [],
       "sentence": "Visiting architects were genuinely impressed by the library's natural lighting and timber roof.",
       "synonyms": [],
       "opposites": [],
@@ -2770,7 +2597,6 @@
       "word": "Basically",
       "translation": "Temelde",
       "meanings": [
-        "Temelde",
         "Kökünden",
         "Aslen"
       ],
@@ -2787,7 +2613,6 @@
       "word": "Hilarious",
       "translation": "Gürültülü ve neşeli",
       "meanings": [
-        "Gürültülü ve neşeli",
         "Şamatalı",
         "Eğlendirici"
       ],
@@ -2803,7 +2628,6 @@
       "word": "Industrial",
       "translation": "Endüstri",
       "meanings": [
-        "Endüstri",
         "Endüstriyel",
         "Sanayici"
       ],
@@ -2819,7 +2643,6 @@
       "word": "Heal",
       "translation": "Şifa bulmak",
       "meanings": [
-        "Şifa bulmak",
         "İyileştirmek",
         "Defetmek"
       ],
@@ -2835,7 +2658,6 @@
       "word": "Deck",
       "translation": "Deste",
       "meanings": [
-        "Deste",
         "Güverte",
         "Bezemek"
       ],
@@ -2851,7 +2673,6 @@
       "word": "Attempt",
       "translation": "Teşebbüs etmek",
       "meanings": [
-        "Teşebbüs etmek",
         "Girişimde bulunmak",
         "Kalkışmak"
       ],
@@ -2868,7 +2689,6 @@
       "word": "Margin",
       "translation": "Marj",
       "meanings": [
-        "Marj",
         "Kenar boşluğu",
         "Kenara yazmak"
       ],
@@ -2885,7 +2705,6 @@
       "word": "Distract",
       "translation": "Dikkatini dağıtmak",
       "meanings": [
-        "Dikkatini dağıtmak",
         "Dikkati dağıtmak",
         "Dikkat dağıtmak"
       ],
@@ -2902,7 +2721,6 @@
       "word": "Litter",
       "translation": "Hayvanları yatırmak için serilen saman veya kuru ot",
       "meanings": [
-        "Hayvanları yatırmak için serilen saman veya kuru ot",
         "Karıştırmak",
         "Ahırda hayvanın altına yataklık ot sermek"
       ],
@@ -2916,7 +2734,6 @@
       "word": "Priority",
       "translation": "Öncelik",
       "meanings": [
-        "Öncelik",
         "Rüçhan",
         "Kıdemlilik"
       ],
@@ -2930,7 +2747,6 @@
       "word": "Judgement",
       "translation": "Yargı",
       "meanings": [
-        "Yargı",
         "Muhakeme",
         "Kanı"
       ],
@@ -2947,7 +2763,6 @@
       "word": "Delivery",
       "translation": "Doğum",
       "meanings": [
-        "Doğum",
         "Teslimat",
         "Teslim"
       ],
@@ -2964,7 +2779,6 @@
       "word": "Cruise",
       "translation": "Dolaşmak",
       "meanings": [
-        "Dolaşmak",
         "Sokaklarda dolaşarak müşteri aramak (fahişe)",
         "Dolaşmak (taksi şoförü taksi müşteri arayarak)"
       ],
@@ -2980,7 +2794,6 @@
       "word": "Membership",
       "translation": "Üyelik",
       "meanings": [
-        "Üyelik",
         "Üyeler",
         "Azalık"
       ],
@@ -2996,7 +2809,6 @@
       "word": "Inform",
       "translation": "Bilgilendirmek",
       "meanings": [
-        "Bilgilendirmek",
         "Haber vermek",
         "Bilgi vermek"
       ],
@@ -3010,7 +2822,6 @@
       "word": "Cheek",
       "translation": "Yanak",
       "meanings": [
-        "Yanak",
         "Küstahlık etmek",
         "Arsızca konuşmak"
       ],
@@ -3027,7 +2838,6 @@
       "word": "Lifetime",
       "translation": "Ömür",
       "meanings": [
-        "Ömür",
         "Ömür boyu",
         "Yaşam"
       ],
@@ -3041,7 +2851,6 @@
       "word": "Cliff",
       "translation": "Uçurum",
       "meanings": [
-        "Uçurum",
         "Falez",
         "Kepez"
       ],
@@ -3055,7 +2864,6 @@
       "word": "Drought",
       "translation": "Kuraklık",
       "meanings": [
-        "Kuraklık",
         "Darlık",
         "Susuzluk"
       ],
@@ -3069,7 +2877,6 @@
       "word": "Immune",
       "translation": "Bağışık",
       "meanings": [
-        "Bağışık",
         "Bağışık kimse",
         "Ayrıcalıklı"
       ],
@@ -3086,7 +2893,6 @@
       "word": "Governor",
       "translation": "Vali",
       "meanings": [
-        "Vali",
         "Banka müdürü",
         "Amir"
       ],
@@ -3100,7 +2906,6 @@
       "word": "Input",
       "translation": "Giriş",
       "meanings": [
-        "Giriş",
         "Girdi"
       ],
       "sentence": "Urban planners welcomed input from local shopkeepers before pedestrianizing the market square.",
@@ -3116,7 +2921,6 @@
       "word": "Elderly",
       "translation": "Yaşlı",
       "meanings": [
-        "Yaşlı",
         "Geçkin",
         "Yaşını başını almış"
       ],
@@ -3133,7 +2937,6 @@
       "word": "Guideline",
       "translation": "Hakim",
       "meanings": [
-        "Hakim",
         "Ana hatlar",
         "Prensip"
       ],
@@ -3147,7 +2950,6 @@
       "word": "Pointed",
       "translation": "Sivri",
       "meanings": [
-        "Sivri",
         "Sivri uçlu",
         "Keskin"
       ],
@@ -3164,7 +2966,6 @@
       "word": "Awkward",
       "translation": "Beceriksiz",
       "meanings": [
-        "Beceriksiz",
         "Hantal",
         "Zorluk çıkaran"
       ],
@@ -3181,7 +2982,6 @@
       "word": "Part-time",
       "translation": "Yarımgün",
       "meanings": [
-        "Yarımgün",
         "Parttaym",
         "Yarı zamanlı"
       ],
@@ -3198,7 +2998,6 @@
       "word": "Folding",
       "translation": "Kıvrım",
       "meanings": [
-        "Kıvrım",
         "Paftalama",
         "Kırma"
       ],
@@ -3212,7 +3011,6 @@
       "word": "Motion",
       "translation": "Devinim",
       "meanings": [
-        "Devinim",
         "Önerge",
         "Hareket"
       ],
@@ -3229,7 +3027,6 @@
       "word": "Preparation",
       "translation": "Hazırlık",
       "meanings": [
-        "Hazırlık",
         "Hazırlanan ilaç",
         "Hazırlanış"
       ],
@@ -3246,7 +3043,6 @@
       "word": "Clarify",
       "translation": "Berraklaşmak",
       "meanings": [
-        "Berraklaşmak",
         "Açıklamak",
         "Aydınlığa kavuşturmak"
       ],
@@ -3264,7 +3060,6 @@
       "word": "Distinguish",
       "translation": "Ayırmak",
       "meanings": [
-        "Ayırmak",
         "Ayırt etmek",
         "Farkı görmek"
       ],
@@ -3281,7 +3076,6 @@
       "word": "Adapt",
       "translation": "Adapte etmek",
       "meanings": [
-        "Adapte etmek",
         "Uyarlamak",
         "Uymak"
       ],
@@ -3298,7 +3092,6 @@
       "word": "Fortune",
       "translation": "Talih",
       "meanings": [
-        "Talih",
         "Şans",
         "Kısmet"
       ],
@@ -3315,7 +3108,6 @@
       "word": "Possess",
       "translation": "Sahip olmak",
       "meanings": [
-        "Sahip olmak",
         "Elinde bulundurmak",
         "Tutmak"
       ],
@@ -3332,7 +3124,6 @@
       "word": "Database",
       "translation": "Veritabanı veri tabanı veritabanı date (biriyle) çıkmak",
       "meanings": [
-        "Veritabanı veri tabanı veritabanı date (biriyle) çıkmak",
         "Randevuya çıkmak",
         "Zaman"
       ],
@@ -3346,7 +3137,6 @@
       "word": "Conservative",
       "translation": "Muhafazakar",
       "meanings": [
-        "Muhafazakar",
         "Tutucu",
         "Tutucu kimse"
       ],
@@ -3366,7 +3156,6 @@
       "word": "Housing",
       "translation": "Konut",
       "meanings": [
-        "Konut",
         "Barınak",
         "Belleme"
       ],
@@ -3380,7 +3169,6 @@
       "word": "Literary",
       "translation": "Edebi",
       "meanings": [
-        "Edebi",
         "Yazınsal"
       ],
       "sentence": "The festival attracts famous translators, poets, and literary critics from twenty countries.",
@@ -3395,7 +3183,6 @@
       "word": "Novelist",
       "translation": "Romancı",
       "meanings": [
-        "Romancı",
         "Roman yazarı",
         "Yazar"
       ],
@@ -3409,7 +3196,6 @@
       "word": "Darkness",
       "translation": "Karanlık",
       "meanings": [
-        "Karanlık",
         "Loşluk",
         "Bilinmezlik"
       ],
@@ -3428,7 +3214,6 @@
       "word": "Headquarters",
       "translation": "Merkez",
       "meanings": [
-        "Merkez",
         "Genel merkez",
         "Kumanda merkezi"
       ],
@@ -3442,7 +3227,6 @@
       "word": "Absorb",
       "translation": "Almak (dikkati/enerjiyi/zamanı/parayı)",
       "meanings": [
-        "Almak (dikkati/enerjiyi/zamanı/parayı)",
         "Kavramak (anlamak)",
         "Emmek"
       ],
@@ -3459,7 +3243,6 @@
       "word": "Insight",
       "translation": "İçyüzünü anlama",
       "meanings": [
-        "İçyüzünü anlama",
         "Anlayış",
         "İçgörü"
       ],
@@ -3475,7 +3258,6 @@
       "word": "Framework",
       "translation": "Kadro",
       "meanings": [
-        "Kadro",
         "Karkas",
         "Çerçeve"
       ],
@@ -3492,7 +3274,6 @@
       "word": "Disagreement",
       "translation": "Anlaşmazlık",
       "meanings": [
-        "Anlaşmazlık",
         "Uyuşmazlık",
         "Münazaa"
       ],
@@ -3511,7 +3292,6 @@
       "word": "Anxiety",
       "translation": "Endişe",
       "meanings": [
-        "Endişe",
         "Kaygı",
         "Tasa"
       ],
@@ -3525,7 +3305,6 @@
       "word": "Ballet",
       "translation": "Bale",
       "meanings": [
-        "Bale",
         "Bale grubu"
       ],
       "sentence": "Years of classical ballet training gave the young dancer remarkable balance and posture.",
@@ -3538,7 +3317,6 @@
       "word": "Nutrition",
       "translation": "Beslenme",
       "meanings": [
-        "Beslenme",
         "Besleme",
         "Besin"
       ],
@@ -3552,7 +3330,6 @@
       "word": "Chase",
       "translation": "Peşinde olmak",
       "meanings": [
-        "Peşinde olmak",
         "Kovalamak",
         "Takip etmek"
       ],
@@ -3569,7 +3346,6 @@
       "word": "Notion",
       "translation": "Düşünce",
       "meanings": [
-        "Düşünce",
         "Kavram",
         "Heves"
       ],
@@ -3586,7 +3362,6 @@
       "word": "Broadcast",
       "translation": "Yayın",
       "meanings": [
-        "Yayın",
         "Saçmak (tohum)"
       ],
       "sentence": "Millions tuned in to watch the live television broadcast of the lunar landing.",
@@ -3602,7 +3377,6 @@
       "word": "Delete",
       "translation": "Silmek",
       "meanings": [
-        "Silmek",
         "Bozmak",
         "Kazımak"
       ],
@@ -3621,7 +3395,6 @@
       "word": "Bold",
       "translation": "Gözüpek",
       "meanings": [
-        "Gözüpek",
         "Cüretkar",
         "Cesur"
       ],
@@ -3638,7 +3411,6 @@
       "word": "Characteristic",
       "translation": "Özellik",
       "meanings": [
-        "Özellik",
         "Nitelik",
         "Alamet"
       ],
@@ -3655,7 +3427,6 @@
       "word": "Hidden",
       "translation": "Gizli",
       "meanings": [
-        "Gizli",
         "Saklı",
         "Kapalı"
       ],
@@ -3672,7 +3443,6 @@
       "word": "Considerable",
       "translation": "Hatırı sayılır derecede",
       "meanings": [
-        "Hatırı sayılır derecede",
         "Kaydadeğer",
         "Hatırı sayılır"
       ],
@@ -3689,7 +3459,6 @@
       "word": "Conflict",
       "translation": "Çekişmek",
       "meanings": [
-        "Çekişmek",
         "Anlaşmazlığa düşmek",
         "Çekişme"
       ],
@@ -3706,7 +3475,6 @@
       "word": "Detailed",
       "translation": "Ayrıntılı",
       "meanings": [
-        "Ayrıntılı",
         "Detaylı"
       ],
       "sentence": "Inspectors submitted a detailed report listing every structural crack along the concrete viaduct.",
@@ -3722,7 +3490,6 @@
       "word": "Extent",
       "translation": "Boyut",
       "meanings": [
-        "Boyut",
         "Kapsam",
         "Derece"
       ],
@@ -3736,7 +3503,6 @@
       "word": "Complicated",
       "translation": "Çetrefil",
       "meanings": [
-        "Çetrefil",
         "Komplike",
         "Çetrefilli"
       ],
@@ -3752,7 +3518,6 @@
       "word": "Multiple",
       "translation": "Multipl",
       "meanings": [
-        "Multipl",
         "Birçok",
         "Katmerli"
       ],
@@ -3769,7 +3534,6 @@
       "word": "Potential",
       "translation": "Potansiyel",
       "meanings": [
-        "Potansiyel",
         "Olası",
         "Güç"
       ],
@@ -3787,9 +3551,7 @@
       "id": "B2-42-3",
       "word": "Info",
       "translation": "Haber",
-      "meanings": [
-        "Haber"
-      ],
+      "meanings": [],
       "sentence": "Please check the tourist desk for updated info regarding weekend ferry departures.",
       "synonyms": [],
       "opposites": [],
@@ -3800,7 +3562,6 @@
       "word": "Chief",
       "translation": "Şef",
       "meanings": [
-        "Şef",
         "Amir",
         "Ana"
       ],
@@ -3817,7 +3578,6 @@
       "word": "Economics",
       "translation": "Ülke ekonomisi",
       "meanings": [
-        "Ülke ekonomisi",
         "Ekonomi bilimi",
         "Tutumbilim"
       ],
@@ -3831,7 +3591,6 @@
       "word": "Conduct",
       "translation": "Yönetmek",
       "meanings": [
-        "Yönetmek",
         "Yürütmek",
         "İdare etmek"
       ],
@@ -3848,7 +3607,6 @@
       "word": "Envelope",
       "translation": "Zarf",
       "meanings": [
-        "Zarf",
         "Sarmak",
         "Mektup zarfı"
       ],
@@ -3862,7 +3620,6 @@
       "word": "Internal",
       "translation": "Dahili",
       "meanings": [
-        "Dahili",
         "İç",
         "Yaradılış"
       ],
@@ -3881,7 +3638,6 @@
       "word": "Moreover",
       "translation": "Dahası",
       "meanings": [
-        "Dahası",
         "Hem de"
       ],
       "sentence": "The new tram line is fast and quiet; moreover, it runs entirely on solar electricity.",
@@ -3896,7 +3652,6 @@
       "word": "Elbow",
       "translation": "Dirsek",
       "meanings": [
-        "Dirsek",
         "Dirsekle dürtmek",
         "Dirsekle vurmak"
       ],
@@ -3910,7 +3665,6 @@
       "word": "Interpret",
       "translation": "Yorumlamak",
       "meanings": [
-        "Yorumlamak",
         "Tercümanlık yapmak",
         "Yormak"
       ],
@@ -3927,7 +3681,6 @@
       "word": "Ink",
       "translation": "Mürekkeplemek",
       "meanings": [
-        "Mürekkeplemek",
         "(bir sözleşmeyi vb) imzalamak",
         "Mürekkebini doldurmak"
       ],
@@ -3941,7 +3694,6 @@
       "word": "Cast",
       "translation": "Dökmek",
       "meanings": [
-        "Dökmek",
         "Döküm"
       ],
       "sentence": "Foundry workers melt recycled bronze and cast memorial plaques in heatproof moulds.",
@@ -3957,7 +3709,6 @@
       "word": "Bargain",
       "translation": "Kelepir",
       "meanings": [
-        "Kelepir",
         "Pazarlık",
         "Değiş tokuş etmek"
       ],
@@ -3974,7 +3725,6 @@
       "word": "Curved",
       "translation": "Eğimli",
       "meanings": [
-        "Eğimli",
         "Kavisli",
         "Eğilmiş"
       ],
@@ -3992,7 +3742,6 @@
       "word": "Illusion",
       "translation": "Kuruntu",
       "meanings": [
-        "Kuruntu",
         "Yalan",
         "Hayal"
       ],
@@ -4009,7 +3758,6 @@
       "word": "Junior",
       "translation": "İki kişiden küçük olanı",
       "meanings": [
-        "İki kişiden küçük olanı",
         "Mevki veya kıdemce küçük olan kimse",
         "Yaşça küçük kimse"
       ],
@@ -4028,7 +3776,6 @@
       "word": "Primarily",
       "translation": "Öncelikle",
       "meanings": [
-        "Öncelikle",
         "İlk olarak",
         "Başlıca"
       ],
@@ -4045,7 +3792,6 @@
       "word": "Demonstrate",
       "translation": "İspat etmek",
       "meanings": [
-        "İspat etmek",
         "Göstermek",
         "Kanıtlamak"
       ],
@@ -4062,7 +3808,6 @@
       "word": "Inspector",
       "translation": "Müfettiş",
       "meanings": [
-        "Müfettiş",
         "Denetmen",
         "Denetleyici"
       ],
@@ -4078,7 +3823,6 @@
       "word": "Monitor",
       "translation": "İzlemek",
       "meanings": [
-        "İzlemek",
         "Gözlemek",
         "Takip etmek"
       ],
@@ -4094,7 +3838,6 @@
       "word": "Deny",
       "translation": "Yalanlamak",
       "meanings": [
-        "Yalanlamak",
         "İnkar etmek",
         "Reddetmek"
       ],
@@ -4113,7 +3856,6 @@
       "word": "Edition",
       "translation": "Yayım",
       "meanings": [
-        "Yayım",
         "Nüsha",
         "Edisyon"
       ],
@@ -4127,7 +3869,6 @@
       "word": "Construction",
       "translation": "Yapı",
       "meanings": [
-        "Yapı",
         "İnşaat",
         "İnşa"
       ],
@@ -4144,7 +3885,6 @@
       "word": "Constant",
       "translation": "Sabit",
       "meanings": [
-        "Sabit",
         "Durağan",
         "Değişmez"
       ],
@@ -4161,7 +3901,6 @@
       "word": "Engage",
       "translation": "Angaje etmek",
       "meanings": [
-        "Angaje etmek",
         "Bağlanmak",
         "İşgal etmek"
       ],
@@ -4181,7 +3920,6 @@
       "word": "Probable",
       "translation": "Olası",
       "meanings": [
-        "Olası",
         "Muhtemel",
         "Olasılı"
       ],
@@ -4200,7 +3938,6 @@
       "word": "Annual",
       "translation": "Senelik",
       "meanings": [
-        "Senelik",
         "Yıllık",
         "Bir yıllık ömrü olan bitki"
       ],
@@ -4216,7 +3953,6 @@
       "word": "Basement",
       "translation": "Bodrum",
       "meanings": [
-        "Bodrum",
         "Taban",
         "Oturtmalık"
       ],
@@ -4230,7 +3966,6 @@
       "word": "Crisis",
       "translation": "Bunalım",
       "meanings": [
-        "Bunalım",
         "Buhran",
         "Kriz"
       ],
@@ -4244,7 +3979,6 @@
       "word": "Corporate",
       "translation": "Şirkete ait",
       "meanings": [
-        "Şirkete ait",
         "Kurumsal",
         "Tüzel"
       ],
@@ -4261,7 +3995,6 @@
       "word": "Metaphor",
       "translation": "Metafor",
       "meanings": [
-        "Metafor",
         "Mecaz",
         "İğretileme"
       ],
@@ -4275,7 +4008,6 @@
       "word": "Alongside",
       "translation": "Yanına",
       "meanings": [
-        "Yanına",
         "Yanı sıra",
         "Yan yana"
       ],
@@ -4291,7 +4023,6 @@
       "word": "Massive",
       "translation": "Cüsseli",
       "meanings": [
-        "Cüsseli",
         "İri",
         "Çok büyük"
       ],
@@ -4308,7 +4039,6 @@
       "word": "Nowadays",
       "translation": "Bu günlerde",
       "meanings": [
-        "Bu günlerde",
         "Şimdiki zaman",
         "Bu sıralar"
       ],
@@ -4325,7 +4055,6 @@
       "word": "Maximum",
       "translation": "Maksimum",
       "meanings": [
-        "Maksimum",
         "Azami"
       ],
       "sentence": "This alpine cable car carries a maximum load of forty passengers per trip.",
@@ -4344,7 +4073,6 @@
       "word": "Isolate",
       "translation": "Soyutlamak",
       "meanings": [
-        "Soyutlamak",
         "Tecrit etmek",
         "Arıtmak"
       ],
@@ -4358,7 +4086,6 @@
       "word": "Pile",
       "translation": "Yığın",
       "meanings": [
-        "Yığın",
         "Tepeleme doldurmak",
         "İstif etmek"
       ],
@@ -4375,7 +4102,6 @@
       "word": "Nearby",
       "translation": "Yakında",
       "meanings": [
-        "Yakında",
         "Yakındaki",
         "Yakın"
       ],
@@ -4391,7 +4117,6 @@
       "word": "Capable",
       "translation": "Yetenekli",
       "meanings": [
-        "Yetenekli",
         "Becerikli",
         "Kabiliyetli"
       ],
@@ -4408,7 +4133,6 @@
       "word": "Analyst",
       "translation": "Çözümlemeci",
       "meanings": [
-        "Çözümlemeci",
         "Analist",
         "Araştırmacı"
       ],
@@ -4422,7 +4146,6 @@
       "word": "Gorgeous",
       "translation": "Muhteşem",
       "meanings": [
-        "Muhteşem",
         "Debdebeli",
         "Görkemli"
       ],
@@ -4438,7 +4161,6 @@
       "word": "Institute",
       "translation": "Enstitü",
       "meanings": [
-        "Enstitü",
         "Kurmak",
         "Tayin etmek"
       ],
@@ -4455,7 +4177,6 @@
       "word": "Fame",
       "translation": "Nam",
       "meanings": [
-        "Nam",
         "Ün",
         "Şöhret"
       ],
@@ -4469,7 +4190,6 @@
       "word": "Advance",
       "translation": "Terfi ettirmek",
       "meanings": [
-        "Terfi ettirmek",
         "Avans vermek",
         "Geliştirmek"
       ],
@@ -4489,7 +4209,6 @@
       "word": "Moral",
       "translation": "Ahlaki",
       "meanings": [
-        "Ahlaki",
         "Manevi",
         "Prensip sahibi"
       ],
@@ -4506,7 +4225,6 @@
       "word": "Debate",
       "translation": "Çekişmek",
       "meanings": [
-        "Çekişmek",
         "Çekişme",
         "Tartışma"
       ],
@@ -4523,7 +4241,6 @@
       "word": "Dump",
       "translation": "Çöplük",
       "meanings": [
-        "Çöplük",
         "İndirmek",
         "Yığmak"
       ],
@@ -4540,7 +4257,6 @@
       "word": "Minority",
       "translation": "Azınlık",
       "meanings": [
-        "Azınlık",
         "Azlık",
         "Reşit olmama"
       ],
@@ -4557,7 +4273,6 @@
       "word": "Dismiss",
       "translation": "Azletmek",
       "meanings": [
-        "Azletmek",
         "Kovmak",
         "İşten atmak"
       ],
@@ -4577,7 +4292,6 @@
       "word": "Initiative",
       "translation": "Girişkenlik",
       "meanings": [
-        "Girişkenlik",
         "Girişim",
         "Önayak olma"
       ],
@@ -4594,7 +4308,6 @@
       "word": "Circumstance",
       "translation": "Durum",
       "meanings": [
-        "Durum",
         "Hal",
         "Vaziyet"
       ],
@@ -4611,7 +4324,6 @@
       "word": "Infection",
       "translation": "Enfeksiyon",
       "meanings": [
-        "Enfeksiyon",
         "Sirayet",
         "İltihap"
       ],
@@ -4627,7 +4339,6 @@
       "word": "Cable",
       "translation": "Kablo",
       "meanings": [
-        "Kablo",
         "Kablo ile bağlamak",
         "Telgraf çekmek"
       ],
@@ -4644,7 +4355,6 @@
       "word": "Desire",
       "translation": "İstek duymak",
       "meanings": [
-        "İstek duymak",
         "Arzulamak",
         "Arzu etmek"
       ],
@@ -4661,7 +4371,6 @@
       "word": "Depressing",
       "translation": "Bunaltıcı",
       "meanings": [
-        "Bunaltıcı",
         "Üzücü",
         "Acıklı"
       ],
@@ -4678,7 +4387,6 @@
       "word": "Prime",
       "translation": "Astar vurmak",
       "meanings": [
-        "Astar vurmak",
         "Kurmak",
         "Nasıl cevap vermesi gerektiğini önceden söylemek (birine)"
       ],
@@ -4695,7 +4403,6 @@
       "word": "Parliament",
       "translation": "Meclis",
       "meanings": [
-        "Meclis",
         "Parlamento"
       ],
       "sentence": "Following months of public consultation, parliament voted to expand paid parental leave.",
@@ -4708,7 +4415,6 @@
       "word": "Outfit",
       "translation": "Donatmak",
       "meanings": [
-        "Donatmak",
         "Teçhiz etmek",
         "Donatı"
       ],
@@ -4724,7 +4430,6 @@
       "word": "Icon",
       "translation": "İkona",
       "meanings": [
-        "İkona",
         "Dini resim",
         "Put"
       ],
@@ -4741,7 +4446,6 @@
       "word": "Extension",
       "translation": "Uzatma",
       "meanings": [
-        "Uzatma",
         "Genişletme",
         "Verme (yardım/kredi vb)"
       ],
@@ -4760,7 +4464,6 @@
       "word": "Assessment",
       "translation": "Değerlendirme",
       "meanings": [
-        "Değerlendirme",
         "Değerleme",
         "Tayin etme (para miktarını)"
       ],
@@ -4777,7 +4480,6 @@
       "word": "Monster",
       "translation": "Gaddar adam",
       "meanings": [
-        "Gaddar adam",
         "Canavar",
         "Ucube"
       ],
@@ -4794,7 +4496,6 @@
       "word": "Gradually",
       "translation": "Yavaş yavaş",
       "meanings": [
-        "Yavaş yavaş",
         "Gitgide",
         "Derece derece"
       ],
@@ -4808,7 +4509,6 @@
       "word": "Partnership",
       "translation": "Ortaklık",
       "meanings": [
-        "Ortaklık",
         "Mukarada",
         "Mudaraba"
       ],
@@ -4822,7 +4522,6 @@
       "word": "Evident",
       "translation": "Belli",
       "meanings": [
-        "Belli",
         "Vazıh",
         "Açık"
       ],
@@ -4839,7 +4538,6 @@
       "word": "Accurate",
       "translation": "Doğru",
       "meanings": [
-        "Doğru",
         "Kesin",
         "Dakik"
       ],
@@ -4856,7 +4554,6 @@
       "word": "Probability",
       "translation": "Olasılık",
       "meanings": [
-        "Olasılık",
         "İhtimal"
       ],
       "sentence": "Seismologists calculated a high probability of moderate aftershocks throughout the coming week.",
@@ -4871,7 +4568,6 @@
       "word": "Opposed",
       "translation": "Karşıt",
       "meanings": [
-        "Karşıt",
         "Aleyhtar",
         "Zıt"
       ],
@@ -4888,7 +4584,6 @@
       "word": "Consultant",
       "translation": "Danışman",
       "meanings": [
-        "Danışman",
         "Konsültan",
         "İki yüzlü"
       ],
@@ -4904,7 +4599,6 @@
       "word": "Moving",
       "translation": "Hareketli",
       "meanings": [
-        "Hareketli",
         "Duygulandırma",
         "Hareket etme"
       ],
@@ -4923,7 +4617,6 @@
       "word": "Literally",
       "translation": "Kelime kelime",
       "meanings": [
-        "Kelime kelime",
         "Gerçekten",
         "Motamot"
       ],
@@ -4939,7 +4632,6 @@
       "word": "Comprehensive",
       "translation": "Etraflı",
       "meanings": [
-        "Etraflı",
         "Kapsamlı",
         "Tam veya her şey dahil"
       ],
@@ -4956,7 +4648,6 @@
       "word": "Landing",
       "translation": "İnme",
       "meanings": [
-        "İnme",
         "Karaya çıkarma",
         "Karaya çıkma"
       ],
@@ -4970,7 +4661,6 @@
       "word": "Income",
       "translation": "Gelir",
       "meanings": [
-        "Gelir",
         "Kazanç",
         "Varidat"
       ],
@@ -4986,7 +4676,6 @@
       "word": "Convinced",
       "translation": "İnandırılan",
       "meanings": [
-        "İnandırılan",
         "İnandırılmış",
         "Kani"
       ],
@@ -5003,7 +4692,6 @@
       "word": "Dominant",
       "translation": "Baskın",
       "meanings": [
-        "Baskın",
         "Hakim",
         "Egemen"
       ],
@@ -5022,7 +4710,6 @@
       "word": "Mate",
       "translation": "Mat",
       "meanings": [
-        "Mat",
         "Ahbap",
         "Eş olmak"
       ],
@@ -5039,7 +4726,6 @@
       "word": "Capture",
       "translation": "Esir almak",
       "meanings": [
-        "Esir almak",
         "Ele geçirmek",
         "Tutsak etmek"
       ],
@@ -5056,7 +4742,6 @@
       "word": "Blame",
       "translation": "Suçlamak",
       "meanings": [
-        "Suçlamak",
         "Ayıplamak",
         "Kabahat"
       ],
@@ -5076,7 +4761,6 @@
       "word": "Disabled",
       "translation": "Sakat",
       "meanings": [
-        "Sakat",
         "Engelli",
         "Özürlü"
       ],
@@ -5093,7 +4777,6 @@
       "word": "Decent",
       "translation": "Edepli",
       "meanings": [
-        "Edepli",
         "İyi",
         "Düzgün"
       ],
@@ -5110,7 +4793,6 @@
       "word": "Adopt",
       "translation": "Evlat edinmek",
       "meanings": [
-        "Evlat edinmek",
         "Benimsemek",
         "Çalmak"
       ],
@@ -5127,7 +4809,6 @@
       "word": "Deposit",
       "translation": "Emanet",
       "meanings": [
-        "Emanet",
         "Depozito",
         "Çökeltmek"
       ],
@@ -5147,7 +4828,6 @@
       "word": "Outstanding",
       "translation": "Üstün",
       "meanings": [
-        "Üstün",
         "Göze çarpan",
         "Seçkin"
       ],
@@ -5164,7 +4844,6 @@
       "word": "Emission",
       "translation": "Emisyon",
       "meanings": [
-        "Emisyon",
         "Çıkarma",
         "Yayınlama"
       ],
@@ -5180,7 +4859,6 @@
       "word": "Facility",
       "translation": "Tesis",
       "meanings": [
-        "Tesis",
         "Suhulet",
         "Vasıta"
       ],
@@ -5197,7 +4875,6 @@
       "word": "Convey",
       "translation": "İletmek",
       "meanings": [
-        "İletmek",
         "Geçirmek",
         "Ulaştırmak"
       ],
@@ -5214,7 +4891,6 @@
       "word": "Accountant",
       "translation": "Muhasebeci",
       "meanings": [
-        "Muhasebeci",
         "Sayışman",
         "Hesap uzmanı"
       ],
@@ -5230,7 +4906,6 @@
       "word": "Penalty",
       "translation": "Ceza",
       "meanings": [
-        "Ceza",
         "Cereme",
         "Para cezası"
       ],
@@ -5246,7 +4921,6 @@
       "word": "Nerve",
       "translation": "Sinir",
       "meanings": [
-        "Sinir",
         "Cesaret vermek",
         "Cesaretlendirmek"
       ],
@@ -5263,7 +4937,6 @@
       "word": "Electronics",
       "translation": "Elektronik bilimi",
       "meanings": [
-        "Elektronik bilimi",
         "Elektronik"
       ],
       "sentence": "Studying modern electronics taught her how microprocessors control household appliances and medical devices.",
@@ -5276,7 +4949,6 @@
       "word": "Opening",
       "translation": "Açma",
       "meanings": [
-        "Açma",
         "Açılış",
         "Ağız"
       ],
@@ -5295,7 +4967,6 @@
       "word": "Nursing",
       "translation": "Bakma",
       "meanings": [
-        "Bakma",
         "Doğum",
         "Emzirme"
       ],
@@ -5309,7 +4980,6 @@
       "word": "Bet",
       "translation": "İddiaya girmek",
       "meanings": [
-        "İddiaya girmek",
         "İddia",
         "Bahis"
       ],
@@ -5325,7 +4995,6 @@
       "word": "Critical",
       "translation": "Kritik",
       "meanings": [
-        "Kritik",
         "Ciddi",
         "Hassas"
       ],
@@ -5342,7 +5011,6 @@
       "word": "Globalization",
       "translation": "Globalleşme",
       "meanings": [
-        "Globalleşme",
         "Küreselleşme"
       ],
       "sentence": "Rapid globalization connected distant textile workshops directly to consumers on every continent.",
@@ -5355,7 +5023,6 @@
       "word": "Entrepreneur",
       "translation": "Müteşebbis",
       "meanings": [
-        "Müteşebbis",
         "Girişimci"
       ],
       "sentence": "The young entrepreneur turned recycled fishing nets into durable frames for prescription glasses.",
@@ -5367,9 +5034,7 @@
       "id": "B2-47-5",
       "word": "Litre",
       "translation": "Litre",
-      "meanings": [
-        "Litre"
-      ],
+      "meanings": [],
       "sentence": "One litre of pure olive oil requires several kilograms of freshly harvested olives.",
       "synonyms": [],
       "opposites": [],
@@ -5380,7 +5045,6 @@
       "word": "Circuit",
       "translation": "Çevrim",
       "meanings": [
-        "Çevrim",
         "Devretmek",
         "Dolaşmak"
       ],
@@ -5397,7 +5061,6 @@
       "word": "Criterion",
       "translation": "Kriter",
       "meanings": [
-        "Kriter",
         "Mikyas",
         "Ayırıcı özellik"
       ],
@@ -5414,7 +5077,6 @@
       "word": "Gaming",
       "translation": "Kumar",
       "meanings": [
-        "Kumar",
         "Kumarbazlık",
         "Kumar oynama"
       ],
@@ -5431,7 +5093,6 @@
       "word": "Expertise",
       "translation": "Uzman görüşü sunmak",
       "meanings": [
-        "Uzman görüşü sunmak",
         "Uzluk",
         "Ustalık"
       ],
@@ -5445,7 +5106,6 @@
       "word": "Approve",
       "translation": "Onaylamak",
       "meanings": [
-        "Onaylamak",
         "Beğenmek",
         "Kabul etmek"
       ],
@@ -5462,11 +5122,10 @@
     {
       "id": "B2-25-5",
       "word": "Domestic",
-      "translation": "İç",
+      "translation": "Yurt içi",
       "meanings": [
-        "İç",
         "Evcil",
-        "Hizmetçi"
+        "Aile içi"
       ],
       "sentence": "Cheaper rail passes boosted domestic tourism to historic towns across the interior.",
       "synonyms": [
@@ -5483,7 +5142,6 @@
       "word": "Defend",
       "translation": "Savunmak",
       "meanings": [
-        "Savunmak",
         "Korumak",
         "Kanat açmak"
       ],
@@ -5502,7 +5160,6 @@
       "word": "Crop",
       "translation": "Mahsul",
       "meanings": [
-        "Mahsul",
         "Ekin",
         "Kesmek"
       ],
@@ -5519,7 +5176,6 @@
       "word": "Evolution",
       "translation": "Evrim",
       "meanings": [
-        "Evrim",
         "Gelişim",
         "Arka arkaya gelme"
       ],
@@ -5535,7 +5191,6 @@
       "word": "Impose",
       "translation": "(yasa vb) uygulamaya koymak",
       "meanings": [
-        "(yasa vb) uygulamaya koymak",
         "Yük olmak",
         "Dayatmak"
       ],
@@ -5552,7 +5207,6 @@
       "word": "Fever",
       "translation": "Ateş",
       "meanings": [
-        "Ateş",
         "Ateşlenmek",
         "Telaş"
       ],
@@ -5566,7 +5220,6 @@
       "word": "Exclude",
       "translation": "Dışlamak",
       "meanings": [
-        "Dışlamak",
         "Hariç tutmak",
         "Dahil etmemek"
       ],
@@ -5586,7 +5239,6 @@
       "word": "Overseas",
       "translation": "Denizlerin ötesinde bulunan ülke vb",
       "meanings": [
-        "Denizlerin ötesinde bulunan ülke vb",
         "Ülke dışı",
         "Yurtdışı"
       ],
@@ -5603,7 +5255,6 @@
       "word": "Incorporate",
       "translation": "Firma kurmak",
       "meanings": [
-        "Firma kurmak",
         "İçermek",
         "Anonim şirket haline getirmek"
       ],
@@ -5620,7 +5271,6 @@
       "word": "Extract",
       "translation": "Özünü çıkarmak",
       "meanings": [
-        "Özünü çıkarmak",
         "Almak",
         "Diş çekmek"
       ],
@@ -5637,7 +5287,6 @@
       "word": "Numerous",
       "translation": "Sayısız",
       "meanings": [
-        "Sayısız",
         "Birçok",
         "Pek çok"
       ],
@@ -5653,7 +5302,6 @@
       "word": "Cute",
       "translation": "Sevimli",
       "meanings": [
-        "Sevimli",
         "Şirin",
         "Zeki"
       ],
@@ -5670,7 +5318,6 @@
       "word": "Civil",
       "translation": "Sivil",
       "meanings": [
-        "Sivil",
         "Kamu",
         "Nezaketli"
       ],
@@ -5689,7 +5336,6 @@
       "word": "Activate",
       "translation": "Çalıştırmak",
       "meanings": [
-        "Çalıştırmak",
         "Etkinleştirmek",
         "Etkin kılmak"
       ],
@@ -5706,7 +5352,6 @@
       "word": "Civilization",
       "translation": "Uygarlık",
       "meanings": [
-        "Uygarlık",
         "Medeniyet",
         "Uygarlaşma"
       ],
@@ -5720,7 +5365,6 @@
       "word": "Hunting",
       "translation": "Avlama",
       "meanings": [
-        "Avlama",
         "Avcılık",
         "Av"
       ],
@@ -5737,7 +5381,6 @@
       "word": "Accomplish",
       "translation": "Başarıyla tamamlamak",
       "meanings": [
-        "Başarıyla tamamlamak",
         "Sonuçlandırmak",
         "Sonunu getirmek"
       ],
@@ -5754,7 +5397,6 @@
       "word": "Evolve",
       "translation": "Evrim geçirmek",
       "meanings": [
-        "Evrim geçirmek",
         "Yavaş yavaş gelişmek",
         "Gelişmek"
       ],
@@ -5770,7 +5412,6 @@
       "word": "Drag",
       "translation": "Sürüklemek",
       "meanings": [
-        "Sürüklemek",
         "Çekmek",
         "Bulaştırmak"
       ],
@@ -5787,7 +5428,6 @@
       "word": "Appropriately",
       "translation": "Uygun olarak",
       "meanings": [
-        "Uygun olarak",
         "Uygun bir şekilde",
         "Gereğine uygun"
       ],
@@ -5801,7 +5441,6 @@
       "word": "Anniversary",
       "translation": "Yıl dönümü",
       "meanings": [
-        "Yıl dönümü",
         "Yıl dönümü kutlaması"
       ],
       "sentence": "The symphony marked its fiftieth anniversary with a free open-air concert in the park.",
@@ -5814,7 +5453,6 @@
       "word": "Economist",
       "translation": "Ekonomist",
       "meanings": [
-        "Ekonomist",
         "İktisatçı"
       ],
       "sentence": "A leading labour economist predicted that green manufacturing would create thousands of skilled jobs.",
@@ -5827,7 +5465,6 @@
       "word": "Lively",
       "translation": "Canlı",
       "meanings": [
-        "Canlı",
         "Heyecanlandırıcı",
         "Civelek"
       ],
@@ -5846,7 +5483,6 @@
       "word": "Mission",
       "translation": "Vazife",
       "meanings": [
-        "Vazife",
         "Misyon",
         "Görev"
       ],
@@ -5863,7 +5499,6 @@
       "word": "Barrier",
       "translation": "Set",
       "meanings": [
-        "Set",
         "Bariyer",
         "Hail"
       ],
@@ -5877,7 +5512,6 @@
       "word": "Landscape",
       "translation": "Manzara",
       "meanings": [
-        "Manzara",
         "Peyzaj",
         "Bahçe düzenlemek"
       ],
@@ -5891,7 +5525,6 @@
       "word": "Cabin",
       "translation": "Kabin",
       "meanings": [
-        "Kabin",
         "Tahdit etmek",
         "Küçük bir yere kapamak"
       ],
@@ -5905,7 +5538,6 @@
       "word": "Disability",
       "translation": "Malullük",
       "meanings": [
-        "Malullük",
         "Sakatlık",
         "Yetkisizlik"
       ],
@@ -5921,7 +5553,6 @@
       "word": "Overcome",
       "translation": "Üstesinden gelmek",
       "meanings": [
-        "Üstesinden gelmek",
         "Aşmak",
         "Alt etmek"
       ],
@@ -5938,7 +5569,6 @@
       "word": "Badge",
       "translation": "Rozet",
       "meanings": [
-        "Rozet",
         "Rozet takmak",
         "İşaretlemek"
       ],
@@ -5952,7 +5582,6 @@
       "word": "Lately",
       "translation": "Son zamanlarda",
       "meanings": [
-        "Son zamanlarda",
         "Geçenlerde",
         "Son günlerde"
       ],
@@ -5968,7 +5597,6 @@
       "word": "Investment",
       "translation": "Yatırım",
       "meanings": [
-        "Yatırım",
         "Kuşatma",
         "Muhasara"
       ],
@@ -5982,7 +5610,6 @@
       "word": "Efficient",
       "translation": "Etkili",
       "meanings": [
-        "Etkili",
         "Liyakatli",
         "Verimli"
       ],
@@ -5999,7 +5626,6 @@
       "word": "Concerned",
       "translation": "İlgili",
       "meanings": [
-        "İlgili",
         "Endişeli"
       ],
       "sentence": "Concerned parents petitioned the council for a pedestrian crossing outside the primary school.",
@@ -6015,7 +5641,6 @@
       "word": "Pause",
       "translation": "Duraklamak",
       "meanings": [
-        "Duraklamak",
         "Ara vermek",
         "Durma"
       ],
@@ -6032,7 +5657,6 @@
       "word": "Deliberately",
       "translation": "Kasten",
       "meanings": [
-        "Kasten",
         "Bilerek",
         "Kasti olarak"
       ],
@@ -6046,7 +5670,6 @@
       "word": "Crash",
       "translation": "Çarpışmak",
       "meanings": [
-        "Çarpışmak",
         "Çarpmak",
         "Kırılma"
       ],
@@ -6063,7 +5686,6 @@
       "word": "Outline",
       "translation": "Taslağını çizmek",
       "meanings": [
-        "Taslağını çizmek",
         "Anahatlarıyla çizmek",
         "Özetlemek"
       ],
@@ -6080,7 +5702,6 @@
       "word": "Agenda",
       "translation": "Gündem",
       "meanings": [
-        "Gündem",
         "Ajanda",
         "Görüşülecek işler"
       ],
@@ -6096,7 +5717,6 @@
       "word": "Empire",
       "translation": "İmparatorluk",
       "meanings": [
-        "İmparatorluk",
         "İmparatorluk ile ilgili"
       ],
       "sentence": "Roman roads connected distant provinces of the empire from Scotland to Mesopotamia.",
@@ -6109,7 +5729,6 @@
       "word": "Initial",
       "translation": "İlk harf",
       "meanings": [
-        "İlk harf",
         "Baş harf",
         "Baştaki"
       ],
@@ -6125,7 +5744,6 @@
       "word": "Limitation",
       "translation": "Kısıtlama",
       "meanings": [
-        "Kısıtlama",
         "Sınırlama",
         "Limit"
       ],
@@ -6141,7 +5759,6 @@
       "word": "Evaluation",
       "translation": "Değerlendirme",
       "meanings": [
-        "Değerlendirme",
         "Ölçüm",
         "Değer tahmini"
       ],
@@ -6157,7 +5774,6 @@
       "word": "Diverse",
       "translation": "Çeşit çeşit",
       "meanings": [
-        "Çeşit çeşit",
         "Türlü",
         "Değişik"
       ],
@@ -6174,7 +5790,6 @@
       "word": "Dairy",
       "translation": "Mandıra",
       "meanings": [
-        "Mandıra",
         "Sütçü(dükkanı)",
         "Sütçü dükkanı"
       ],
@@ -6188,7 +5803,6 @@
       "word": "Cheer",
       "translation": "Neşelendirmek",
       "meanings": [
-        "Neşelendirmek",
         "Neşe",
         "Şenlendirmek"
       ],
@@ -6207,7 +5821,6 @@
       "word": "Compose",
       "translation": "Bestelemek",
       "meanings": [
-        "Bestelemek",
         "Oluşturmak",
         "(aralarındaki anlaşmazlıkları) gidermek"
       ],
@@ -6224,7 +5837,6 @@
       "word": "Demand",
       "translation": "Talep etmek",
       "meanings": [
-        "Talep etmek",
         "Talepte bulunmak",
         "Talep"
       ],
@@ -6244,7 +5856,6 @@
       "word": "Dig",
       "translation": "Kazmak",
       "meanings": [
-        "Kazmak",
         "Kazı yapmak"
       ],
       "sentence": "Archaeologists began to dig gentle test trenches across the hilltop meadow at sunrise.",
@@ -6260,7 +5871,6 @@
       "word": "Attachment",
       "translation": "Muhabbet",
       "meanings": [
-        "Muhabbet",
         "İlgi",
         "Bağlılık"
       ],
@@ -6277,7 +5887,6 @@
       "word": "Modify",
       "translation": "Tamlamak",
       "meanings": [
-        "Tamlamak",
         "Değişmek",
         "Değişiklik yapmak"
       ],
@@ -6293,7 +5902,6 @@
       "word": "Association",
       "translation": "Birlik",
       "meanings": [
-        "Birlik",
         "Dernek",
         "Birleşme"
       ],
@@ -6310,7 +5918,6 @@
       "word": "Finance",
       "translation": "Finanse etmek",
       "meanings": [
-        "Finanse etmek",
         "Maliye",
         "Finans"
       ],
@@ -6324,7 +5931,6 @@
       "word": "Obligation",
       "translation": "Yükümlülük",
       "meanings": [
-        "Yükümlülük",
         "Mecburiyet",
         "Zorunluluk"
       ],
@@ -6341,7 +5947,6 @@
       "word": "Destruction",
       "translation": "Tahribat",
       "meanings": [
-        "Tahribat",
         "İmha",
         "Yıkım"
       ],
@@ -6358,7 +5963,6 @@
       "word": "Expansion",
       "translation": "Genleşme",
       "meanings": [
-        "Genleşme",
         "İlerleme",
         "Gelişme"
       ],
@@ -6374,7 +5978,6 @@
       "word": "Fellow",
       "translation": "Herif",
       "meanings": [
-        "Herif",
         "Hemcins",
         "Bir bilim kurumunun üyesi"
       ],
@@ -6391,7 +5994,6 @@
       "word": "Contribution",
       "translation": "Katkı",
       "meanings": [
-        "Katkı",
         "Bağış",
         "Aidat"
       ],
@@ -6408,7 +6010,6 @@
       "word": "Enhance",
       "translation": "Arttırmak",
       "meanings": [
-        "Arttırmak",
         "Yükseltmek",
         "Artırmak"
       ],
@@ -6424,7 +6025,6 @@
       "word": "Expectation",
       "translation": "Beklenti",
       "meanings": [
-        "Beklenti",
         "Ümit",
         "Olasılık"
       ],
@@ -6441,7 +6041,6 @@
       "word": "Emerge",
       "translation": "Yücelmek",
       "meanings": [
-        "Yücelmek",
         "Çıkmak",
         "Meydana çıkmak"
       ],
@@ -6457,7 +6056,6 @@
       "word": "Offend",
       "translation": "Rencide etmek",
       "meanings": [
-        "Rencide etmek",
         "Suç işlemek",
         "Küstürmek"
       ],
@@ -6474,7 +6072,6 @@
       "word": "Comfort",
       "translation": "Rahatlık",
       "meanings": [
-        "Rahatlık",
         "Konfor",
         "Rahat"
       ],
@@ -6491,7 +6088,6 @@
       "word": "Accurately",
       "translation": "Kesin olarak",
       "meanings": [
-        "Kesin olarak",
         "Tam olarak",
         "Doğru olarak"
       ],
@@ -6505,7 +6101,6 @@
       "word": "Bound",
       "translation": "Zıplaya zıplaya gitmek",
       "meanings": [
-        "Zıplaya zıplaya gitmek",
         "Zıplamak",
         "Sıçramak"
       ],
@@ -6524,7 +6119,6 @@
       "word": "Formation",
       "translation": "Oluşum",
       "meanings": [
-        "Oluşum",
         "Biçimlendirme",
         "Yapım"
       ],
@@ -6541,7 +6135,6 @@
       "word": "Consideration",
       "translation": "Düşünce",
       "meanings": [
-        "Düşünce",
         "Değerlendirme",
         "Düşünme"
       ],
@@ -6558,7 +6151,6 @@
       "word": "Faith",
       "translation": "Güven",
       "meanings": [
-        "Güven",
         "İnanç",
         "İman"
       ],
@@ -6575,7 +6167,6 @@
       "word": "Homeless",
       "translation": "Evsiz",
       "meanings": [
-        "Evsiz",
         "Evi barkı olmayan",
         "Yurtsuz"
       ],
@@ -6591,7 +6182,6 @@
       "word": "Forbid",
       "translation": "Yasaklamak",
       "meanings": [
-        "Yasaklamak",
         "Olanak vermemek"
       ],
       "sentence": "National park rules strictly forbid lighting open campfires during dry August weeks.",
@@ -6609,7 +6199,6 @@
       "word": "Exploration",
       "translation": "Keşif",
       "meanings": [
-        "Keşif",
         "Araştırma (bir konuyu)"
       ],
       "sentence": "Deep-ocean exploration continues to reveal strange ecosystems thriving around volcanic vents.",
@@ -6622,7 +6211,6 @@
       "word": "Breast",
       "translation": "Meme",
       "meanings": [
-        "Meme",
         "Göğüs",
         "Göğüs germek"
       ],
@@ -6638,7 +6226,6 @@
       "word": "Core",
       "translation": "Göbek",
       "meanings": [
-        "Göbek",
         "Öz",
         "Çekirdek"
       ],
@@ -6655,7 +6242,6 @@
       "word": "Parade",
       "translation": "Geçit töreni",
       "meanings": [
-        "Geçit töreni",
         "İlan etmek",
         "Gösteri yapmak"
       ],
@@ -6672,7 +6258,6 @@
       "word": "Distribution",
       "translation": "Dağıtma",
       "meanings": [
-        "Dağıtma",
         "Dağılım",
         "Dağıtım"
       ],
@@ -6691,7 +6276,6 @@
       "word": "Crucial",
       "translation": "Çok önemli",
       "meanings": [
-        "Çok önemli",
         "Kritik"
       ],
       "sentence": "Early flood warnings played a crucial role in evacuating riverside schools safely.",
@@ -6707,7 +6291,6 @@
       "word": "Beside",
       "translation": "Yanında",
       "meanings": [
-        "Yanında",
         "Üstelik",
         "Diğer taraftan"
       ],
@@ -6721,7 +6304,6 @@
       "word": "Instance",
       "translation": "Misal",
       "meanings": [
-        "Misal",
         "Örnek",
         "Dava"
       ],
@@ -6738,7 +6320,6 @@
       "word": "Full-time",
       "translation": "Tamgün",
       "meanings": [
-        "Tamgün",
         "Tam gün",
         "Fultaym"
       ],
@@ -6754,7 +6335,6 @@
       "word": "Neat",
       "translation": "Düzenli",
       "meanings": [
-        "Düzenli",
         "Tertipli",
         "Sek"
       ],
@@ -6771,7 +6351,6 @@
       "word": "Artificial",
       "translation": "Yapma",
       "meanings": [
-        "Yapma",
         "Yapay",
         "Suni"
       ],
@@ -6790,7 +6369,6 @@
       "word": "Exposure",
       "translation": "Teşhir",
       "meanings": [
-        "Teşhir",
         "Maruz bırakma",
         "Poz"
       ],
@@ -6807,7 +6385,6 @@
       "word": "Majority",
       "translation": "Çoğunluk",
       "meanings": [
-        "Çoğunluk",
         "Erginlik",
         "Rüşt"
       ],
@@ -6825,7 +6402,6 @@
       "word": "Bug",
       "translation": "Böcek",
       "meanings": [
-        "Böcek",
         "Can sıkmak",
         "Canını sıkmak"
       ],
@@ -6839,7 +6415,6 @@
       "word": "Notebook",
       "translation": "Defter",
       "meanings": [
-        "Defter",
         "Not defteri"
       ],
       "sentence": "The field botanist sketched rare alpine wildflowers inside a waterproof leather notebook.",
@@ -6852,7 +6427,6 @@
       "word": "Ownership",
       "translation": "Mülkiyet",
       "meanings": [
-        "Mülkiyet",
         "Sahiplik",
         "(arazi/bina için) mülkiyet"
       ],
@@ -6868,7 +6442,6 @@
       "word": "Diversity",
       "translation": "Çeşitlilik",
       "meanings": [
-        "Çeşitlilik",
         "Değişik tür",
         "Çeşit"
       ],
@@ -6884,7 +6457,6 @@
       "word": "Additionally",
       "translation": "Bundan başka",
       "meanings": [
-        "Bundan başka",
         "İlaveten",
         "Ayrıca"
       ],
@@ -6898,7 +6470,6 @@
       "word": "Interaction",
       "translation": "Etkileşim",
       "meanings": [
-        "Etkileşim",
         "Birbirini etkileme",
         "Karşılıklı etkilenme"
       ],
@@ -6912,7 +6483,6 @@
       "word": "Fraud",
       "translation": "Sahtekarlık",
       "meanings": [
-        "Sahtekarlık",
         "Dolandırıcılık",
         "Aldatma"
       ],
@@ -6928,7 +6498,6 @@
       "word": "Deserve",
       "translation": "Hak etmek",
       "meanings": [
-        "Hak etmek",
         "Layık olmak",
         "Hak kazanmak"
       ],
@@ -6945,7 +6514,6 @@
       "word": "Convincing",
       "translation": "İnandırıcı",
       "meanings": [
-        "İnandırıcı",
         "İkna edici",
         "İkna"
       ],
@@ -6962,7 +6530,6 @@
       "word": "Oxygen",
       "translation": "Oksitlenme",
       "meanings": [
-        "Oksitlenme",
         "Oksijen"
       ],
       "sentence": "Exposed iron railings react slowly with damp air and oxygen, causing surface oxidation.",
@@ -6975,7 +6542,6 @@
       "word": "Pity",
       "translation": "Acımak",
       "meanings": [
-        "Acımak",
         "Merhamet etmek",
         "Şefkat"
       ],
@@ -6992,7 +6558,6 @@
       "word": "Precious",
       "translation": "Değerli",
       "meanings": [
-        "Değerli",
         "Kıymetli",
         "Pahalı"
       ],
@@ -7009,7 +6574,6 @@
       "word": "Bullet",
       "translation": "Mermi",
       "meanings": [
-        "Mermi",
         "Kurşun",
         "İm"
       ],
@@ -7025,7 +6589,6 @@
       "word": "Debt",
       "translation": "Borç",
       "meanings": [
-        "Borç",
         "Suç",
         "Hesap"
       ],
@@ -7039,7 +6602,6 @@
       "word": "Humour",
       "translation": "Mizah",
       "meanings": [
-        "Mizah",
         "Ayak uydurmak",
         "Eğlendirmek"
       ],
@@ -7056,7 +6618,6 @@
       "word": "Illustrate",
       "translation": "Örneklerle açıklamak",
       "meanings": [
-        "Örneklerle açıklamak",
         "Örneklemek",
         "Resimlendirmek"
       ],
@@ -7072,7 +6633,6 @@
       "word": "Pride",
       "translation": "Gurur",
       "meanings": [
-        "Gurur",
         "Gurur duymak",
         "Tüylerini kabartmak (kuş)"
       ],
@@ -7088,7 +6648,6 @@
       "word": "Grant",
       "translation": "Bağışlamak",
       "meanings": [
-        "Bağışlamak",
         "Hibe etmek",
         "Hibe"
       ],
@@ -7108,7 +6667,6 @@
       "word": "Deadly",
       "translation": "Ölümcül",
       "meanings": [
-        "Ölümcül",
         "Öldürücü",
         "Müthiş"
       ],
@@ -7125,7 +6683,6 @@
       "word": "Inhabitant",
       "translation": "İkamet eden",
       "meanings": [
-        "İkamet eden",
         "Oturan kimse",
         "Oturan"
       ],
@@ -7139,7 +6696,6 @@
       "word": "Commitment",
       "translation": "Bağlılık",
       "meanings": [
-        "Bağlılık",
         "Taahhüt",
         "Söz"
       ],
@@ -7156,7 +6712,6 @@
       "word": "Depressed",
       "translation": "Canı sıkkın",
       "meanings": [
-        "Canı sıkkın",
         "Bunalımlı",
         "Morali bozuk"
       ],
@@ -7173,7 +6728,6 @@
       "word": "Beneficial",
       "translation": "Yararlı",
       "meanings": [
-        "Yararlı",
         "Faydalı",
         "Kazançlı"
       ],
@@ -7190,7 +6744,6 @@
       "word": "Conservation",
       "translation": "Koruma",
       "meanings": [
-        "Koruma",
         "Muhafaza",
         "Doğal kaynakları koruma"
       ],
@@ -7206,7 +6759,6 @@
       "word": "Minister",
       "translation": "Bakan",
       "meanings": [
-        "Bakan",
         "Bakmak",
         "Vaizlik yapmak"
       ],
@@ -7222,7 +6774,6 @@
       "word": "Fabulous",
       "translation": "Efsanevi",
       "meanings": [
-        "Efsanevi",
         "Olağanüstü",
         "Süper"
       ],
@@ -7239,7 +6790,6 @@
       "word": "Navigation",
       "translation": "Navigasyon",
       "meanings": [
-        "Navigasyon",
         "Seyrüsefer",
         "Gemi yolculuğu"
       ],
@@ -7255,7 +6805,6 @@
       "word": "Exceed",
       "translation": "Sınırı aşmak",
       "meanings": [
-        "Sınırı aşmak",
         "Aşmak"
       ],
       "sentence": "Drivers who exceed thirty kilometres per hour near schools receive automatic camera fines.",
@@ -7270,9 +6819,7 @@
       "id": "B2-48-12",
       "word": "Marathon",
       "translation": "Maraton",
-      "meanings": [
-        "Maraton"
-      ],
+      "meanings": [],
       "sentence": "Finishing her first charity marathon at sixty-two inspired everyone in her running club.",
       "synonyms": [],
       "opposites": [],
@@ -7283,7 +6830,6 @@
       "word": "Monthly",
       "translation": "Aylık",
       "meanings": [
-        "Aylık",
         "Aylık dergi",
         "Ayda bir olan"
       ],
@@ -7297,7 +6843,6 @@
       "word": "Artistic",
       "translation": "Sanatçı ruhuna sahip",
       "meanings": [
-        "Sanatçı ruhuna sahip",
         "Artistik",
         "Sanatsal yönü olan"
       ],
@@ -7314,7 +6859,6 @@
       "word": "Discourage",
       "translation": "Cesaretini kırmak",
       "meanings": [
-        "Cesaretini kırmak",
         "Hayal kırıklığına uğratmak",
         "Hevesini kırmak"
       ],
@@ -7332,7 +6876,6 @@
       "word": "Pose",
       "translation": "(tehlike/tehdit) teşkil etmek",
       "meanings": [
-        "(tehlike/tehdit) teşkil etmek",
         "Poz",
         "Konum"
       ],
@@ -7349,7 +6892,6 @@
       "word": "Obesity",
       "translation": "Şişmanlık",
       "meanings": [
-        "Şişmanlık",
         "Aşırı şişmanlık"
       ],
       "sentence": "Public health campaigns encourage regular exercise and balanced school meals to reduce childhood obesity.",
@@ -7361,9 +6903,7 @@
       "id": "B2-35-10",
       "word": "Funding",
       "translation": "Fonlama",
-      "meanings": [
-        "Fonlama"
-      ],
+      "meanings": [],
       "sentence": "Without sufficient government funding, several promising medical research projects will stop before clinical trials.",
       "synonyms": [
         "Support",
@@ -7376,9 +6916,7 @@
       "id": "B2-18-13",
       "word": "Creativity",
       "translation": "Yaratıcılık",
-      "meanings": [
-        "Yaratıcılık"
-      ],
+      "meanings": [],
       "sentence": "Flexible workspaces and open discussions often stimulate creativity among software designers and young architects.",
       "synonyms": [],
       "opposites": [],
@@ -7389,7 +6927,6 @@
       "word": "Perspective",
       "translation": "Bakış açısı",
       "meanings": [
-        "Bakış açısı",
         "Perspektif",
         "Derinlemesine inceleme yeteneği"
       ],
@@ -7406,7 +6943,6 @@
       "word": "Entertaining",
       "translation": "Eğlendirici",
       "meanings": [
-        "Eğlendirici",
         "Eğlenceli",
         "İzaz"
       ],
@@ -7422,7 +6958,6 @@
       "word": "Incorrect",
       "translation": "Yanlış",
       "meanings": [
-        "Yanlış",
         "Doğru olmayan",
         "Uygunsuz"
       ],
@@ -7441,7 +6976,6 @@
       "word": "Coverage",
       "translation": "Kapsam",
       "meanings": [
-        "Kapsam",
         "Olay kaydı",
         "Yayın alanı"
       ],
@@ -7458,7 +6992,6 @@
       "word": "Asset",
       "translation": "Varlık",
       "meanings": [
-        "Varlık",
         "Kazanç",
         "Değerli bir nitelik"
       ],
@@ -7476,7 +7009,6 @@
       "word": "Justice",
       "translation": "Adalet",
       "meanings": [
-        "Adalet",
         "Türe",
         "Dürüstlük"
       ],
@@ -7493,7 +7025,6 @@
       "word": "Inherit",
       "translation": "Miras olarak almak",
       "meanings": [
-        "Miras olarak almak",
         "Miras almak",
         "Kalıtımla kazanmak"
       ],
@@ -7507,7 +7038,6 @@
       "word": "Consequently",
       "translation": "Sonuç olarak",
       "meanings": [
-        "Sonuç olarak",
         "Haliyle",
         "Bu/o yüzden"
       ],
@@ -7524,7 +7054,6 @@
       "word": "Display",
       "translation": "Sergilemek",
       "meanings": [
-        "Sergilemek",
         "Gösterme",
         "Teşhir"
       ],
@@ -7541,7 +7070,6 @@
       "word": "Emotional",
       "translation": "Dokunaklı",
       "meanings": [
-        "Dokunaklı",
         "Duygusal",
         "Hissi"
       ],
@@ -7561,7 +7089,6 @@
       "word": "Choir",
       "translation": "Koro",
       "meanings": [
-        "Koro",
         "Koroda şarkı söylemek",
         "Kilise korosu"
       ],
@@ -7577,7 +7104,6 @@
       "word": "Historian",
       "translation": "Tarihçi",
       "meanings": [
-        "Tarihçi",
         "Tarih bilimci",
         "Müverrih"
       ],
@@ -7591,7 +7117,6 @@
       "word": "Contemporary",
       "translation": "Modern",
       "meanings": [
-        "Modern",
         "Çağdaş",
         "Günümüze ait"
       ],
@@ -7608,7 +7133,6 @@
       "word": "Aggressive",
       "translation": "Agresif",
       "meanings": [
-        "Agresif",
         "Saldırgan",
         "Kavgacı"
       ],
@@ -7625,7 +7149,6 @@
       "word": "Popularity",
       "translation": "Rağbet",
       "meanings": [
-        "Rağbet",
         "Popülerlik",
         "Popüler olma"
       ],
@@ -7639,7 +7162,6 @@
       "word": "Craft",
       "translation": "Esnaf",
       "meanings": [
-        "Esnaf",
         "Zanaat",
         "Ustalıkla işlemek"
       ],
@@ -7655,7 +7177,6 @@
       "word": "Exploit",
       "translation": "Kendi çıkarı için kullanmak",
       "meanings": [
-        "Kendi çıkarı için kullanmak",
         "Faydalanmak",
         "Sömürmek"
       ],
@@ -7672,7 +7193,6 @@
       "word": "Briefly",
       "translation": "Kısaca",
       "meanings": [
-        "Kısaca",
         "Muhtasar biçimde"
       ],
       "sentence": "The minister paused briefly to consult her notes before answering the journalist's pointed question.",
@@ -7687,7 +7207,6 @@
       "word": "Assign",
       "translation": "Devretmek",
       "meanings": [
-        "Devretmek",
         "Atamak",
         "Tahsis etmek"
       ],
@@ -7704,7 +7223,6 @@
       "word": "Portion",
       "translation": "Ayırmak",
       "meanings": [
-        "Ayırmak",
         "Bölüştürmek",
         "Bir tabak yemek"
       ],
@@ -7721,7 +7239,6 @@
       "word": "Genuinely",
       "translation": "Gerçekten",
       "meanings": [
-        "Gerçekten",
         "Gerçek olarak",
         "Canıgönülden"
       ],
@@ -7738,7 +7255,6 @@
       "word": "Enquiry",
       "translation": "Sorgu",
       "meanings": [
-        "Sorgu",
         "Soru",
         "Soruşturma"
       ],
@@ -7757,7 +7273,6 @@
       "word": "Miserable",
       "translation": "Acınası",
       "meanings": [
-        "Acınası",
         "Bedbaht",
         "Sefil"
       ],
@@ -7774,7 +7289,6 @@
       "word": "Estate",
       "translation": "Emlak",
       "meanings": [
-        "Emlak",
         "Konak",
         "Arsa"
       ],
@@ -7790,9 +7304,7 @@
       "id": "B2-3-9",
       "word": "AIDS",
       "translation": "Aids",
-      "meanings": [
-        "Aids"
-      ],
+      "meanings": [],
       "sentence": "Expanded access to antiretroviral therapy has dramatically lowered mortality rates linked to AIDS worldwide.",
       "synonyms": [],
       "opposites": [],
@@ -7803,7 +7315,6 @@
       "word": "Bias",
       "translation": "Önyargı",
       "meanings": [
-        "Önyargı",
         "Aklını çelmek",
         "Bir tarafa etki etmek"
       ],
@@ -7820,7 +7331,6 @@
       "word": "Blanket",
       "translation": "Battaniye",
       "meanings": [
-        "Battaniye",
         "Battaniye ile örtmek",
         "Battaniye ile zıplatmak"
       ],
@@ -7837,7 +7347,6 @@
       "word": "Launch",
       "translation": "Başlatmak (yeni işi)",
       "meanings": [
-        "Başlatmak (yeni işi)",
         "Piyasaya sürmek",
         "Fırlatmak"
       ],
@@ -7854,7 +7363,6 @@
       "word": "Confusing",
       "translation": "Şaşırtma",
       "meanings": [
-        "Şaşırtma",
         "Çetrefil",
         "Kafa karıştırıcı"
       ],
@@ -7870,7 +7378,6 @@
       "word": "Applicant",
       "translation": "Aday",
       "meanings": [
-        "Aday",
         "Başvuran kimse",
         "Namzet"
       ],
@@ -7884,7 +7391,6 @@
       "word": "Disappoint",
       "translation": "Hayal kırıklığına uğratmak",
       "meanings": [
-        "Hayal kırıklığına uğratmak",
         "Altüst etmek",
         "Ümidini boşa çıkarmak"
       ],
@@ -7898,7 +7404,6 @@
       "word": "Hearing",
       "translation": "Duruşma",
       "meanings": [
-        "Duruşma",
         "Duyma",
         "Celse"
       ],
@@ -7915,7 +7420,6 @@
       "word": "Contribute",
       "translation": "Katkı yapmak",
       "meanings": [
-        "Katkı yapmak",
         "Katkıda bulunmak",
         "Vermek (bağış olarak)"
       ],
@@ -7932,7 +7436,6 @@
       "word": "Make-up",
       "translation": "Yapım",
       "meanings": [
-        "Yapım",
         "Kişilik",
         "Süs"
       ],
@@ -7946,7 +7449,6 @@
       "word": "Citizen",
       "translation": "Vatandaş",
       "meanings": [
-        "Vatandaş",
         "Yurttaş",
         "Bir devlet ya da ulusa mensup kişi"
       ],
@@ -7962,7 +7464,6 @@
       "word": "Era",
       "translation": "Dönem",
       "meanings": [
-        "Dönem",
         "Devir",
         "Tarih başlangıcı"
       ],
@@ -7976,7 +7477,6 @@
       "word": "Concrete",
       "translation": "Beton",
       "meanings": [
-        "Beton",
         "Somut",
         "Katılaşmak"
       ],
@@ -7995,7 +7495,6 @@
       "word": "Investor",
       "translation": "Sermayeci",
       "meanings": [
-        "Sermayeci",
         "Sermayedar",
         "Yatırımcı"
       ],
@@ -8009,7 +7508,6 @@
       "word": "Motor",
       "translation": "Motor",
       "meanings": [
-        "Motor",
         "Otomobille gitmek",
         "Otomobille götürmek"
       ],
@@ -8026,7 +7524,6 @@
       "word": "Efficiently",
       "translation": "Yeterli olarak",
       "meanings": [
-        "Yeterli olarak",
         "Verimli biçimde",
         "Etkin"
       ],
@@ -8040,7 +7537,6 @@
       "word": "Exit",
       "translation": "Çıkmak",
       "meanings": [
-        "Çıkmak",
         "Çıkış",
         "Ölmek"
       ],
@@ -8059,7 +7555,6 @@
       "word": "Bacteria",
       "translation": "Bakteri",
       "meanings": [
-        "Bakteri",
         "Bakteriler"
       ],
       "sentence": "Laboratory technicians sterilize glass instruments at high temperatures to destroy harmful airborne bacteria.",
@@ -8072,7 +7567,6 @@
       "word": "Permanently",
       "translation": "Kalıcı bir şekilde",
       "meanings": [
-        "Kalıcı bir şekilde",
         "Temelli olarak",
         "Devamlı olarak"
       ],
@@ -8088,7 +7582,6 @@
       "word": "Creation",
       "translation": "Kreasyon",
       "meanings": [
-        "Kreasyon",
         "İcat",
         "Yaratma"
       ],
@@ -8105,7 +7598,6 @@
       "word": "Contract",
       "translation": "(hastalığa) yakalanmak",
       "meanings": [
-        "(hastalığa) yakalanmak",
         "Sözleşme",
         "Kontrat"
       ],
@@ -8124,7 +7616,6 @@
       "word": "Decrease",
       "translation": "Küçülmek",
       "meanings": [
-        "Küçülmek",
         "Azaltmak",
         "Düşüş göstermek"
       ],
@@ -8144,7 +7635,6 @@
       "word": "Impatient",
       "translation": "Sabırsız",
       "meanings": [
-        "Sabırsız",
         "Titiz",
         "Hoşgörüsüz"
       ],
@@ -8159,9 +7649,7 @@
       "id": "B2-54-15",
       "word": "Opera",
       "translation": "Opera",
-      "meanings": [
-        "Opera"
-      ],
+      "meanings": [],
       "sentence": "Puccini's tragic opera received a ten-minute standing ovation at the historic Vienna theatre.",
       "synonyms": [],
       "opposites": [],
@@ -8172,7 +7660,6 @@
       "word": "Mass",
       "translation": "Yığmak",
       "meanings": [
-        "Yığmak",
         "Kümelemek",
         "Kitle"
       ],
@@ -8189,7 +7676,6 @@
       "word": "Household",
       "translation": "Ev veya aileye ait",
       "meanings": [
-        "Ev veya aileye ait",
         "Her gün kullanılan",
         "Mesken"
       ],
@@ -8206,7 +7692,6 @@
       "word": "Depression",
       "translation": "Çöküntü",
       "meanings": [
-        "Çöküntü",
         "Depresyon",
         "Bunalım"
       ],
@@ -8225,7 +7710,6 @@
       "word": "Embrace",
       "translation": "Kucaklamak",
       "meanings": [
-        "Kucaklamak",
         "Bağrına basmak",
         "Sarmaş dolaş olmak"
       ],
@@ -8242,7 +7726,6 @@
       "word": "Heel",
       "translation": "Topuk",
       "meanings": [
-        "Topuk",
         "Topuk pası vermek",
         "Topuğunu yere vurarak dansetmek"
       ],
@@ -8259,7 +7742,6 @@
       "word": "Lord",
       "translation": "Lord payesi vermek",
       "meanings": [
-        "Lord payesi vermek",
         "Lord ünvanı vermek",
         "Sahip"
       ],
@@ -8276,11 +7758,10 @@
     {
       "id": "B2-57-14",
       "word": "Peer",
-      "translation": "Eş",
+      "translation": "Akran",
       "meanings": [
-        "Eş",
-        "Akran",
-        "Çıkmak"
+        "Yaşıt, denk",
+        "Dikkatle bakmak"
       ],
       "sentence": "Teenagers often value approval from a trusted peer far more than advice from teachers.",
       "synonyms": [
@@ -8295,7 +7776,6 @@
       "word": "Hip",
       "translation": "Kalça",
       "meanings": [
-        "Kalça",
         "İçini sıkmak",
         "Kaba et"
       ],
@@ -8311,7 +7791,6 @@
       "word": "Dishonest",
       "translation": "Namussuz",
       "meanings": [
-        "Namussuz",
         "Şerefsiz",
         "Mürtekip"
       ],
@@ -8328,7 +7807,6 @@
       "word": "Mode",
       "translation": "Kip",
       "meanings": [
-        "Kip",
         "Usul",
         "Tavır"
       ],
@@ -8345,7 +7823,6 @@
       "word": "Broadly",
       "translation": "Açık olarak",
       "meanings": [
-        "Açık olarak",
         "Belli",
         "Geniş"
       ],
@@ -8362,7 +7839,6 @@
       "word": "Agency",
       "translation": "Acente",
       "meanings": [
-        "Acente",
         "Acenta",
         "Ajans"
       ],
@@ -8379,7 +7855,6 @@
       "word": "Certainty",
       "translation": "Kesinlik",
       "meanings": [
-        "Kesinlik",
         "Muhakkak",
         "Katiyet"
       ],
@@ -8395,7 +7870,6 @@
       "word": "Insist",
       "translation": "Israr etmek",
       "meanings": [
-        "Israr etmek",
         "İddia etmek",
         "Asılmak"
       ],
@@ -8411,7 +7885,6 @@
       "word": "Jury",
       "translation": "Jüri",
       "meanings": [
-        "Jüri",
         "Seçiciler kurulu",
         "Yargıcılar kurulu"
       ],
@@ -8427,7 +7900,6 @@
       "word": "Estimate",
       "translation": "Kestirmek",
       "meanings": [
-        "Kestirmek",
         "Tahmin etmek",
         "Tahmin"
       ],
@@ -8444,7 +7916,6 @@
       "word": "Anger",
       "translation": "Kızdırmak",
       "meanings": [
-        "Kızdırmak",
         "Sinir",
         "Hiddet"
       ],
@@ -8460,7 +7931,6 @@
       "word": "Owe",
       "translation": "Borçlu olmak",
       "meanings": [
-        "Borçlu olmak",
         "Minnettar olmak",
         "Borç bilmek"
       ],
@@ -8474,7 +7944,6 @@
       "word": "Council",
       "translation": "Meclis",
       "meanings": [
-        "Meclis",
         "Kurul",
         "Divan"
       ],
@@ -8488,7 +7957,6 @@
       "word": "Joy",
       "translation": "Keyif",
       "meanings": [
-        "Keyif",
         "Neşe",
         "Sevinç"
       ],
@@ -8508,7 +7976,6 @@
       "word": "Additional",
       "translation": "Fazladan",
       "meanings": [
-        "Fazladan",
         "Ek",
         "İlave"
       ],
@@ -8525,7 +7992,6 @@
       "word": "Presence",
       "translation": "Mevcudiyet",
       "meanings": [
-        "Mevcudiyet",
         "Buradalık",
         "Oluş"
       ],
@@ -8544,7 +8010,6 @@
       "word": "Legend",
       "translation": "Efsane",
       "meanings": [
-        "Efsane",
         "Masal",
         "Yazıt"
       ],
@@ -8558,7 +8023,6 @@
       "word": "Charming",
       "translation": "Cazibeli",
       "meanings": [
-        "Cazibeli",
         "Alımlı",
         "Çekici"
       ],
@@ -8575,7 +8039,6 @@
       "word": "Ashamed",
       "translation": "Mahcup",
       "meanings": [
-        "Mahcup",
         "Utanmış",
         "Utandırılmış"
       ],
@@ -8589,7 +8052,6 @@
       "word": "Desperately",
       "translation": "Umutsuzca",
       "meanings": [
-        "Umutsuzca",
         "Aşırı",
         "Ümitsizce"
       ],
@@ -8603,7 +8065,6 @@
       "word": "Evil",
       "translation": "Fenalık",
       "meanings": [
-        "Fenalık",
         "Kötülük",
         "Kötü"
       ],
@@ -8623,7 +8084,6 @@
       "word": "Martial",
       "translation": "Savaşa özgü",
       "meanings": [
-        "Savaşa özgü",
         "Savaşa ait",
         "Harbe ait"
       ],
@@ -8639,7 +8099,6 @@
       "word": "Abstract",
       "translation": "Soyutlamak",
       "meanings": [
-        "Soyutlamak",
         "Özet",
         "Soyut"
       ],
@@ -8658,7 +8117,6 @@
       "word": "Independence",
       "translation": "Özgürlük",
       "meanings": [
-        "Özgürlük",
         "Bağımsızlık",
         "Serbestlik"
       ],
@@ -8672,7 +8130,6 @@
       "word": "Erupt",
       "translation": "Patlak vermek",
       "meanings": [
-        "Patlak vermek",
         "Püskürmek",
         "Patlamak"
       ],
@@ -8689,7 +8146,6 @@
       "word": "Downwards",
       "translation": "Aşağıya doğru",
       "meanings": [
-        "Aşağıya doğru",
         "Aşağıya"
       ],
       "sentence": "Share prices spiralled downwards throughout afternoon trading following news of higher interest rates.",
@@ -8705,7 +8161,6 @@
       "word": "Herb",
       "translation": "Ot",
       "meanings": [
-        "Ot",
         "Nebat",
         "Yemeklere tat vermek için kullanılan bitki"
       ],
@@ -8719,7 +8174,6 @@
       "word": "Downtown",
       "translation": "Çarşı",
       "meanings": [
-        "Çarşı",
         "Şehrin merkezi",
         "Bir şehir veya kasabanın merkezi"
       ],
@@ -8733,7 +8187,6 @@
       "word": "Lean",
       "translation": "Dayanmak",
       "meanings": [
-        "Dayanmak",
         "Eğilmek",
         "Yaslanmak"
       ],
@@ -8753,7 +8206,6 @@
       "word": "Firework",
       "translation": "Havai fişek",
       "meanings": [
-        "Havai fişek",
         "Hava fişeği"
       ],
       "sentence": "A stray firework landed on a dry wooden shed during the midnight harbour celebration.",
@@ -8766,7 +8218,6 @@
       "word": "Fabric",
       "translation": "Kumaş",
       "meanings": [
-        "Kumaş",
         "Doku",
         "Bez"
       ],
@@ -8783,7 +8234,6 @@
       "word": "Govern",
       "translation": "Kontrol etmek",
       "meanings": [
-        "Kontrol etmek",
         "Kullanmak",
         "Frenlemek"
       ],
@@ -8800,7 +8250,6 @@
       "word": "Consult",
       "translation": "Başvurmak",
       "meanings": [
-        "Başvurmak",
         "Danışmak",
         "Görüş alışverişinde bulunmak"
       ],
@@ -8816,7 +8265,6 @@
       "word": "Establish",
       "translation": "Kanıtlamak",
       "meanings": [
-        "Kanıtlamak",
         "Kurmak",
         "Tesis etmek"
       ],
@@ -8833,7 +8281,6 @@
       "word": "Curve",
       "translation": "Bükülmek",
       "meanings": [
-        "Bükülmek",
         "Eğri",
         "Kavis"
       ],
@@ -8850,7 +8297,6 @@
       "word": "Hook",
       "translation": "Kanca",
       "meanings": [
-        "Kanca",
         "Çengel",
         "Tutmak"
       ],
@@ -8867,7 +8313,6 @@
       "word": "Critic",
       "translation": "Eleştirmen",
       "meanings": [
-        "Eleştirmen",
         "Kritik",
         "Muhalif"
       ],
@@ -8881,7 +8326,6 @@
       "word": "Cue",
       "translation": "İşaret",
       "meanings": [
-        "İşaret",
         "Sıraya girmek",
         "İşaret vermek"
       ],
@@ -8898,7 +8342,6 @@
       "word": "Observation",
       "translation": "Gözetleme",
       "meanings": [
-        "Gözetleme",
         "Gözlem",
         "Rasat"
       ],
@@ -8915,7 +8358,6 @@
       "word": "Innovative",
       "translation": "Yaratıcı",
       "meanings": [
-        "Yaratıcı",
         "Yenilikçi",
         "Yeniliklere açık"
       ],
@@ -8932,7 +8374,6 @@
       "word": "Besides",
       "translation": "Ayrıca",
       "meanings": [
-        "Ayrıca",
         "Hem",
         "Üstelik"
       ],
@@ -8948,9 +8389,7 @@
       "id": "B2-24-15",
       "word": "Dive",
       "translation": "Dalmak",
-      "meanings": [
-        "Dalmak"
-      ],
+      "meanings": [],
       "sentence": "Trained pearl gatherers can dive twenty metres below the surface without oxygen tanks.",
       "synonyms": [],
       "opposites": [],
@@ -8961,7 +8400,6 @@
       "word": "Origin",
       "translation": "Menşe",
       "meanings": [
-        "Menşe",
         "Köken",
         "Bir şeyin dayandığı temel"
       ],
@@ -8978,7 +8416,6 @@
       "word": "Cave",
       "translation": "Mağara",
       "meanings": [
-        "Mağara",
         "İn",
         "Oymak"
       ],
@@ -8994,7 +8431,6 @@
       "word": "Naked",
       "translation": "Çıplak",
       "meanings": [
-        "Çıplak",
         "Açık",
         "Çaresiz"
       ],
@@ -9011,7 +8447,6 @@
       "word": "Furious",
       "translation": "Çok öfkeli",
       "meanings": [
-        "Çok öfkeli",
         "Kuduruk",
         "Azgın"
       ],
@@ -9028,7 +8463,6 @@
       "word": "Conventional",
       "translation": "Geleneksel",
       "meanings": [
-        "Geleneksel",
         "İtibari",
         "Basmakalıp"
       ],
@@ -9048,7 +8482,6 @@
       "word": "Absolute",
       "translation": "Tam",
       "meanings": [
-        "Tam",
         "Mutlak",
         "Salt"
       ],
@@ -9067,7 +8500,6 @@
       "word": "Dozen",
       "translation": "Çok sayı",
       "meanings": [
-        "Çok sayı",
         "Düzine",
         "On iki tane"
       ],
@@ -9083,7 +8515,6 @@
       "word": "Entirely",
       "translation": "Tümüyle",
       "meanings": [
-        "Tümüyle",
         "Külliyen",
         "Büsbütün"
       ],
@@ -9103,7 +8534,6 @@
       "word": "Canal",
       "translation": "Kanal",
       "meanings": [
-        "Kanal",
         "İçinden sıvı geçen yol",
         "Suyolu"
       ],
@@ -9120,7 +8550,6 @@
       "word": "Organic",
       "translation": "Bedensel",
       "meanings": [
-        "Bedensel",
         "Canlı",
         "Doğuştan"
       ],
@@ -9139,7 +8568,6 @@
       "word": "Greenhouse",
       "translation": "Sera",
       "meanings": [
-        "Sera",
         "Camekan",
         "Kış bahçesi"
       ],
@@ -9155,7 +8583,6 @@
       "word": "Offender",
       "translation": "Fail",
       "meanings": [
-        "Fail",
         "Kabahatli",
         "Suçlu"
       ],
@@ -9169,7 +8596,6 @@
       "word": "Holy",
       "translation": "Kutsal",
       "meanings": [
-        "Kutsal",
         "Kutsal yer",
         "Mukaddes"
       ],
@@ -9186,7 +8612,6 @@
       "word": "Genius",
       "translation": "Dahi",
       "meanings": [
-        "Dahi",
         "Koruyucu melek",
         "Öke"
       ],
@@ -9203,7 +8628,6 @@
       "word": "Measurement",
       "translation": "Ölçüm",
       "meanings": [
-        "Ölçüm",
         "Ölçü",
         "Mesaha"
       ],
@@ -9219,7 +8643,6 @@
       "word": "Melt",
       "translation": "Eritmek",
       "meanings": [
-        "Eritmek",
         "Erimek",
         "Ergitmek"
       ],
@@ -9235,7 +8658,6 @@
       "word": "Logo",
       "translation": "Logo",
       "meanings": [
-        "Logo",
         "İşaret"
       ],
       "sentence": "The bakery redesigned its company logo to feature golden wheat stalks above an oven.",
@@ -9248,7 +8670,6 @@
       "word": "Leaflet",
       "translation": "Broşür",
       "meanings": [
-        "Broşür",
         "Ufak yaprak",
         "Bildiri"
       ],
@@ -9265,7 +8686,6 @@
       "word": "Incentive",
       "translation": "Teşvik",
       "meanings": [
-        "Teşvik",
         "Neden",
         "İsteklendirme"
       ],
@@ -9279,7 +8699,6 @@
       "word": "Miner",
       "translation": "Madenci",
       "meanings": [
-        "Madenci",
         "Lağımcı",
         "Mayıncı"
       ],
@@ -9293,7 +8712,6 @@
       "word": "Highway",
       "translation": "Otoban",
       "meanings": [
-        "Otoban",
         "Otoyol",
         "Ekspres yol"
       ],
@@ -9307,7 +8725,6 @@
       "word": "Elementary",
       "translation": "Başlayanlar için",
       "meanings": [
-        "Başlayanlar için",
         "Basit",
         "Öz"
       ],
@@ -9324,7 +8741,6 @@
       "word": "Comparative",
       "translation": "Karşılaştırmalı",
       "meanings": [
-        "Karşılaştırmalı",
         "Orantılı",
         "Karşılaştırma yoluyla yapılan"
       ],
@@ -9340,7 +8756,6 @@
       "word": "Defeat",
       "translation": "Yenmek",
       "meanings": [
-        "Yenmek",
         "Bozguna uğratmak",
         "Mağlup etmek"
       ],
@@ -9360,7 +8775,6 @@
       "word": "Dramatic",
       "translation": "Dramatik",
       "meanings": [
-        "Dramatik",
         "Heyecanlı",
         "Hareketli"
       ],
@@ -9377,7 +8791,6 @@
       "word": "Awareness",
       "translation": "Farkındalık",
       "meanings": [
-        "Farkındalık",
         "Bilinçlenme",
         "Farkında olma"
       ],
@@ -9393,7 +8806,6 @@
       "word": "Acquire",
       "translation": "Elde etmek",
       "meanings": [
-        "Elde etmek",
         "Edinmek",
         "İktisap etmek"
       ],
@@ -9410,7 +8822,6 @@
       "word": "Dare",
       "translation": "Cüret etmek",
       "meanings": [
-        "Cüret etmek",
         "Meydan okumak"
       ],
       "sentence": "Few mountaineers dare climb the north ridge during February because of sudden avalanches.",
@@ -9425,7 +8836,6 @@
       "word": "Democratic",
       "translation": "Demokratik partiye ait",
       "meanings": [
-        "Demokratik partiye ait",
         "Demokrat",
         "Demokratik"
       ],
@@ -9442,7 +8852,6 @@
       "word": "Insert",
       "translation": "Arasına sokmak",
       "meanings": [
-        "Arasına sokmak",
         "Sokmak",
         "Atmak"
       ],
@@ -9459,7 +8868,6 @@
       "word": "Format",
       "translation": "Format atmak",
       "meanings": [
-        "Format atmak",
         "Kitap düzenlemesi",
         "Sayfa düzeni"
       ],
@@ -9475,7 +8883,6 @@
       "word": "Classify",
       "translation": "Sınıflandırmak",
       "meanings": [
-        "Sınıflandırmak",
         "Ayırmak",
         "Kategorilere ayırmak"
       ],
@@ -9492,7 +8899,6 @@
       "word": "Illustration",
       "translation": "Örnekleme",
       "meanings": [
-        "Örnekleme",
         "Açıklama",
         "İllüstrasyon"
       ],
@@ -9509,7 +8915,6 @@
       "word": "Composer",
       "translation": "Yazar",
       "meanings": [
-        "Yazar",
         "Bestekar",
         "Yaratıcı"
       ],
@@ -9523,7 +8928,6 @@
       "word": "Memorable",
       "translation": "Hatırlanmaya değer",
       "meanings": [
-        "Hatırlanmaya değer",
         "Hatırlanmaya/anmaya değer",
         "Unutulmaz"
       ],
@@ -9537,7 +8941,6 @@
       "word": "Password",
       "translation": "Şifre",
       "meanings": [
-        "Şifre",
         "Parola",
         "Şiar"
       ],
@@ -9551,7 +8954,6 @@
       "word": "Insurance",
       "translation": "Sigorta",
       "meanings": [
-        "Sigorta",
         "Sigorta primi"
       ],
       "sentence": "Comprehensive travel insurance covers emergency medical evacuation during high-altitude trekking expeditions.",
@@ -9567,7 +8969,6 @@
       "word": "Bunch",
       "translation": "Salkım",
       "meanings": [
-        "Salkım",
         "Demet",
         "Toplamak"
       ],
@@ -9584,7 +8985,6 @@
       "word": "Audio",
       "translation": "Ses",
       "meanings": [
-        "Ses",
         "Ses işitme",
         "Audio"
       ],
@@ -9600,7 +9000,6 @@
       "word": "Fund",
       "translation": "Kaynak",
       "meanings": [
-        "Kaynak",
         "Sermaye",
         "Fon"
       ],
@@ -9617,7 +9016,6 @@
       "word": "Founder",
       "translation": "Kurucu",
       "meanings": [
-        "Kurucu",
         "Bataklığa saplanmak",
         "Saplanıp kalmak"
       ],
@@ -9634,7 +9032,6 @@
       "word": "Found",
       "translation": "Kurmak",
       "meanings": [
-        "Kurmak",
         "Tesis etmek",
         "Kalıba dökmek"
       ],
@@ -9653,7 +9050,6 @@
       "word": "Inch",
       "translation": "Yavaş yavaş hareket etmek",
       "meanings": [
-        "Yavaş yavaş hareket etmek",
         "Yavaş yavaş hareket ettirmek",
         "Az miktar"
       ],
@@ -9669,7 +9065,6 @@
       "word": "Leadership",
       "translation": "Önderlik",
       "meanings": [
-        "Önderlik",
         "Liderlik",
         "Başkanlık"
       ],
@@ -9685,7 +9080,6 @@
       "word": "Golden",
       "translation": "Altın",
       "meanings": [
-        "Altın",
         "Altından",
         "İtidal"
       ],
@@ -9702,7 +9096,6 @@
       "word": "Fault",
       "translation": "Fay",
       "meanings": [
-        "Fay",
         "Hata",
         "Arıza"
       ],
@@ -9722,7 +9115,6 @@
       "word": "Affordable",
       "translation": "Bütçeye uygun",
       "meanings": [
-        "Bütçeye uygun",
         "Ekonomik",
         "Düşük maliyetli"
       ],
@@ -9739,7 +9131,6 @@
       "word": "Infrastructure",
       "translation": "Altyapı",
       "meanings": [
-        "Altyapı",
         "Sosyal sabit sermaye",
         "Altyapı tesisleri"
       ],
@@ -9755,7 +9146,6 @@
       "word": "Gain",
       "translation": "Kazanmak",
       "meanings": [
-        "Kazanmak",
         "Elde etmek",
         "Edinmek"
       ],
@@ -9774,7 +9164,6 @@
       "word": "Dot",
       "translation": "Nokta",
       "meanings": [
-        "Nokta",
         "Dağıtmak",
         "Nokta koymak"
       ],
@@ -9791,7 +9180,6 @@
       "word": "Concept",
       "translation": "Konsept",
       "meanings": [
-        "Konsept",
         "Kavram",
         "Görüş"
       ],
@@ -9807,7 +9195,6 @@
       "word": "Hell",
       "translation": "Cehennem",
       "meanings": [
-        "Cehennem",
         "Tamu",
         "Şaka"
       ],
@@ -9825,7 +9212,6 @@
       "word": "Acknowledge",
       "translation": "Kabullenmek",
       "meanings": [
-        "Kabullenmek",
         "Kabul etmek",
         "Doğruluğunu kabul etmek"
       ],
@@ -9844,7 +9230,6 @@
       "word": "Declare",
       "translation": "Beyan etmek",
       "meanings": [
-        "Beyan etmek",
         "Deklare etmek",
         "İlan etmek"
       ],
@@ -9861,7 +9246,6 @@
       "word": "Mount",
       "translation": "Binmek",
       "meanings": [
-        "Binmek",
         "Binmek (at/bisiklet vb)",
         "Çıkmak"
       ],
@@ -9878,7 +9262,6 @@
       "word": "Exhibit",
       "translation": "Sergilemek",
       "meanings": [
-        "Sergilemek",
         "Sergi",
         "Ortaya koymak"
       ],
@@ -9895,7 +9278,6 @@
       "word": "Elect",
       "translation": "Seçmek",
       "meanings": [
-        "Seçmek",
         "Görevlendirmek",
         "Atamak"
       ],
@@ -9912,7 +9294,6 @@
       "word": "Expose",
       "translation": "Maruz bırakmak",
       "meanings": [
-        "Maruz bırakmak",
         "Bırakmak",
         "Etkisine açık bırakmak"
       ],
@@ -9931,7 +9312,6 @@
       "word": "Deliberate",
       "translation": "Kasti",
       "meanings": [
-        "Kasti",
         "Ölçünmek",
         "Üzerinde durmak (düşünmek vb)"
       ],
@@ -9950,7 +9330,6 @@
       "word": "Assumption",
       "translation": "Sanı",
       "meanings": [
-        "Sanı",
         "Farzetme",
         "Varsayım"
       ],
@@ -9966,7 +9345,6 @@
       "word": "Affair",
       "translation": "Mesele",
       "meanings": [
-        "Mesele",
         "Şey",
         "İş"
       ],
@@ -9983,7 +9361,6 @@
       "word": "Chop",
       "translation": "Doğramak",
       "meanings": [
-        "Doğramak",
         "Kırmak (balta ile)",
         "Balta ile kesmek"
       ],
@@ -9997,7 +9374,6 @@
       "word": "Joint",
       "translation": "Eklem",
       "meanings": [
-        "Eklem",
         "Ek yeri",
         "Birleşme yeri"
       ],
@@ -10016,7 +9392,6 @@
       "word": "Fulfil",
       "translation": "Yerine getirmek",
       "meanings": [
-        "Yerine getirmek",
         "Tamamlamak",
         "Uygulamak"
       ],
@@ -10033,7 +9408,6 @@
       "word": "Adjust",
       "translation": "Ayarlamak",
       "meanings": [
-        "Ayarlamak",
         "Hizaya getirmek",
         "Alıştırmak"
       ],
@@ -10050,7 +9424,6 @@
       "word": "Depart",
       "translation": "Yola çıkmak",
       "meanings": [
-        "Yola çıkmak",
         "Caymak",
         "Vefat etmek"
       ],
@@ -10070,7 +9443,6 @@
       "word": "Precede",
       "translation": "Önce olmak",
       "meanings": [
-        "Önce olmak",
         "Üstün olmak",
         "Önünde gitmek"
       ],
@@ -10089,7 +9461,6 @@
       "word": "Equip",
       "translation": "Donatmak",
       "meanings": [
-        "Donatmak",
         "Teçhiz etmek",
         "Giydirmek"
       ],
@@ -10105,7 +9476,6 @@
       "word": "Inflation",
       "translation": "Enflasyon",
       "meanings": [
-        "Enflasyon",
         "Abartı",
         "Şişkinlik"
       ],
@@ -10119,7 +9489,6 @@
       "word": "Desperate",
       "translation": "Çaresiz",
       "meanings": [
-        "Çaresiz",
         "Umutsuz",
         "Her şeyi göze alabilen"
       ],
@@ -10136,7 +9505,6 @@
       "word": "Preserve",
       "translation": "Muhafaza etmek",
       "meanings": [
-        "Muhafaza etmek",
         "Korumak",
         "Zarardan korumak"
       ],
@@ -10156,7 +9524,6 @@
       "word": "Objective",
       "translation": "Hedef",
       "meanings": [
-        "Hedef",
         "Amaç",
         "Nesnel"
       ],
@@ -10175,7 +9542,6 @@
       "word": "Ethic",
       "translation": "Ahlak sistemi",
       "meanings": [
-        "Ahlak sistemi",
         "Ahlak",
         "Ahlaklı"
       ],
@@ -10189,7 +9555,6 @@
       "word": "Frequent",
       "translation": "Sık",
       "meanings": [
-        "Sık",
         "Sık sık gitmek",
         "Ayağı alışmak"
       ],
@@ -10206,7 +9571,6 @@
       "word": "Edit",
       "translation": "Düzenlemek",
       "meanings": [
-        "Düzenlemek",
         "(yazı) düzenleme",
         "Düzeltmek"
       ],
@@ -10222,7 +9586,6 @@
       "word": "Immigration",
       "translation": "Göç",
       "meanings": [
-        "Göç",
         "Göç etme",
         "Göçmenlik"
       ],
@@ -10236,7 +9599,6 @@
       "word": "Apparently",
       "translation": "Görünüşte",
       "meanings": [
-        "Görünüşte",
         "Belli ki",
         "Anlaşılan"
       ],
@@ -10253,7 +9615,6 @@
       "word": "Palm",
       "translation": "Palmiye",
       "meanings": [
-        "Palmiye",
         "Avuç içi",
         "Avuç"
       ],
@@ -10270,7 +9631,6 @@
       "word": "Compound",
       "translation": "Şiddetlendirmek",
       "meanings": [
-        "Şiddetlendirmek",
         "Birleştirmek",
         "Yoğunlaştırmak"
       ],
@@ -10288,7 +9648,6 @@
       "word": "Perceive",
       "translation": "Algılamak",
       "meanings": [
-        "Algılamak",
         "İdrak etmek",
         "Farkına varmak"
       ],
@@ -10304,7 +9663,6 @@
       "word": "Necessity",
       "translation": "Gereklilik",
       "meanings": [
-        "Gereklilik",
         "Gereksinim",
         "Zorunluluk"
       ],
@@ -10321,7 +9679,6 @@
       "word": "Means",
       "translation": "Araç",
       "meanings": [
-        "Araç",
         "Vasıta",
         "Vesile"
       ],
@@ -10338,7 +9695,6 @@
       "word": "Amusing",
       "translation": "Eğlenceli",
       "meanings": [
-        "Eğlenceli",
         "Zevkli",
         "Komik"
       ],
@@ -10355,7 +9711,6 @@
       "word": "Genre",
       "translation": "Tür",
       "meanings": [
-        "Tür",
         "Üslup",
         "Çeşit"
       ],
@@ -10369,7 +9724,6 @@
       "word": "Controversy",
       "translation": "İhtilaf",
       "meanings": [
-        "İhtilaf",
         "Münakaşa",
         "Mücadele"
       ],
@@ -10386,7 +9740,6 @@
       "word": "Procedure",
       "translation": "Prosedür",
       "meanings": [
-        "Prosedür",
         "Yöntem",
         "Ameliye"
       ],
@@ -10403,7 +9756,6 @@
       "word": "Likewise",
       "translation": "Aynı biçimde",
       "meanings": [
-        "Aynı biçimde",
         "Aynı şekilde",
         "Keza"
       ],
@@ -10420,7 +9772,6 @@
       "word": "Gender",
       "translation": "Cins",
       "meanings": [
-        "Cins",
         "İsim cinsi",
         "Cinsiyet"
       ],
@@ -10437,7 +9788,6 @@
       "word": "Addiction",
       "translation": "Düşkünlük",
       "meanings": [
-        "Düşkünlük",
         "Bağımlılık",
         "Hastalık"
       ],
@@ -10454,7 +9804,6 @@
       "word": "Decline",
       "translation": "Zayıflamak",
       "meanings": [
-        "Zayıflamak",
         "İnişe geçmek",
         "Geri çevirmek"
       ],
@@ -10474,7 +9823,6 @@
       "word": "Examination",
       "translation": "İnceleme",
       "meanings": [
-        "İnceleme",
         "Muayene",
         "Sınav"
       ],
@@ -10491,7 +9839,6 @@
       "word": "Innovation",
       "translation": "Yenilik",
       "meanings": [
-        "Yenilik",
         "Yeni metod",
         "Bidat"
       ],
@@ -10508,7 +9855,6 @@
       "word": "Divorce",
       "translation": "Boşanmak",
       "meanings": [
-        "Boşanmak",
         "Boşamak",
         "Boşama"
       ],
@@ -10522,7 +9868,6 @@
       "word": "Lighting",
       "translation": "Yakma",
       "meanings": [
-        "Yakma",
         "Tenvirat",
         "Işıklandırma"
       ],
@@ -10541,7 +9886,6 @@
       "word": "Existence",
       "translation": "Mevcudiyet",
       "meanings": [
-        "Mevcudiyet",
         "Varlık",
         "Varoluş"
       ],
@@ -10558,7 +9902,6 @@
       "word": "Patience",
       "translation": "Sabır",
       "meanings": [
-        "Sabır",
         "Hasta"
       ],
       "sentence": "Teaching violin to energetic seven-year-olds requires endless patience and gentle encouragement.",
@@ -10571,7 +9914,6 @@
       "word": "Nightmare",
       "translation": "Kabus",
       "meanings": [
-        "Kabus",
         "Karabasan",
         "Korkulu rüya"
       ],
@@ -10585,7 +9927,6 @@
       "word": "Optimistic",
       "translation": "İyimser",
       "meanings": [
-        "İyimser",
         "Optimist",
         "Optimistik"
       ],
@@ -10602,7 +9943,6 @@
       "word": "Invade",
       "translation": "İstila etmek",
       "meanings": [
-        "İstila etmek",
         "Ele geçirmek",
         "İçini kaplamak"
       ],
@@ -10618,7 +9958,6 @@
       "word": "Honesty",
       "translation": "Dürüstlük",
       "meanings": [
-        "Dürüstlük",
         "Namusluluk",
         "Doğruluk"
       ],
@@ -10632,7 +9971,6 @@
       "word": "Hence",
       "translation": "Buradan",
       "meanings": [
-        "Buradan",
         "Bunun sonucu olarak",
         "Bundan"
       ],
@@ -10649,7 +9987,6 @@
       "word": "Brick",
       "translation": "Tuğla",
       "meanings": [
-        "Tuğla",
         "Tuğla ile örmek",
         "Tuğla döşemek"
       ],
@@ -10663,7 +10000,6 @@
       "word": "Being",
       "translation": "Yapı",
       "meanings": [
-        "Yapı",
         "Vücut",
         "Tanrı"
       ],
@@ -10680,7 +10016,6 @@
       "word": "Emotionally",
       "translation": "Heyecanla",
       "meanings": [
-        "Heyecanla",
         "Heyecanlı bir şekilde",
         "Duygu bakımından"
       ],
@@ -10694,7 +10029,6 @@
       "word": "Arms",
       "translation": "Koyun",
       "meanings": [
-        "Koyun",
         "Kucak",
         "Silahlar"
       ],
@@ -10708,7 +10042,6 @@
       "word": "Genuine",
       "translation": "Özgün",
       "meanings": [
-        "Özgün",
         "Gerçek",
         "Hakiki"
       ],
@@ -10725,7 +10058,6 @@
       "word": "Federal",
       "translation": "Federal",
       "meanings": [
-        "Federal",
         "Birleşik",
         "Birleşik devletlere ait"
       ],
@@ -10742,7 +10074,6 @@
       "word": "Fool",
       "translation": "Kandırmak",
       "meanings": [
-        "Kandırmak",
         "Salak",
         "Ahmak"
       ],
@@ -10759,7 +10090,6 @@
       "word": "Eliminate",
       "translation": "Elemek",
       "meanings": [
-        "Elemek",
         "Elimine etmek",
         "Ekarte etmek"
       ],
@@ -10779,7 +10109,6 @@
       "word": "Candle",
       "translation": "Mum",
       "meanings": [
-        "Mum",
         "Kandil",
         "Muma benzeyen madde"
       ],
@@ -10793,7 +10122,6 @@
       "word": "Mineral",
       "translation": "Maden",
       "meanings": [
-        "Maden",
         "Madensel",
         "Maden filizi"
       ],
@@ -10811,9 +10139,7 @@
       "id": "B2-33-1",
       "word": "Firefighter",
       "translation": "İtfaiyeci",
-      "meanings": [
-        "İtfaiyeci"
-      ],
+      "meanings": [],
       "sentence": "An off-duty firefighter noticed smoke curling beneath the bakery roof and raised the alarm.",
       "synonyms": [],
       "opposites": [],
@@ -10824,7 +10150,6 @@
       "word": "Assess",
       "translation": "Değer biçmek",
       "meanings": [
-        "Değer biçmek",
         "Hesaplamak",
         "İncelemek"
       ],
@@ -10841,7 +10166,6 @@
       "word": "Commander",
       "translation": "Komutan",
       "meanings": [
-        "Komutan",
         "Kumandan",
         "Baş"
       ],
@@ -10855,7 +10179,6 @@
       "word": "Hesitate",
       "translation": "Duraksamak",
       "meanings": [
-        "Duraksamak",
         "Tereddüt etmek",
         "İkirciklenmek"
       ],
@@ -10871,7 +10194,6 @@
       "word": "Associated",
       "translation": "Birleşmiş",
       "meanings": [
-        "Birleşmiş",
         "Bağlantılı",
         "İlişkili"
       ],
@@ -10888,7 +10210,6 @@
       "word": "Index",
       "translation": "İndekslemek",
       "meanings": [
-        "İndekslemek",
         "İndeks",
         "Dizin"
       ],
@@ -10905,7 +10226,6 @@
       "word": "Consistent",
       "translation": "İstikrarlı",
       "meanings": [
-        "İstikrarlı",
         "Tutarlı",
         "Bağıntılı"
       ],
@@ -10922,7 +10242,6 @@
       "word": "Outer",
       "translation": "Dış",
       "meanings": [
-        "Dış",
         "Harici"
       ],
       "sentence": "Thick insulation panels protect the outer hull of the research vessel against pack ice.",
@@ -10938,7 +10257,6 @@
       "word": "Controversial",
       "translation": "Çekişmeli",
       "meanings": [
-        "Çekişmeli",
         "Anlaşmazlığa neden olan",
         "Tartışmaya yol açan"
       ],
@@ -10952,7 +10270,6 @@
       "word": "Master",
       "translation": "Efendi",
       "meanings": [
-        "Efendi",
         "Usta",
         "Üstesinden gelmek"
       ],
@@ -10969,7 +10286,6 @@
       "word": "Acid",
       "translation": "Ekşime",
       "meanings": [
-        "Ekşime",
         "Asit",
         "İğneleyici eleştiri veya dalga geçme"
       ],
@@ -10986,7 +10302,6 @@
       "word": "Prior",
       "translation": "Önceden",
       "meanings": [
-        "Önceden",
         "Daha önce olan",
         "Daha erken olan"
       ],
@@ -11002,7 +10317,6 @@
       "word": "Deadline",
       "translation": "Son teslim tarihi",
       "meanings": [
-        "Son teslim tarihi",
         "Son başvuru tarihi"
       ],
       "sentence": "Journalists worked past midnight to meet the printing deadline for Sunday's special edition.",
@@ -11015,7 +10329,6 @@
       "word": "Broad",
       "translation": "Engin",
       "meanings": [
-        "Engin",
         "Geniş",
         "Liberal"
       ],
@@ -11034,7 +10347,6 @@
       "word": "Counter",
       "translation": "Tezgah",
       "meanings": [
-        "Tezgah",
         "Sayaç",
         "Karşılık vermek"
       ],
@@ -11051,7 +10363,6 @@
       "word": "Elegant",
       "translation": "Şık",
       "meanings": [
-        "Şık",
         "Zarif",
         "İnce"
       ],
@@ -11068,7 +10379,6 @@
       "word": "Draft",
       "translation": "Tasarı",
       "meanings": [
-        "Tasarı",
         "Taslak",
         "Planlamak"
       ],
@@ -11087,7 +10397,6 @@
       "word": "Democracy",
       "translation": "Demokratlık",
       "meanings": [
-        "Demokratlık",
         "Elerki",
         "Halkın seçtiği temsilcilerce yönetilen ülke veya devlet"
       ],
@@ -11104,7 +10413,6 @@
       "word": "Initially",
       "translation": "Başlangıçta",
       "meanings": [
-        "Başlangıçta",
         "İlkin",
         "Baştan"
       ],
@@ -11118,7 +10426,6 @@
       "word": "Licence",
       "translation": "Lisans",
       "meanings": [
-        "Lisans",
         "İzin vermek",
         "Lisans vermek"
       ],
@@ -11134,7 +10441,6 @@
       "word": "Division",
       "translation": "Bölme",
       "meanings": [
-        "Bölme",
         "Sınır",
         "Tefrika"
       ],
@@ -11151,7 +10457,6 @@
       "word": "Occupation",
       "translation": "Uğraş",
       "meanings": [
-        "Uğraş",
         "İşgal",
         "Meslek"
       ],
@@ -11168,7 +10473,6 @@
       "word": "Consistently",
       "translation": "Sürekli olarak",
       "meanings": [
-        "Sürekli olarak",
         "Mütemadiyen",
         "Tutarlı olarak"
       ],
@@ -11184,7 +10488,6 @@
       "word": "Enthusiasm",
       "translation": "Heves",
       "meanings": [
-        "Heves",
         "Coşkunluk",
         "Coşku"
       ],
@@ -11198,7 +10501,6 @@
       "word": "Freely",
       "translation": "Serbestçe",
       "meanings": [
-        "Serbestçe",
         "Özgürce",
         "İsteyerek"
       ],
@@ -11212,7 +10514,6 @@
       "word": "Feather",
       "translation": "Kuş tüyü",
       "meanings": [
-        "Kuş tüyü",
         "Tüy",
         "Zengin etmek"
       ],
@@ -11228,7 +10529,6 @@
       "word": "Philosophy",
       "translation": "Felsefe",
       "meanings": [
-        "Felsefe",
         "Dünya görüşü",
         "Sakinlik"
       ],
@@ -11244,7 +10544,6 @@
       "word": "Essentially",
       "translation": "Özünde",
       "meanings": [
-        "Özünde",
         "Temelde",
         "Gerçekte"
       ],
@@ -11261,7 +10560,6 @@
       "word": "Privacy",
       "translation": "Mahremiyet",
       "meanings": [
-        "Mahremiyet",
         "Gizlilik",
         "Yalnızlık"
       ],
@@ -11277,7 +10575,6 @@
       "word": "Barely",
       "translation": "Ancak",
       "meanings": [
-        "Ancak",
         "Zar zor",
         "Dar"
       ],
@@ -11294,7 +10591,6 @@
       "word": "Apology",
       "translation": "Özür",
       "meanings": [
-        "Özür",
         "İtizar",
         "Özür dileme"
       ],
@@ -11308,7 +10604,6 @@
       "word": "Actual",
       "translation": "Aktüel",
       "meanings": [
-        "Aktüel",
         "Gerçek",
         "Fiili"
       ],
@@ -11328,7 +10623,6 @@
       "word": "Minimum",
       "translation": "Asgari",
       "meanings": [
-        "Asgari",
         "Minimum değer",
         "En düşük derece"
       ],
@@ -11348,7 +10642,6 @@
       "word": "Devote",
       "translation": "Adamak",
       "meanings": [
-        "Adamak",
         "Vakfetmek"
       ],
       "sentence": "After retiring from surgery, Dr. Demir chose to devote three mornings weekly to free clinics.",
@@ -11364,7 +10657,6 @@
       "word": "Mixed",
       "translation": "Karma",
       "meanings": [
-        "Karma",
         "Karışık",
         "Katkılı"
       ],
@@ -11381,7 +10673,6 @@
       "word": "Precise",
       "translation": "Kesin",
       "meanings": [
-        "Kesin",
         "Kesinlik",
         "Titizlikle yapılmış (iş)"
       ],
@@ -11398,7 +10689,6 @@
       "word": "Interval",
       "translation": "Ara",
       "meanings": [
-        "Ara",
         "Zaman",
         "Müddet"
       ],
@@ -11414,7 +10704,6 @@
       "word": "Aside",
       "translation": "Bertaraf",
       "meanings": [
-        "Bertaraf",
         "Ayrı",
         "Bir kenara"
       ],
@@ -11431,7 +10720,6 @@
       "word": "Partly",
       "translation": "Kısmen",
       "meanings": [
-        "Kısmen",
         "Bir ölçüde",
         "Tam olmayan"
       ],
@@ -11450,7 +10738,6 @@
       "word": "Participant",
       "translation": "Katılımcı",
       "meanings": [
-        "Katılımcı",
         "Paylaşan",
         "İştirakçı"
       ],
@@ -11466,7 +10753,6 @@
       "word": "Contest",
       "translation": "Yarışma",
       "meanings": [
-        "Yarışma",
         "Karşı koymak",
         "İtiraz etmek"
       ],
@@ -11482,7 +10768,6 @@
       "word": "Permanent",
       "translation": "Daimi",
       "meanings": [
-        "Daimi",
         "Kalıcı",
         "Perma"
       ],
@@ -11501,7 +10786,6 @@
       "word": "Armed",
       "translation": "Ateşli",
       "meanings": [
-        "Ateşli",
         "Zırhlı",
         "Silahlandırılmış"
       ],
@@ -11517,7 +10801,6 @@
       "word": "Dynamic",
       "translation": "Hareketli",
       "meanings": [
-        "Hareketli",
         "Dinamik",
         "Devimsel"
       ],
@@ -11534,7 +10817,6 @@
       "word": "Pill",
       "translation": "Sıkıcı tip",
       "meanings": [
-        "Sıkıcı tip",
         "Hap",
         "Hap/ilaç vermek"
       ],
@@ -11548,7 +10830,6 @@
       "word": "Mayor",
       "translation": "Belediye başkanı",
       "meanings": [
-        "Belediye başkanı",
         "Belediye reisi"
       ],
       "sentence": "The newly elected mayor promised to convert disused tram depots into affordable studio workshops.",
@@ -11561,7 +10842,6 @@
       "word": "Journalism",
       "translation": "Gazetecilik",
       "meanings": [
-        "Gazetecilik",
         "Basın",
         "Habercilik"
       ],
@@ -11575,7 +10855,6 @@
       "word": "Coincidence",
       "translation": "Rastlantı",
       "meanings": [
-        "Rastlantı",
         "Tesadüf"
       ],
       "sentence": "By pure coincidence, two childhood neighbours booked adjacent seats aboard the Lisbon sleeper train.",
@@ -11590,7 +10869,6 @@
       "word": "Closely",
       "translation": "Yakından",
       "meanings": [
-        "Yakından",
         "Sıkı sıkı"
       ],
       "sentence": "Epidemiologists worked closely with veterinary laboratories to monitor migratory waterfowl along coastal wetlands.",
@@ -11606,7 +10884,6 @@
       "word": "Negotiate",
       "translation": "Görüşmek",
       "meanings": [
-        "Görüşmek",
         "Müzakerede bulunmak",
         "Başarmak"
       ],
@@ -11620,7 +10897,6 @@
       "word": "Handle",
       "translation": "İdare etmek",
       "meanings": [
-        "İdare etmek",
         "İşlemek",
         "(meseleyi) ele almak"
       ],
@@ -11637,7 +10913,6 @@
       "word": "Clip",
       "translation": "Kırkmak",
       "meanings": [
-        "Kırkmak",
         "Kırpmak",
         "Makasla kesmek"
       ],
@@ -11654,7 +10929,6 @@
       "word": "Grab",
       "translation": "Kapmak",
       "meanings": [
-        "Kapmak",
         "Yakalamak",
         "Kapma"
       ],
@@ -11671,7 +10945,6 @@
       "word": "Freedom",
       "translation": "Bağımsızlık",
       "meanings": [
-        "Bağımsızlık",
         "Özgürlük",
         "İrade"
       ],
@@ -11685,7 +10958,6 @@
       "word": "Bombing",
       "translation": "Bombalı eylem",
       "meanings": [
-        "Bombalı eylem",
         "Bombalama eylemi"
       ],
       "sentence": "Memorial plaques honour civilians injured during the wartime bombing of the historic railway dock.",
@@ -11698,7 +10970,6 @@
       "word": "Conscious",
       "translation": "Bilinçli",
       "meanings": [
-        "Bilinçli",
         "Uyanık",
         "Farkında olan"
       ],
@@ -11715,7 +10986,6 @@
       "word": "Permit",
       "translation": "İzin vermek",
       "meanings": [
-        "İzin vermek",
         "Ruhsat",
         "İzin"
       ],
@@ -11735,7 +11005,6 @@
       "word": "Demonstration",
       "translation": "İspat",
       "meanings": [
-        "İspat",
         "Gösteri",
         "Kanıtlama"
       ],
@@ -11751,7 +11020,6 @@
       "word": "Comprise",
       "translation": "Kapsamak",
       "meanings": [
-        "Kapsamak",
         "İçermek",
         "İçine almak"
       ],
@@ -11768,7 +11036,6 @@
       "word": "Intellectual",
       "translation": "Düşünsel",
       "meanings": [
-        "Düşünsel",
         "Entelektüel",
         "Fikir adamı"
       ],
@@ -11787,7 +11054,6 @@
       "word": "Assure",
       "translation": "Temin etmek (rahatlatıcı/ikna edici sözlerle)",
       "meanings": [
-        "Temin etmek (rahatlatıcı/ikna edici sözlerle)",
         "Garanti etmek",
         "Sigorta etmek"
       ],
@@ -11806,7 +11072,6 @@
       "word": "Mechanical",
       "translation": "Makineye ait",
       "meanings": [
-        "Makineye ait",
         "Makineli",
         "Mekanik"
       ],
@@ -11822,7 +11087,6 @@
       "word": "Clerk",
       "translation": "Yazman",
       "meanings": [
-        "Yazman",
         "Tezgahtar",
         "Katip"
       ],
@@ -11836,7 +11100,6 @@
       "word": "Installation",
       "translation": "Montaj",
       "meanings": [
-        "Montaj",
         "Kurma",
         "Takma (bir aygıtı)"
       ],
@@ -11853,7 +11116,6 @@
       "word": "Labour",
       "translation": "Uğraşmak",
       "meanings": [
-        "Uğraşmak",
         "Çalışmak",
         "İşgücü"
       ],
@@ -11870,7 +11132,6 @@
       "word": "Observer",
       "translation": "Gözlemci",
       "meanings": [
-        "Gözlemci",
         "Gözcü",
         "İzlemci"
       ],
@@ -11884,7 +11145,6 @@
       "word": "Minor",
       "translation": "Rüştünü ispat etmemiş kimse",
       "meanings": [
-        "Rüştünü ispat etmemiş kimse",
         "Reşit olmayan kimse",
         "Ergin olmayan kimse"
       ],
@@ -11903,7 +11163,6 @@
       "word": "Humorous",
       "translation": "Güldürücü",
       "meanings": [
-        "Güldürücü",
         "Gülünç",
         "Nükteli"
       ],
@@ -11920,7 +11179,6 @@
       "word": "Apparent",
       "translation": "Aşikar",
       "meanings": [
-        "Aşikar",
         "Ortada",
         "Belirgin"
       ],
@@ -11937,7 +11195,6 @@
       "word": "Loose",
       "translation": "Oynak",
       "meanings": [
-        "Oynak",
         "Gevşek",
         "Bol"
       ],
@@ -11957,7 +11214,6 @@
       "word": "Criticize",
       "translation": "Eleştirmek",
       "meanings": [
-        "Eleştirmek",
         "Tenkit etmek",
         "Kritiğini yapmak"
       ],
@@ -11973,7 +11229,6 @@
       "word": "Command",
       "translation": "Emretmek",
       "meanings": [
-        "Emretmek",
         "Buyurmak",
         "Kumanda"
       ],
@@ -11990,7 +11245,6 @@
       "word": "Convenience",
       "translation": "Kolaylık",
       "meanings": [
-        "Kolaylık",
         "Elverişlilik",
         "Müsait oluş"
       ],
@@ -12004,7 +11258,6 @@
       "word": "Medal",
       "translation": "Nişan",
       "meanings": [
-        "Nişan",
         "Madalya"
       ],
       "sentence": "The coastguard coxswain received a silver bravery medal for rescuing six stranded sailors.",
@@ -12019,9 +11272,7 @@
       "id": "B2-8-15",
       "word": "Bid",
       "translation": "Teklif etmek",
-      "meanings": [
-        "Teklif etmek"
-      ],
+      "meanings": [],
       "sentence": "Four regional construction firms plan to bid jointly for the municipal water-treatment contract.",
       "synonyms": [
         "Tender",
@@ -12035,7 +11286,6 @@
       "word": "Crew",
       "translation": "Tayfa",
       "meanings": [
-        "Tayfa",
         "Mürettebat",
         "Kitle"
       ],
@@ -12052,7 +11302,6 @@
       "word": "Dependent",
       "translation": "Bağımlı",
       "meanings": [
-        "Bağımlı",
         "Bağımlı kimse",
         "Başkasına muhtaç kimse"
       ],
@@ -12069,7 +11318,6 @@
       "word": "Accuracy",
       "translation": "Doğruluk",
       "meanings": [
-        "Doğruluk",
         "Kesinlik",
         "İncelik"
       ],
@@ -12085,7 +11333,6 @@
       "word": "Manufacture",
       "translation": "İmal etmek",
       "meanings": [
-        "İmal etmek",
         "Üretim",
         "Uydurmak"
       ],
@@ -12102,7 +11349,6 @@
       "word": "Critically",
       "translation": "Tehlikeli olarak",
       "meanings": [
-        "Tehlikeli olarak",
         "Eleştirel olarak",
         "Ciddi olarak"
       ],
@@ -12116,7 +11362,6 @@
       "word": "Institution",
       "translation": "Enstitü",
       "meanings": [
-        "Enstitü",
         "Kuruluş",
         "Kurum"
       ],
@@ -12133,7 +11378,6 @@
       "word": "Loan",
       "translation": "Ödünç para",
       "meanings": [
-        "Ödünç para",
         "Kredi",
         "Borç"
       ],
@@ -12151,7 +11395,6 @@
       "word": "Excuse",
       "translation": "Mazur görmek",
       "meanings": [
-        "Mazur görmek",
         "Mazeret",
         "Özür"
       ],
@@ -12168,7 +11411,6 @@
       "word": "Dramatically",
       "translation": "Dramatik bir biçimde",
       "meanings": [
-        "Dramatik bir biçimde",
         "Dramatik olarak",
         "Önemli ölçüde"
       ],
@@ -12182,7 +11424,6 @@
       "word": "Ladder",
       "translation": "Merdiven",
       "meanings": [
-        "Merdiven",
         "Kaçmak",
         "Kaçırmak"
       ],
@@ -12198,7 +11439,6 @@
       "word": "Intended",
       "translation": "Planlanan",
       "meanings": [
-        "Planlanan",
         "İstenilen",
         "Yönelik"
       ],
@@ -12215,7 +11455,6 @@
       "word": "Isolated",
       "translation": "İzole",
       "meanings": [
-        "İzole",
         "Ayırılan",
         "Yalıtılmış"
       ],
@@ -12232,7 +11471,6 @@
       "word": "Observe",
       "translation": "Gözlemlemek",
       "meanings": [
-        "Gözlemlemek",
         "Gözlem yapmak",
         "Gözetlemek"
       ],
@@ -12249,7 +11487,6 @@
       "word": "Implement",
       "translation": "Yerine getirmek (plan vb'ni)",
       "meanings": [
-        "Yerine getirmek (plan vb'ni)",
         "Uygulamak",
         "İmplication (bir kimseyi olumsuz bir şeye) karıştırma/bulaştırma"
       ],
@@ -12269,7 +11506,6 @@
       "word": "Generate",
       "translation": "Meydana getirmek",
       "meanings": [
-        "Meydana getirmek",
         "Oluşturmak",
         "Üretmek"
       ],
@@ -12286,7 +11522,6 @@
       "word": "Enthusiastic",
       "translation": "Coşkulu",
       "meanings": [
-        "Coşkulu",
         "Hevesli",
         "Meraklı"
       ],
@@ -12303,7 +11538,6 @@
       "word": "Cure",
       "translation": "İyileştirmek",
       "meanings": [
-        "İyileştirmek",
         "Tedavi etmek",
         "Çare"
       ],
@@ -12320,7 +11554,6 @@
       "word": "Approval",
       "translation": "Tasvip",
       "meanings": [
-        "Tasvip",
         "Onaylama",
         "Onay"
       ],
@@ -12336,7 +11569,6 @@
       "word": "Ensure",
       "translation": "Sağlama almak",
       "meanings": [
-        "Sağlama almak",
         "Sağlamak",
         "Garantiye almak"
       ],
@@ -12353,7 +11585,6 @@
       "word": "Monument",
       "translation": "Abide",
       "meanings": [
-        "Abide",
         "Anıt"
       ],
       "sentence": "Villagers erected a carved limestone monument beside the bridge to honour fallen bridge-builders.",
@@ -12368,7 +11599,6 @@
       "word": "Broadcaster",
       "translation": "Televizyoncu",
       "meanings": [
-        "Televizyoncu",
         "Yayın yapan (radyo, televizyon)"
       ],
       "sentence": "The veteran public broadcaster won praise for calm, balanced reporting throughout election night.",
@@ -12381,7 +11611,6 @@
       "word": "Confidence",
       "translation": "Güven",
       "meanings": [
-        "Güven",
         "Mahremiyet",
         "İtimat"
       ],
@@ -12398,7 +11627,6 @@
       "word": "Disorder",
       "translation": "Kargaşa",
       "meanings": [
-        "Kargaşa",
         "Rahatsızlık",
         "Düzensizlik"
       ],
@@ -12415,7 +11643,6 @@
       "word": "Ethical",
       "translation": "Ahlaka uygun",
       "meanings": [
-        "Ahlaka uygun",
         "Ahlaki",
         "Ahlaksal"
       ],
@@ -12432,7 +11659,6 @@
       "word": "Oppose",
       "translation": "Karşı koymak",
       "meanings": [
-        "Karşı koymak",
         "Karşılaştırmak",
         "Karşısına koymak"
       ],
@@ -12449,7 +11675,6 @@
       "word": "Obey",
       "translation": "İtaat etmek",
       "meanings": [
-        "İtaat etmek",
         "Tanımak",
         "Sadakat göstermek"
       ],
@@ -12463,7 +11688,6 @@
       "word": "Neutral",
       "translation": "Tarafsız",
       "meanings": [
-        "Tarafsız",
         "Yansız",
         "Nötr"
       ],
@@ -12483,7 +11707,6 @@
       "word": "Confess",
       "translation": "İtiraf etmek",
       "meanings": [
-        "İtiraf etmek",
         "Günah çıkartmak",
         "Kabullenmek"
       ],
@@ -12497,7 +11720,6 @@
       "word": "Making",
       "translation": "Yapma",
       "meanings": [
-        "Yapma",
         "Etme",
         "Yapım"
       ],
@@ -12511,7 +11733,6 @@
       "word": "Biological",
       "translation": "Yaşambilimsel",
       "meanings": [
-        "Yaşambilimsel",
         "Dirimbilimsel",
         "Biyolojik"
       ],
@@ -12527,7 +11748,6 @@
       "word": "Determination",
       "translation": "Saptama",
       "meanings": [
-        "Saptama",
         "Kararlılık",
         "Azim"
       ],
@@ -12544,7 +11764,6 @@
       "word": "Harm",
       "translation": "Zarar",
       "meanings": [
-        "Zarar",
         "Zeval vermek",
         "Kötülük yapmak"
       ],
@@ -12561,7 +11780,6 @@
       "word": "Annually",
       "translation": "Yılda bir",
       "meanings": [
-        "Yılda bir",
         "Her yıl",
         "Yıllık olarak"
       ],
@@ -12577,7 +11795,6 @@
       "word": "Adequate",
       "translation": "Yeterli",
       "meanings": [
-        "Yeterli",
         "Kafi",
         "Elverişli"
       ],
@@ -12594,7 +11811,6 @@
       "word": "Fossil",
       "translation": "Taşlaşmak",
       "meanings": [
-        "Taşlaşmak",
         "Köhneleşmek",
         "Fosilleşmek"
       ],
@@ -12608,7 +11824,6 @@
       "word": "Exotic",
       "translation": "Egzotik",
       "meanings": [
-        "Egzotik",
         "Tuhaf",
         "Ecnebi"
       ],
@@ -12625,7 +11840,6 @@
       "word": "Hunger",
       "translation": "Açlık",
       "meanings": [
-        "Açlık",
         "Hasret çekmek",
         "Özlemek"
       ],
@@ -12642,7 +11856,6 @@
       "word": "Considerably",
       "translation": "Oldukça",
       "meanings": [
-        "Oldukça",
         "Epeyce",
         "Çok"
       ],
@@ -12659,7 +11872,6 @@
       "word": "Mysterious",
       "translation": "Esrarengiz",
       "meanings": [
-        "Esrarengiz",
         "Gizemli",
         "Anlaşılmaz"
       ],
@@ -12676,7 +11888,6 @@
       "word": "Basket",
       "translation": "Sepet",
       "meanings": [
-        "Sepet",
         "Sepetlemek",
         "Küfe"
       ],
@@ -12690,7 +11901,6 @@
       "word": "Combination",
       "translation": "Birleştirme",
       "meanings": [
-        "Birleştirme",
         "Kombinasyon",
         "Uyuşma"
       ],
@@ -12707,7 +11917,6 @@
       "word": "Accent",
       "translation": "Şive",
       "meanings": [
-        "Şive",
         "Aksan",
         "Vurgulamak"
       ],
@@ -12724,7 +11933,6 @@
       "word": "Otherwise",
       "translation": "Aksi halde",
       "meanings": [
-        "Aksi halde",
         "Aksi takdirde",
         "Aksi durum"
       ],
@@ -12740,7 +11948,6 @@
       "word": "Outcome",
       "translation": "Netice",
       "meanings": [
-        "Netice",
         "Sonuç",
         "Sonuç ürün"
       ],
@@ -12757,7 +11964,6 @@
       "word": "Fraction",
       "translation": "Fraksiyon",
       "meanings": [
-        "Fraksiyon",
         "Kesir",
         "Bayağı kesir"
       ],
@@ -12775,7 +11981,6 @@
       "word": "Arrow",
       "translation": "Ok",
       "meanings": [
-        "Ok",
         "Temren"
       ],
       "sentence": "A carved stone arrow on the milestone pointed pilgrims toward the mountain monastery.",
@@ -12790,7 +11995,6 @@
       "word": "Bent",
       "translation": "Bükülmüş",
       "meanings": [
-        "Bükülmüş",
         "Bükük",
         "Azmetmek"
       ],
@@ -12807,7 +12011,6 @@
       "word": "Collapse",
       "translation": "Yığılmak",
       "meanings": [
-        "Yığılmak",
         "Çökmek",
         "Çöküş"
       ],
@@ -12824,7 +12027,6 @@
       "word": "Aircraft",
       "translation": "Uçak",
       "meanings": [
-        "Uçak",
         "Uçaklar",
         "Hava taşıtı"
       ],
@@ -12838,7 +12040,6 @@
       "word": "Bitter",
       "translation": "Acı",
       "meanings": [
-        "Acı",
         "Acı (tat)",
         "Bitter (çikolata)"
       ],
@@ -12855,7 +12056,6 @@
       "word": "Fake",
       "translation": "Sahte",
       "meanings": [
-        "Sahte",
         "Taklit",
         "Ayak yapmak"
       ],
@@ -12872,7 +12072,6 @@
       "word": "Convert",
       "translation": "Dönüştürmek",
       "meanings": [
-        "Dönüştürmek",
         "Arıtmak",
         "Evirmek"
       ],
@@ -12889,7 +12088,6 @@
       "word": "Disappointment",
       "translation": "Hüsran",
       "meanings": [
-        "Hüsran",
         "Hayal kırıklığı",
         "Ümidi boşa çıkma"
       ],
@@ -12903,7 +12101,6 @@
       "word": "Completion",
       "translation": "Bitirme",
       "meanings": [
-        "Bitirme",
         "Bitme",
         "İkmal"
       ],
@@ -12919,7 +12116,6 @@
       "word": "Pension",
       "translation": "Emekli maaşı",
       "meanings": [
-        "Emekli maaşı",
         "Emeklilik",
         "Emekli aylığı vermek"
       ],
@@ -12933,7 +12129,6 @@
       "word": "Graphic",
       "translation": "Grafik",
       "meanings": [
-        "Grafik",
         "Çizge"
       ],
       "sentence": "News editors blurred graphic images from the train derailment before broadcasting evening bulletins.",
@@ -12949,7 +12144,6 @@
       "word": "Anxious",
       "translation": "Endişeli",
       "meanings": [
-        "Endişeli",
         "Kaygılı",
         "Huzursuz"
       ],
@@ -12966,7 +12160,6 @@
       "word": "Principal",
       "translation": "Okul müdürü",
       "meanings": [
-        "Okul müdürü",
         "Başlıca",
         "Asıl"
       ],
@@ -12983,7 +12176,6 @@
       "word": "Guarantee",
       "translation": "Güvence",
       "meanings": [
-        "Güvence",
         "Garanti",
         "Söz vermek"
       ],
@@ -13000,7 +12192,6 @@
       "word": "Alien",
       "translation": "Yabancı uyruklu kimse",
       "meanings": [
-        "Yabancı uyruklu kimse",
         "Yabancı kelime",
         "Uzaylı"
       ],
@@ -13019,7 +12210,6 @@
       "word": "Decoration",
       "translation": "Süsleme",
       "meanings": [
-        "Süsleme",
         "Tezyinat",
         "İç mimari"
       ],
@@ -13035,7 +12225,6 @@
       "word": "Instantly",
       "translation": "Hemen",
       "meanings": [
-        "Hemen",
         "Aniden",
         "Anında"
       ],
@@ -13052,7 +12241,6 @@
       "word": "Predictable",
       "translation": "Önceden kestirilebilir",
       "meanings": [
-        "Önceden kestirilebilir",
         "Tahmin edilebilir",
         "Öngörülebilir"
       ],
@@ -13068,7 +12256,6 @@
       "word": "Grand",
       "translation": "Büyük",
       "meanings": [
-        "Büyük",
         "Azim",
         "Büyüklük"
       ],
@@ -13085,7 +12272,6 @@
       "word": "Balloon",
       "translation": "Balon",
       "meanings": [
-        "Balon",
         "Şişmek",
         "Şişirmek"
       ],
@@ -13099,7 +12285,6 @@
       "word": "Packet",
       "translation": "Paket",
       "meanings": [
-        "Paket",
         "Paketlemek",
         "Sorun"
       ],
@@ -13116,7 +12301,6 @@
       "word": "Organ",
       "translation": "Organ",
       "meanings": [
-        "Organ",
         "Erganun",
         "Yayın organı"
       ],
@@ -13130,7 +12314,6 @@
       "word": "Calculate",
       "translation": "Hesap etmek",
       "meanings": [
-        "Hesap etmek",
         "Hesaplamak",
         "Endazeye vurmak"
       ],
@@ -13147,7 +12330,6 @@
       "word": "Excessive",
       "translation": "Haddinden fazla",
       "meanings": [
-        "Haddinden fazla",
         "Aşırı",
         "Aşkın"
       ],
@@ -13163,7 +12345,6 @@
       "word": "Firmly",
       "translation": "Dümdüz",
       "meanings": [
-        "Dümdüz",
         "Kesin olarak",
         "Sımsıkı"
       ],
@@ -13179,7 +12360,6 @@
       "word": "Equivalent",
       "translation": "Eşdeğer",
       "meanings": [
-        "Eşdeğer",
         "Muadil",
         "Bedel"
       ],
@@ -13199,7 +12379,6 @@
       "word": "Manufacturing",
       "translation": "İmalat",
       "meanings": [
-        "İmalat",
         "Üretme",
         "Üretim"
       ],
@@ -13216,7 +12395,6 @@
       "word": "Helmet",
       "translation": "Miğfer",
       "meanings": [
-        "Miğfer",
         "Tolga",
         "Çelik başlık"
       ],
@@ -13230,7 +12408,6 @@
       "word": "Nasty",
       "translation": "Pis",
       "meanings": [
-        "Pis",
         "Edepsiz",
         "Fena kokulu"
       ],
@@ -13249,7 +12426,6 @@
       "word": "Operate",
       "translation": "Ameliyat etmek",
       "meanings": [
-        "Ameliyat etmek",
         "Çalıştırmak",
         "İşletmek"
       ],
@@ -13268,7 +12444,6 @@
       "word": "Dealer",
       "translation": "Bayi",
       "meanings": [
-        "Bayi",
         "Satıcı",
         "Krupiye"
       ],
@@ -13284,7 +12459,6 @@
       "word": "Colony",
       "translation": "Sömürge",
       "meanings": [
-        "Sömürge",
         "Müstemleke",
         "Bir ülkede bulunan küçük yabancı topluluğu"
       ],
@@ -13301,7 +12475,6 @@
       "word": "Forecast",
       "translation": "Tahmin etmek",
       "meanings": [
-        "Tahmin etmek",
         "Tahmin",
         "Forgive affetmek"
       ],
@@ -13318,7 +12491,6 @@
       "word": "Capacity",
       "translation": "Kapasite",
       "meanings": [
-        "Kapasite",
         "İktidar",
         "Yeterlik"
       ],
@@ -13335,7 +12507,6 @@
       "word": "Genetic",
       "translation": "Genetik yapı",
       "meanings": [
-        "Genetik yapı",
         "Soyaçekim",
         "Kalıtsal"
       ],
@@ -13352,7 +12523,6 @@
       "word": "Formerly",
       "translation": "Vaktiyle",
       "meanings": [
-        "Vaktiyle",
         "Evvel zaman",
         "Eskiden"
       ],
@@ -13368,7 +12538,6 @@
       "word": "Graphics",
       "translation": "Grafik sanatlar",
       "meanings": [
-        "Grafik sanatlar",
         "Grafik sanatı"
       ],
       "sentence": "Modern weather broadcasts use three-dimensional computer graphics to illustrate approaching cold fronts.",
@@ -13383,7 +12552,6 @@
       "word": "Constantly",
       "translation": "İkide bir",
       "meanings": [
-        "İkide bir",
         "Sürekli",
         "Sabit düzeyde"
       ],
@@ -13397,7 +12565,6 @@
       "word": "Executive",
       "translation": "Yönetici",
       "meanings": [
-        "Yönetici",
         "Yönetsel",
         "İdari"
       ],
@@ -13413,7 +12580,6 @@
       "word": "Phenomenon",
       "translation": "Algılanabilen şey",
       "meanings": [
-        "Algılanabilen şey",
         "Olağanüstülük",
         "Olgu"
       ],
@@ -13427,7 +12593,6 @@
       "word": "Perception",
       "translation": "Algı",
       "meanings": [
-        "Algı",
         "Algılanma",
         "Feraset"
       ],
@@ -13443,7 +12608,6 @@
       "word": "Administration",
       "translation": "Yönetim",
       "meanings": [
-        "Yönetim",
         "İdare"
       ],
       "sentence": "Streamlining hospital administration freed nurses from repetitive paperwork during busy night shifts.",
@@ -13459,7 +12623,6 @@
       "word": "Motivate",
       "translation": "Motive etmek",
       "meanings": [
-        "Motive etmek",
         "Hareket ettirmek",
         "İsteklendirmek"
       ],
@@ -13476,7 +12639,6 @@
       "word": "Operator",
       "translation": "Çalıştıran kişi",
       "meanings": [
-        "Çalıştıran kişi",
         "Operatör",
         "Spekülatör"
       ],
@@ -13490,7 +12652,6 @@
       "word": "Astonishing",
       "translation": "Hayrette bırakan",
       "meanings": [
-        "Hayrette bırakan",
         "Şaşılacak",
         "Şaşırtıcı"
       ],
@@ -13507,7 +12668,6 @@
       "word": "Concentration",
       "translation": "Yığma",
       "meanings": [
-        "Yığma",
         "Dikkati bir noktada toplama",
         "Teksif"
       ],
@@ -13527,7 +12687,6 @@
       "word": "Flexible",
       "translation": "Bükülgen",
       "meanings": [
-        "Bükülgen",
         "Esnek",
         "Elastiki"
       ],
@@ -13544,7 +12703,6 @@
       "word": "Lyric",
       "translation": "Gazel",
       "meanings": [
-        "Gazel",
         "Lirik şiir",
         "Lirik"
       ],
@@ -13563,7 +12721,6 @@
       "word": "Foundation",
       "translation": "Dayanak",
       "meanings": [
-        "Dayanak",
         "Vakıf",
         "Kuruluş"
       ],
@@ -13580,7 +12737,6 @@
       "word": "Goodness",
       "translation": "İyilik",
       "meanings": [
-        "İyilik",
         "İhsan",
         "Bir şeyin yararlı olan kısmı"
       ],
@@ -13597,7 +12753,6 @@
       "word": "Grocery",
       "translation": "Bakkaliye",
       "meanings": [
-        "Bakkaliye",
         "Market",
         "Bakkal dükkanı"
       ],
@@ -13613,7 +12768,6 @@
       "word": "Mechanic",
       "translation": "Tamirci",
       "meanings": [
-        "Tamirci",
         "Motor tamircisi",
         "Makinist"
       ],
@@ -13627,7 +12781,6 @@
       "word": "Altogether",
       "translation": "Hep beraber",
       "meanings": [
-        "Hep beraber",
         "Büsbütün",
         "Tümüyle"
       ],
@@ -13647,7 +12800,6 @@
       "word": "Harmful",
       "translation": "Zararlı",
       "meanings": [
-        "Zararlı",
         "Ziyankar",
         "Dokuncalı"
       ],
@@ -13666,7 +12818,6 @@
       "word": "Logical",
       "translation": "Mantıklı (kimse)",
       "meanings": [
-        "Mantıklı (kimse)",
         "Makul",
         "Mantığa uygun"
       ],
@@ -13683,7 +12834,6 @@
       "word": "Jet",
       "translation": "Jet uçağı ile uçmak",
       "meanings": [
-        "Jet uçağı ile uçmak",
         "Jetle yolculuk yapmak",
         "Fışkırtmak"
       ],
@@ -13699,7 +12849,6 @@
       "word": "Disturb",
       "translation": "Rahatsız etmek",
       "meanings": [
-        "Rahatsız etmek",
         "Huylandırmak",
         "Düşündürmek"
       ],
@@ -13716,7 +12865,6 @@
       "word": "Casual",
       "translation": "Gündelik",
       "meanings": [
-        "Gündelik",
         "Gündelikçi",
         "Gündelik giysi"
       ],
@@ -13733,7 +12881,6 @@
       "word": "Mortgage",
       "translation": "İpotek",
       "meanings": [
-        "İpotek",
         "Rehine koymak",
         "İpotek etmek"
       ],
@@ -13747,7 +12894,6 @@
       "word": "Honour",
       "translation": "Şereflendirmek",
       "meanings": [
-        "Şereflendirmek",
         "Onurlandırmak",
         "Şeref"
       ],
@@ -13766,7 +12912,6 @@
       "word": "Assistance",
       "translation": "Yardım",
       "meanings": [
-        "Yardım",
         "İmdat",
         "Destek"
       ],
@@ -13783,7 +12928,6 @@
       "word": "Distribute",
       "translation": "Dağıtmak",
       "meanings": [
-        "Dağıtmak",
         "Saçmak",
         "Bölmek"
       ],
@@ -13803,7 +12947,6 @@
       "word": "Depth",
       "translation": "Derinlik",
       "meanings": [
-        "Derinlik",
         "Dip",
         "Bilinçaltı"
       ],
@@ -13817,7 +12960,6 @@
       "word": "Firm",
       "translation": "Firma",
       "meanings": [
-        "Firma",
         "Sıkı",
         "Sert"
       ],
@@ -13834,7 +12976,6 @@
       "word": "Commonly",
       "translation": "Ortak olarak",
       "meanings": [
-        "Ortak olarak",
         "Sıradan biçimde",
         "Bayağıca"
       ],
@@ -13854,7 +12995,6 @@
       "word": "Balanced",
       "translation": "Dengeli",
       "meanings": [
-        "Dengeli",
         "Dengelenmiş",
         "Muvazeneli"
       ],
@@ -13871,7 +13011,6 @@
       "word": "Nevertheless",
       "translation": "Yine de",
       "meanings": [
-        "Yine de",
         "Gene",
         "Bununla beraber"
       ],
@@ -13888,7 +13027,6 @@
       "word": "Gang",
       "translation": "Çete",
       "meanings": [
-        "Çete",
         "İşbirliği yapmak",
         "Harekete geçmek"
       ],
@@ -13905,7 +13043,6 @@
       "word": "Harbour",
       "translation": "Barındırmak",
       "meanings": [
-        "Barındırmak",
         "Liman",
         "Sığınmak"
       ],
@@ -13922,7 +13059,6 @@
       "word": "Inner",
       "translation": "İç",
       "meanings": [
-        "İç",
         "İçerideki",
         "Nişan tahtasında ortanın bir üstü"
       ],
@@ -13939,7 +13075,6 @@
       "word": "Exception",
       "translation": "İstisna",
       "meanings": [
-        "İstisna",
         "Kuraldışılık",
         "Sıradışı durum"
       ],
@@ -13955,7 +13090,6 @@
       "word": "Aspect",
       "translation": "Hal",
       "meanings": [
-        "Hal",
         "Taraf",
         "Yön"
       ],
@@ -13972,7 +13106,6 @@
       "word": "Former",
       "translation": "Önceki",
       "meanings": [
-        "Önceki",
         "Evvelki",
         "Biçimlendirici"
       ],
@@ -13991,7 +13124,6 @@
       "word": "Consumption",
       "translation": "Tüketim",
       "meanings": [
-        "Tüketim",
         "Yoğaltma",
         "Sarf"
       ],
@@ -14008,7 +13140,6 @@
       "word": "Component",
       "translation": "Bileşen",
       "meanings": [
-        "Bileşen",
         "(tamamlayıcı) parça",
         "Cüz"
       ],
@@ -14025,7 +13156,6 @@
       "word": "Fantasy",
       "translation": "Fantezi",
       "meanings": [
-        "Fantezi",
         "Vehim",
         "Hayal gücü"
       ],
@@ -14042,7 +13172,6 @@
       "word": "Ancestor",
       "translation": "Ata",
       "meanings": [
-        "Ata",
         "Nesep",
         "Soy"
       ],
@@ -14056,7 +13185,6 @@
       "word": "Motivation",
       "translation": "Motivasyon",
       "meanings": [
-        "Motivasyon",
         "Güdülenme",
         "Güdülenim"
       ],
@@ -14073,7 +13201,6 @@
       "word": "Newly",
       "translation": "Yeni",
       "meanings": [
-        "Yeni",
         "Yeni olarak",
         "Yakın zamanlarda"
       ],
@@ -14090,7 +13217,6 @@
       "word": "Boost",
       "translation": "Alttan yukarıya ittirmek",
       "meanings": [
-        "Alttan yukarıya ittirmek",
         "Yardım için itmek",
         "Kuvvetini artırmak"
       ],
@@ -14107,7 +13233,6 @@
       "word": "Anticipate",
       "translation": "Beklemek",
       "meanings": [
-        "Beklemek",
         "Ummak",
         "Sezmek"
       ],
@@ -14124,7 +13249,6 @@
       "word": "Intense",
       "translation": "Yoğun",
       "meanings": [
-        "Yoğun",
         "Gergin",
         "İstekli"
       ],
@@ -14143,7 +13267,6 @@
       "word": "Colourful",
       "translation": "Rengarenk",
       "meanings": [
-        "Rengarenk",
         "Renkli",
         "Canlı"
       ],
@@ -14160,7 +13283,6 @@
       "word": "Interpretation",
       "translation": "Yorum",
       "meanings": [
-        "Yorum",
         "Açıklama",
         "Tercüme"
       ],
@@ -14177,7 +13299,6 @@
       "word": "Dull",
       "translation": "Donuk",
       "meanings": [
-        "Donuk",
         "Sıkıcı",
         "Mat"
       ],
@@ -14197,7 +13318,6 @@
       "word": "Bush",
       "translation": "Çalı",
       "meanings": [
-        "Çalı",
         "Kaplamak",
         "Çalıyla örtmek"
       ],
@@ -14211,7 +13331,6 @@
       "word": "Emphasize",
       "translation": "Vurgulamak",
       "meanings": [
-        "Vurgulamak",
         "Üstüne basmak"
       ],
       "sentence": "Paediatricians emphasize that outdoor play strengthens eyesight and bone density during childhood.",
@@ -14227,7 +13346,6 @@
       "word": "Pace",
       "translation": "Adımlamak",
       "meanings": [
-        "Adımlamak",
         "Tempo",
         "Yürüyüş"
       ],
@@ -14244,7 +13362,6 @@
       "word": "Fare",
       "translation": "Başından geçmek",
       "meanings": [
-        "Başından geçmek",
         "Geçinmek",
         "Yola çıkmak"
       ],
@@ -14261,7 +13378,6 @@
       "word": "Afterwards",
       "translation": "Sonradan",
       "meanings": [
-        "Sonradan",
         "Sonra",
         "Sonraları"
       ],
@@ -14278,7 +13394,6 @@
       "word": "Flame",
       "translation": "Alev",
       "meanings": [
-        "Alev",
         "Alevlendirmek",
         "Öfkelenmek"
       ],
@@ -14294,7 +13409,6 @@
       "word": "Expense",
       "translation": "Masraf",
       "meanings": [
-        "Masraf",
         "Harcama",
         "Gider"
       ],
@@ -14308,7 +13422,6 @@
       "word": "Inspire",
       "translation": "İlham vermek",
       "meanings": [
-        "İlham vermek",
         "Yaymak",
         "Canlandırmak"
       ],
@@ -14325,7 +13438,6 @@
       "word": "Beg",
       "translation": "Dilenmek",
       "meanings": [
-        "Dilenmek",
         "Yalvarmak",
         "Dilemek"
       ],
@@ -14342,7 +13454,6 @@
       "word": "Bond",
       "translation": "Tutturmak",
       "meanings": [
-        "Tutturmak",
         "Birleştirmek",
         "Bağ"
       ],
@@ -14359,7 +13470,6 @@
       "word": "Precisely",
       "translation": "Açık olarak",
       "meanings": [
-        "Açık olarak",
         "Tam",
         "Belli"
       ],
@@ -14376,7 +13486,6 @@
       "word": "Failure",
       "translation": "Yapmama",
       "meanings": [
-        "Yapmama",
         "Sekte",
         "Yapmayış"
       ],
@@ -14393,7 +13502,6 @@
       "word": "Accompany",
       "translation": "Eşlik etmek",
       "meanings": [
-        "Eşlik etmek",
         "Refakat etmek",
         "Katılmak"
       ],
@@ -14410,7 +13518,6 @@
       "word": "Hypothesis",
       "translation": "Hipotez",
       "meanings": [
-        "Hipotez",
         "Varsayım",
         "Kaziye"
       ],
@@ -14427,7 +13534,6 @@
       "word": "Ongoing",
       "translation": "Süregiden",
       "meanings": [
-        "Süregiden",
         "Sürmekte olan",
         "Süregitmekte olan"
       ],
@@ -14443,7 +13549,6 @@
       "word": "Cleaning",
       "translation": "Temizlik",
       "meanings": [
-        "Temizlik",
         "Arıtma",
         "Paklama"
       ],
@@ -14457,7 +13562,6 @@
       "word": "Integrate",
       "translation": "Entegre etmek",
       "meanings": [
-        "Entegre etmek",
         "İntegralini almak",
         "Kaynaştırmak"
       ],
@@ -14476,7 +13580,6 @@
       "word": "Cite",
       "translation": "Aktarmak",
       "meanings": [
-        "Aktarmak",
         "Bahsetmek",
         "Anmak"
       ],
@@ -14493,7 +13596,6 @@
       "word": "Maintain",
       "translation": "Sürdürmek",
       "meanings": [
-        "Sürdürmek",
         "Bakım yapmak",
         "Bakmak"
       ],
@@ -14510,7 +13612,6 @@
       "word": "Myth",
       "translation": "Efsane",
       "meanings": [
-        "Efsane",
         "Masal",
         "Söylen"
       ],
@@ -14524,7 +13625,6 @@
       "word": "Modest",
       "translation": "Mütevazı",
       "meanings": [
-        "Mütevazı",
         "Alçakgönüllü",
         "Gösterişsiz"
       ],
@@ -14541,7 +13641,6 @@
       "word": "Pregnant",
       "translation": "Gebe",
       "meanings": [
-        "Gebe",
         "Hamile",
         "Bebek beklemek"
       ],
@@ -14558,7 +13657,6 @@
       "word": "Obtain",
       "translation": "Edinmek",
       "meanings": [
-        "Edinmek",
         "Elde etmek",
         "Almak"
       ],
@@ -14575,7 +13673,6 @@
       "word": "External",
       "translation": "Dış",
       "meanings": [
-        "Dış",
         "Harici",
         "Dıştan gelen"
       ],
@@ -14594,7 +13691,6 @@
       "word": "Cell",
       "translation": "Hücre",
       "meanings": [
-        "Hücre",
         "Hücrelemek",
         "Hücreye kapatmak"
       ],
@@ -14608,7 +13704,6 @@
       "word": "Norm",
       "translation": "Kaide",
       "meanings": [
-        "Kaide",
         "Standart",
         "Düstur"
       ],
@@ -14624,7 +13719,6 @@
       "word": "Certificate",
       "translation": "Sertifika",
       "meanings": [
-        "Sertifika",
         "Belgelemek",
         "Belge vermek"
       ],
@@ -14641,7 +13735,6 @@
       "word": "Corridor",
       "translation": "Koridor",
       "meanings": [
-        "Koridor",
         "Aralık",
         "Bir yapıya girmeyi sağlayan veya odaları birleştiren genellikle dar geçit"
       ],
@@ -14655,7 +13748,6 @@
       "word": "Conspiracy",
       "translation": "Komplo",
       "meanings": [
-        "Komplo",
         "Gizli anlaşma",
         "Suikast"
       ],
@@ -14669,7 +13761,6 @@
       "word": "Beyond",
       "translation": "Öte",
       "meanings": [
-        "Öte",
         "Ötede",
         "Ötesi"
       ],
@@ -14683,7 +13774,6 @@
       "word": "Encounter",
       "translation": "Rastlamak",
       "meanings": [
-        "Rastlamak",
         "Karşılaşmak",
         "Rastlama"
       ],
@@ -14700,7 +13790,6 @@
       "word": "Delighted",
       "translation": "Memnun",
       "meanings": [
-        "Memnun",
         "Zevk almış",
         "Hoşnut edilmiş"
       ],
@@ -14716,7 +13805,6 @@
       "word": "Agriculture",
       "translation": "Ziraat",
       "meanings": [
-        "Ziraat",
         "Tarım",
         "Çiftçilik"
       ],
@@ -14732,7 +13820,6 @@
       "word": "Adequately",
       "translation": "Layıkıyle",
       "meanings": [
-        "Layıkıyle",
         "Yeterince",
         "Yeterli olarak"
       ],

@@ -10,7 +10,14 @@ import { SwipeCardDeck, SwipeCardDeckHandle } from '../components/SwipeCardDeck'
 import { Word, useVocabularyStore } from '../store/useVocabularyStore';
 import { stopSpeech } from '../utils/speech';
 import { toEnUpper } from '../utils/text';
-import { getWordsByIds } from '../utils/wordHelper';
+import { getHardWordsSorted } from '../utils/wordHelper';
+
+interface ReviewUndoEntry {
+  cardIndex: number;
+  cardId: string;
+  direction: -1 | 1;
+  prevFailCount: number | undefined;
+}
 
 export default function ReviewScreen() {
   const router = useRouter();
@@ -18,15 +25,22 @@ export default function ReviewScreen() {
 
   const failedWords = useVocabularyStore((state) => state.failedWords);
   const removeFailedWord = useVocabularyStore((state) => state.removeFailedWord);
+  const addFailedWord = useVocabularyStore((state) => state.addFailedWord);
+  const restoreFailedWordCount = useVocabularyStore((state) => state.restoreFailedWordCount);
 
-  // Ekran açıldığındaki zor kelime listesini sabitle
-  const [deck, setDeck] = useState<Word[]>(() => getWordsByIds(Object.keys(failedWords)));
+  // En çok hata yapılan kelimeleri en üstte sırala (Smart Spaced-Review Sorting)
+  const [failSnapshot, setFailSnapshot] = useState<Record<string, number>>(() => ({
+    ...failedWords,
+  }));
+  const [deck, setDeck] = useState<Word[]>(() => getHardWordsSorted(failedWords));
   const [roundCounter, setRoundCounter] = useState(0);
   const [reviewedCount, setReviewedCount] = useState(0);
   const [masteredCount, setMasteredCount] = useState(0);
+  const [canUndo, setCanUndo] = useState(false);
   const [done, setDone] = useState(false);
 
   const deckRef = useRef<SwipeCardDeckHandle>(null);
+  const undoStackRef = useRef<ReviewUndoEntry[]>([]);
   const isClosingRef = useRef(false);
 
   useEffect(() => {
@@ -36,21 +50,61 @@ export default function ReviewScreen() {
   }, []);
 
   const handleSwipeRight = useCallback(
-    (card: Word) => {
+    (card: Word, index: number) => {
       stopSpeech();
       Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success);
+      const prevFailCount = useVocabularyStore.getState().failedWords[card.id];
       removeFailedWord(card.id);
+
+      undoStackRef.current.push({
+        cardIndex: index,
+        cardId: card.id,
+        direction: 1,
+        prevFailCount,
+      });
+      setCanUndo(true);
       setMasteredCount((c) => c + 1);
       setReviewedCount((c) => c + 1);
     },
     [removeFailedWord]
   );
 
-  const handleSwipeLeft = useCallback(() => {
+  const handleSwipeLeft = useCallback(
+    (card: Word, index: number) => {
+      stopSpeech();
+      Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
+      const prevFailCount = useVocabularyStore.getState().failedWords[card.id];
+      addFailedWord(card.id);
+
+      undoStackRef.current.push({
+        cardIndex: index,
+        cardId: card.id,
+        direction: -1,
+        prevFailCount,
+      });
+      setCanUndo(true);
+      setReviewedCount((c) => c + 1);
+    },
+    [addFailedWord]
+  );
+
+  const handleUndo = () => {
+    if (undoStackRef.current.length === 0) return;
+    const last = undoStackRef.current[undoStackRef.current.length - 1];
+    const ok = deckRef.current?.undoToCard(last.cardIndex, last.direction);
+    if (!ok) return;
+
     stopSpeech();
     Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
-    setReviewedCount((c) => c + 1);
-  }, []);
+    undoStackRef.current.pop();
+    setCanUndo(undoStackRef.current.length > 0);
+
+    restoreFailedWordCount(last.cardId, last.prevFailCount);
+    if (last.direction === 1) {
+      setMasteredCount((c) => Math.max(0, c - 1));
+    }
+    setReviewedCount((c) => Math.max(0, c - 1));
+  };
 
   const handleFinish = () => {
     if (isClosingRef.current) return;
@@ -61,13 +115,16 @@ export default function ReviewScreen() {
   };
 
   const handlePracticeRemaining = () => {
-    const remainingIds = Object.keys(useVocabularyStore.getState().failedWords);
-    const nextWords = getWordsByIds(remainingIds);
+    const latestFailed = useVocabularyStore.getState().failedWords;
+    const nextWords = getHardWordsSorted(latestFailed);
     if (nextWords.length === 0) {
       handleFinish();
       return;
     }
     Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
+    undoStackRef.current = [];
+    setCanUndo(false);
+    setFailSnapshot({ ...latestFailed });
     setDeck(nextWords);
     setReviewedCount(0);
     setMasteredCount(0);
@@ -76,6 +133,7 @@ export default function ReviewScreen() {
   };
 
   const remainingHardCount = Object.keys(failedWords).length;
+  const progressPct = deck.length > 0 ? Math.min(100, Math.round((reviewedCount / deck.length) * 100)) : 0;
 
   if (deck.length === 0) {
     return (
@@ -91,7 +149,7 @@ export default function ReviewScreen() {
         <MaterialCommunityIcons name="check-circle-outline" size={84} color="#4CAF50" />
         <Text style={styles.emptyTitle}>No words to review!</Text>
         <Text style={styles.emptySub}>
-          Words you mark as &quot;Don&apos;t Know&quot; during study sessions will appear here.
+          Words you mark as &quot;Don&apos;t Know&quot; during study sessions will appear here, prioritized by difficulty.
         </Text>
         <TouchableOpacity style={styles.finishBtn} onPress={handleFinish}>
           <Text style={styles.finishBtnText}>{toEnUpper('Back')}</Text>
@@ -116,7 +174,7 @@ export default function ReviewScreen() {
           <Text style={styles.headerTitle}>Review · Hard Words</Text>
           {!done && (
             <Text style={styles.headerSub}>
-              Card {Math.min(reviewedCount + 1, deck.length)} / {deck.length}
+              Priority Order  ·  {Math.min(reviewedCount + 1, deck.length)} / {deck.length}
             </Text>
           )}
         </View>
@@ -126,6 +184,12 @@ export default function ReviewScreen() {
 
       {!done ? (
         <>
+          <View style={styles.progressTrackWrap}>
+            <View style={styles.progressTrack}>
+              <View style={[styles.progressFill, { width: `${progressPct}%` }]} />
+            </View>
+          </View>
+
           <View style={styles.deckWrapper}>
             <SwipeCardDeck
               ref={deckRef}
@@ -136,7 +200,13 @@ export default function ReviewScreen() {
               onSwipeLeft={handleSwipeLeft}
               onSwipeRight={handleSwipeRight}
               onSwipedAll={() => setDone(true)}
-              renderCard={(card, _idx, isTop) => <FlashcardItem card={card} isTopCard={isTop} />}
+              renderCard={(card, _idx, isTop) => (
+                <FlashcardItem
+                  card={card}
+                  isTopCard={isTop}
+                  missedCount={failSnapshot[card.id] || 1}
+                />
+              )}
             />
           </View>
 
@@ -154,11 +224,24 @@ export default function ReviewScreen() {
               </TouchableOpacity>
 
               <TouchableOpacity
+                style={[styles.undoBtn, !canUndo && styles.undoBtnDisabled]}
+                disabled={!canUndo}
+                activeOpacity={0.75}
+                onPress={handleUndo}
+              >
+                <MaterialCommunityIcons
+                  name="undo-variant"
+                  size={22}
+                  color={canUndo ? '#FFD700' : '#444'}
+                />
+              </TouchableOpacity>
+
+              <TouchableOpacity
                 style={[styles.actionBtn, styles.actionBtnYes]}
                 activeOpacity={0.8}
                 onPress={() => deckRef.current?.swipeRight()}
               >
-                <MaterialCommunityIcons name="check" size={22} color="#4CAF50" />
+                <MaterialCommunityIcons name="check" size={20} color="#4CAF50" />
                 <Text style={[styles.actionBtnText, { color: '#4CAF50' }]}>
                   {toEnUpper('Got It')}
                 </Text>
@@ -206,7 +289,7 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     justifyContent: 'space-between',
     paddingHorizontal: 22,
-    paddingBottom: 12,
+    paddingBottom: 10,
     alignItems: 'center',
     zIndex: 10,
   },
@@ -221,6 +304,22 @@ const styles = StyleSheet.create({
   headerTitle: { color: '#FFF', fontSize: 16, fontWeight: 'bold' },
   headerSub: { color: '#888', fontSize: 12, marginTop: 3 },
 
+  progressTrackWrap: {
+    paddingHorizontal: 24,
+    marginBottom: 4,
+  },
+  progressTrack: {
+    height: 5,
+    borderRadius: 3,
+    backgroundColor: '#1E1E1E',
+    overflow: 'hidden',
+  },
+  progressFill: {
+    height: '100%',
+    borderRadius: 3,
+    backgroundColor: '#FFD700',
+  },
+
   deckWrapper: { flex: 1, marginVertical: 4 },
 
   footerArea: {
@@ -229,8 +328,9 @@ const styles = StyleSheet.create({
   },
   actionRow: {
     flexDirection: 'row',
+    alignItems: 'center',
     justifyContent: 'space-between',
-    gap: 14,
+    gap: 10,
   },
   actionBtn: {
     flex: 1,
@@ -243,7 +343,22 @@ const styles = StyleSheet.create({
   },
   actionBtnNo: { borderColor: '#F44336', backgroundColor: '#240B0B' },
   actionBtnYes: { borderColor: '#4CAF50', backgroundColor: '#0C1E0E' },
-  actionBtnText: { fontSize: 14, fontWeight: 'bold', marginLeft: 8 },
+  actionBtnText: { fontSize: 13, fontWeight: 'bold', marginLeft: 6 },
+
+  undoBtn: {
+    width: 48,
+    height: 48,
+    borderRadius: 24,
+    backgroundColor: '#1A1800',
+    borderWidth: 1.5,
+    borderColor: '#FFD700',
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  undoBtnDisabled: {
+    backgroundColor: '#111',
+    borderColor: '#252525',
+  },
 
   emptyContainer: {
     flex: 1,

@@ -12,6 +12,16 @@ import { stopSpeech } from '../utils/speech';
 import { toEnUpper } from '../utils/text';
 import { GROUPS_PER_CHAPTER, GROUP_SIZE, getChapterReading, getChapterWords } from '../utils/wordHelper';
 
+interface UndoHistoryEntry {
+  cardIndex: number;
+  card: Word;
+  direction: -1 | 1;
+  prevStreak: number;
+  prevFailedCount: number | undefined;
+  wasNewlyCountedDaily: boolean;
+  wasPushedToRoundFailed: boolean;
+}
+
 export default function FlashcardsScreen() {
   const router = useRouter();
   const insets = useSafeAreaInsets();
@@ -19,11 +29,13 @@ export default function FlashcardsScreen() {
 
   const loadChapter = useVocabularyStore((state) => state.loadChapter);
   const words = useVocabularyStore((state) => state.words);
+  const failedWords = useVocabularyStore((state) => state.failedWords);
   const addFailedWord = useVocabularyStore((state) => state.addFailedWord);
   const recordStepResult = useVocabularyStore((state) => state.recordStepResult);
   const setCurrentBatch = useVocabularyStore((state) => state.setCurrentBatch);
   const groupIndex = useVocabularyStore((state) => state.groupIndex);
   const addLearnedWord = useVocabularyStore((state) => state.addLearnedWord);
+  const undoFlashcardStep = useVocabularyStore((state) => state.undoFlashcardStep);
   const resetStreak = useVocabularyStore((state) => state.resetStreak);
   const resetStreakIfNewDay = useVocabularyStore((state) => state.resetStreakIfNewDay);
   const streak = useVocabularyStore((state) => state.streak);
@@ -34,12 +46,14 @@ export default function FlashcardsScreen() {
   const [isLoaded, setIsLoaded] = useState(false);
   const [roundCounter, setRoundCounter] = useState(0);
   const [swipedInRound, setSwipedInRound] = useState(0);
+  const [canUndo, setCanUndo] = useState(false);
 
   const [showTutorial, setShowTutorial] = useState(!hasSeenSwipeTutorial);
   const [showHint, setShowHint] = useState(true);
   const tutorialAnim = useRef(new Animated.Value(0)).current;
 
   const failedCardsRef = useRef<Word[]>([]);
+  const undoStackRef = useRef<UndoHistoryEntry[]>([]);
   const deckRef = useRef<SwipeCardDeckHandle>(null);
   const isNavigatingRef = useRef(false);
   const activeGroupRef = useRef(-1);
@@ -50,7 +64,6 @@ export default function FlashcardsScreen() {
     };
   }, []);
 
-  // Bölüm verisini yükle
   useEffect(() => {
     if (level && chapter && !isLoaded) {
       resetStreakIfNewDay();
@@ -68,7 +81,6 @@ export default function FlashcardsScreen() {
     }
   }, [level, chapter, isLoaded, loadChapter, resetStreakIfNewDay]);
 
-  // groupIndex değiştikçe o turun 5 kelimesini desteye yükle
   useEffect(() => {
     if (isLoaded && words.length > 0) {
       const startIdx = groupIndex * GROUP_SIZE;
@@ -76,6 +88,8 @@ export default function FlashcardsScreen() {
 
       if (groupWords.length > 0) {
         failedCardsRef.current = [];
+        undoStackRef.current = [];
+        setCanUndo(false);
         isNavigatingRef.current = false;
         activeGroupRef.current = groupIndex;
         setDeck([...groupWords]);
@@ -85,7 +99,6 @@ export default function FlashcardsScreen() {
     }
   }, [isLoaded, words, groupIndex]);
 
-  // Kullanıcı eşleştirme ekranından geri tuşuyla erken dönerse mevcut seti güvenle geri yükle
   useFocusEffect(
     useCallback(() => {
       if (isNavigatingRef.current && isLoaded && words.length > 0 && activeGroupRef.current === groupIndex) {
@@ -94,6 +107,8 @@ export default function FlashcardsScreen() {
         const groupWords = words.slice(startIdx, startIdx + GROUP_SIZE);
         if (groupWords.length > 0) {
           failedCardsRef.current = [];
+          undoStackRef.current = [];
+          setCanUndo(false);
           setDeck([...groupWords]);
           setSwipedInRound(0);
           setRoundCounter((prev) => prev + 1);
@@ -102,7 +117,6 @@ export default function FlashcardsScreen() {
     }, [isLoaded, words, groupIndex])
   );
 
-  // Öğretici animasyonu
   useEffect(() => {
     if (!showTutorial) return;
     const loop = Animated.loop(
@@ -138,40 +152,100 @@ export default function FlashcardsScreen() {
   };
 
   const handleSwipeLeft = useCallback(
-    (card: Word) => {
+    (card: Word, index: number) => {
       stopSpeech();
       if (showHint) setShowHint(false);
-      setSwipedInRound((c) => c + 1);
       Haptics.notificationAsync(Haptics.NotificationFeedbackType.Warning);
 
-      recordStepResult(false);
-      if (!failedCardsRef.current.some((c) => c.id === card.id)) {
+      const snapshotState = useVocabularyStore.getState();
+      const prevStreak = snapshotState.streak;
+      const prevFailedCount = snapshotState.failedWords[card.id];
+
+      const alreadyInRoundFailed = failedCardsRef.current.some((c) => c.id === card.id);
+      if (!alreadyInRoundFailed) {
         failedCardsRef.current.push(card);
       }
+
+      recordStepResult(false);
       resetStreak();
       addFailedWord(card.id);
+
+      undoStackRef.current.push({
+        cardIndex: index,
+        card,
+        direction: -1,
+        prevStreak,
+        prevFailedCount,
+        wasNewlyCountedDaily: false,
+        wasPushedToRoundFailed: !alreadyInRoundFailed,
+      });
+      setCanUndo(true);
+      setSwipedInRound((c) => c + 1);
     },
     [addFailedWord, recordStepResult, resetStreak, showHint]
   );
 
   const handleSwipeRight = useCallback(
-    (_card: Word) => {
+    (card: Word, index: number) => {
       stopSpeech();
       if (showHint) setShowHint(false);
-      setSwipedInRound((c) => c + 1);
       Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium);
 
+      const snapshotState = useVocabularyStore.getState();
+      const prevStreak = snapshotState.streak;
+      const prevFailedCount = snapshotState.failedWords[card.id];
+
       recordStepResult(true);
-      addLearnedWord();
+      const wasNewlyCountedDaily = addLearnedWord(card.id);
+
+      undoStackRef.current.push({
+        cardIndex: index,
+        card,
+        direction: 1,
+        prevStreak,
+        prevFailedCount,
+        wasNewlyCountedDaily,
+        wasPushedToRoundFailed: false,
+      });
+      setCanUndo(true);
+      setSwipedInRound((c) => c + 1);
     },
     [addLearnedWord, recordStepResult, showHint]
   );
+
+  const handleUndo = () => {
+    if (isNavigatingRef.current || undoStackRef.current.length === 0) return;
+    const last = undoStackRef.current[undoStackRef.current.length - 1];
+    const restored = deckRef.current?.undoToCard(last.cardIndex, last.direction);
+    if (!restored) return;
+
+    stopSpeech();
+    Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
+    undoStackRef.current.pop();
+    setCanUndo(undoStackRef.current.length > 0);
+
+    if (last.wasPushedToRoundFailed) {
+      failedCardsRef.current = failedCardsRef.current.filter((c) => c.id !== last.card.id);
+    }
+
+    undoFlashcardStep({
+      wasRight: last.direction === 1,
+      wordId: last.card.id,
+      prevStreak: last.prevStreak,
+      prevFailedCount: last.prevFailedCount,
+      wasNewlyCountedDaily: last.wasNewlyCountedDaily,
+    });
+
+    setSwipedInRound((c) => Math.max(0, c - 1));
+  };
 
   const handleSwipedAll = useCallback(() => {
     stopSpeech();
     if (failedCardsRef.current.length > 0) {
       const remaining = [...failedCardsRef.current];
       failedCardsRef.current = [];
+      undoStackRef.current = [];
+      setCanUndo(false);
       setDeck(remaining);
       setSwipedInRound(0);
       setRoundCounter((prev) => prev + 1);
@@ -180,6 +254,8 @@ export default function FlashcardsScreen() {
 
     if (isNavigatingRef.current) return;
     isNavigatingRef.current = true;
+    undoStackRef.current = [];
+    setCanUndo(false);
 
     const startIdx = groupIndex * GROUP_SIZE;
     const groupWords = words.slice(startIdx, startIdx + GROUP_SIZE);
@@ -217,6 +293,7 @@ export default function FlashcardsScreen() {
 
   const totalSets = Math.max(1, Math.min(GROUPS_PER_CHAPTER, Math.ceil(words.length / GROUP_SIZE)));
   const currentCardDisplay = Math.min(swipedInRound + 1, deck.length);
+  const currentSetProgressPct = Math.min(100, Math.round((swipedInRound / deck.length) * 100));
 
   return (
     <View style={styles.container}>
@@ -245,7 +322,30 @@ export default function FlashcardsScreen() {
         </View>
       </View>
 
-      {/* Orta Kart Destesi (60fps Reanimated + GestureHandler) */}
+      {/* Bölüm İçi 3-Set İlerleme Çubuğu (Chapter Progress Bar) */}
+      <View style={styles.chapterProgressRow}>
+        {Array.from({ length: totalSets }, (_, idx) => {
+          const isCompletedSet = idx < groupIndex;
+          const isCurrentSet = idx === groupIndex;
+          const fillPct = isCompletedSet ? 100 : isCurrentSet ? currentSetProgressPct : 0;
+
+          return (
+            <View key={`seg-${idx}`} style={styles.segmentTrack}>
+              <View
+                style={[
+                  styles.segmentFill,
+                  {
+                    width: `${fillPct}%`,
+                    backgroundColor: isCompletedSet ? '#4CAF50' : '#FFD700',
+                  },
+                ]}
+              />
+            </View>
+          );
+        })}
+      </View>
+
+      {/* Orta Kart Destesi */}
       <View style={styles.deckWrapper}>
         <SwipeCardDeck
           ref={deckRef}
@@ -256,11 +356,20 @@ export default function FlashcardsScreen() {
           onSwipeLeft={handleSwipeLeft}
           onSwipeRight={handleSwipeRight}
           onSwipedAll={handleSwipedAll}
-          renderCard={(card, _idx, isTop) => <FlashcardItem card={card} isTopCard={isTop} />}
+          renderCard={(card, _idx, isTop) => {
+            const failCnt = failedWords[card.id] || 0;
+            return (
+              <FlashcardItem
+                card={card}
+                isTopCard={isTop}
+                missedCount={failCnt >= 2 ? failCnt : 0}
+              />
+            );
+          }}
         />
       </View>
 
-      {/* Alt Alan: İpucu + Aksiyon Butonları (Safe Area Korumalı, Çakışmasız) */}
+      {/* Alt Alan: İpucu + DON'T KNOW / UNDO / I KNOW */}
       <View style={[styles.footerArea, { paddingBottom: Math.max(insets.bottom, 16) + 8 }]}>
         <View style={styles.hintSlot}>
           {showHint && !showTutorial ? (
@@ -274,10 +383,24 @@ export default function FlashcardsScreen() {
             activeOpacity={0.8}
             onPress={handleDontKnowButton}
           >
-            <MaterialCommunityIcons name="close" size={22} color="#F44336" />
+            <MaterialCommunityIcons name="close" size={20} color="#F44336" />
             <Text style={[styles.actionBtnText, { color: '#F44336' }]}>
               {toEnUpper("Don't Know")}
             </Text>
+          </TouchableOpacity>
+
+          <TouchableOpacity
+            style={[styles.undoBtn, !canUndo && styles.undoBtnDisabled]}
+            disabled={!canUndo}
+            activeOpacity={0.75}
+            onPress={handleUndo}
+            hitSlop={{ top: 6, bottom: 6, left: 6, right: 6 }}
+          >
+            <MaterialCommunityIcons
+              name="undo-variant"
+              size={22}
+              color={canUndo ? '#FFD700' : '#444'}
+            />
           </TouchableOpacity>
 
           <TouchableOpacity
@@ -285,7 +408,7 @@ export default function FlashcardsScreen() {
             activeOpacity={0.8}
             onPress={handleKnowButton}
           >
-            <MaterialCommunityIcons name="check" size={22} color="#4CAF50" />
+            <MaterialCommunityIcons name="check" size={20} color="#4CAF50" />
             <Text style={[styles.actionBtnText, { color: '#4CAF50' }]}>
               {toEnUpper('I Know')}
             </Text>
@@ -331,7 +454,7 @@ export default function FlashcardsScreen() {
             </View>
           </View>
           <Text style={styles.tutorialNote}>
-            Tap the speaker icon to hear pronunciation, tap the card to flip it, or use the buttons below.
+            Tap the speaker icon to hear pronunciation, tap the card to flip it, or use Undo if you swipe by mistake.
           </Text>
           <TouchableOpacity style={styles.tutorialBtn} onPress={dismissTutorial}>
             <Text style={styles.tutorialBtnText}>{toEnUpper('Got It')}</Text>
@@ -351,7 +474,7 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     justifyContent: 'space-between',
     paddingHorizontal: 22,
-    paddingBottom: 12,
+    paddingBottom: 10,
     alignItems: 'center',
     zIndex: 10,
   },
@@ -377,6 +500,24 @@ const styles = StyleSheet.create({
   },
   streakText: { color: '#FFD700', fontWeight: 'bold', marginLeft: 5, fontSize: 14 },
 
+  chapterProgressRow: {
+    flexDirection: 'row',
+    paddingHorizontal: 24,
+    gap: 8,
+    marginBottom: 4,
+  },
+  segmentTrack: {
+    flex: 1,
+    height: 5,
+    borderRadius: 3,
+    backgroundColor: '#1E1E1E',
+    overflow: 'hidden',
+  },
+  segmentFill: {
+    height: '100%',
+    borderRadius: 3,
+  },
+
   deckWrapper: {
     flex: 1,
     marginVertical: 4,
@@ -384,10 +525,10 @@ const styles = StyleSheet.create({
 
   footerArea: {
     paddingHorizontal: 20,
-    paddingTop: 4,
+    paddingTop: 2,
   },
   hintSlot: {
-    height: 24,
+    height: 22,
     alignItems: 'center',
     justifyContent: 'center',
     marginBottom: 6,
@@ -396,8 +537,9 @@ const styles = StyleSheet.create({
 
   actionRow: {
     flexDirection: 'row',
+    alignItems: 'center',
     justifyContent: 'space-between',
-    gap: 14,
+    gap: 10,
   },
   actionBtn: {
     flex: 1,
@@ -410,7 +552,22 @@ const styles = StyleSheet.create({
   },
   actionBtnNo: { borderColor: '#F44336', backgroundColor: '#240B0B' },
   actionBtnYes: { borderColor: '#4CAF50', backgroundColor: '#0C1E0E' },
-  actionBtnText: { fontSize: 14, fontWeight: 'bold', marginLeft: 8 },
+  actionBtnText: { fontSize: 13, fontWeight: 'bold', marginLeft: 6 },
+
+  undoBtn: {
+    width: 48,
+    height: 48,
+    borderRadius: 24,
+    backgroundColor: '#1A1800',
+    borderWidth: 1.5,
+    borderColor: '#FFD700',
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  undoBtnDisabled: {
+    backgroundColor: '#111',
+    borderColor: '#252525',
+  },
 
   tutorialOverlay: {
     position: 'absolute',

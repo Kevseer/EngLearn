@@ -1,4 +1,5 @@
 import { MaterialCommunityIcons } from '@expo/vector-icons';
+import * as Haptics from 'expo-haptics';
 import { useFocusEffect, useRouter } from 'expo-router';
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Image, ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
@@ -17,15 +18,20 @@ export default function LevelsScreen() {
   const userLevel = useVocabularyStore((state) => state.userLevel);
   const failedWords = useVocabularyStore((state) => state.failedWords);
   const completedChapters = useVocabularyStore((state) => state.completedChapters);
-  const hardWordCount = Object.keys(failedWords).length;
+  const dailyGoal = useVocabularyStore((state) => state.dailyGoal);
+  const dailyWordsCount = useVocabularyStore((state) => state.dailyWordsCount);
+  const syncDailyProgress = useVocabularyStore((state) => state.syncDailyProgress);
+  const cycleDailyGoal = useVocabularyStore((state) => state.cycleDailyGoal);
 
+  const hardWordCount = Object.keys(failedWords).length;
   const [selectedLevel, setSelectedLevel] = useState<string | null>(null);
   const navLockRef = useRef(false);
 
   useFocusEffect(
     useCallback(() => {
       navLockRef.current = false;
-    }, [])
+      syncDailyProgress();
+    }, [syncDailyProgress])
   );
 
   useEffect(() => {
@@ -40,6 +46,14 @@ export default function LevelsScreen() {
       navLockRef.current = false;
     }, 600);
   };
+
+  const handleCycleGoal = () => {
+    Haptics.selectionAsync();
+    cycleDailyGoal();
+  };
+
+  const goalReached = dailyGoal > 0 && dailyWordsCount >= dailyGoal;
+  const goalPct = dailyGoal > 0 ? Math.min(100, Math.round((dailyWordsCount / dailyGoal) * 100)) : 0;
 
   const renderChapters = (level: string) => {
     const chapters = getChapters(level);
@@ -98,12 +112,54 @@ export default function LevelsScreen() {
         showsVerticalScrollIndicator={false}
       >
         {/* Ortalanmış Uygulama Logosu */}
-        <Image
-          source={require('../assets/bee.png')}
-          style={styles.alignedBee}
-        />
+        <Image source={require('../assets/bee.png')} style={styles.alignedBee} />
 
         <Text style={styles.menuTitle}>{toEnUpper('Choose Your Level')}</Text>
+
+        {/* Günlük Kelime Hedefi Kartı (Daily Goal Bar) */}
+        <View style={[styles.dailyCard, goalReached && styles.dailyCardDone]}>
+          <View style={styles.dailyHeaderRow}>
+            <View style={styles.dailyTitleGroup}>
+              <MaterialCommunityIcons
+                name={goalReached ? 'check-decagram' : 'bullseye-arrow'}
+                size={22}
+                color={goalReached ? '#4CAF50' : '#FFD700'}
+              />
+              <View>
+                <Text style={styles.dailyTitle}>
+                  {goalReached ? 'Daily Goal Reached!' : "Today's Goal"}
+                </Text>
+                <Text style={styles.dailySubtitle}>
+                  <Text style={[styles.dailyCountHighlight, goalReached && { color: '#4CAF50' }]}>
+                    {dailyWordsCount}
+                  </Text>{' '}
+                  / {dailyGoal} words learned today
+                </Text>
+              </View>
+            </View>
+
+            <TouchableOpacity
+              style={styles.goalTargetPill}
+              onPress={handleCycleGoal}
+              hitSlop={{ top: 8, bottom: 8, left: 8, right: 8 }}
+            >
+              <MaterialCommunityIcons name="tune-variant" size={13} color="#FFD700" />
+              <Text style={styles.goalTargetText}>{dailyGoal}/day</Text>
+            </TouchableOpacity>
+          </View>
+
+          <View style={styles.progressTrack}>
+            <View
+              style={[
+                styles.progressFill,
+                {
+                  width: `${goalPct}%`,
+                  backgroundColor: goalReached ? '#4CAF50' : '#FFD700',
+                },
+              ]}
+            />
+          </View>
+        </View>
 
         <TouchableOpacity
           style={styles.placementBtn}
@@ -179,20 +235,86 @@ const styles = StyleSheet.create({
   container: { flex: 1, backgroundColor: '#000' },
   scrollContent: { paddingHorizontal: 26 },
   alignedBee: {
-    width: 156,
-    height: 156,
+    width: 148,
+    height: 148,
     alignSelf: 'center',
-    marginBottom: 28,
+    marginBottom: 22,
     resizeMode: 'contain',
   },
   menuTitle: {
     color: '#FFD700',
-    fontSize: 25,
+    fontSize: 24,
     fontWeight: 'bold',
     textAlign: 'center',
-    marginBottom: 28,
+    marginBottom: 22,
     letterSpacing: 0.6,
   },
+
+  dailyCard: {
+    backgroundColor: '#111',
+    borderRadius: 20,
+    padding: 16,
+    marginBottom: 20,
+    borderWidth: 1,
+    borderColor: '#292508',
+  },
+  dailyCardDone: {
+    borderColor: '#2E6B32',
+    backgroundColor: '#0B190C',
+  },
+  dailyHeaderRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    marginBottom: 12,
+  },
+  dailyTitleGroup: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 10,
+    flex: 1,
+  },
+  dailyTitle: {
+    color: '#FFF',
+    fontSize: 15,
+    fontWeight: '700',
+  },
+  dailySubtitle: {
+    color: '#888',
+    fontSize: 12,
+    marginTop: 2,
+  },
+  dailyCountHighlight: {
+    color: '#FFD700',
+    fontWeight: '800',
+  },
+  goalTargetPill: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 4,
+    backgroundColor: '#1C1C1C',
+    borderWidth: 1,
+    borderColor: '#333',
+    paddingHorizontal: 10,
+    paddingVertical: 6,
+    borderRadius: 14,
+  },
+  goalTargetText: {
+    color: '#DDD',
+    fontSize: 11,
+    fontWeight: '700',
+  },
+  progressTrack: {
+    height: 8,
+    borderRadius: 4,
+    backgroundColor: '#222',
+    overflow: 'hidden',
+  },
+  progressFill: {
+    height: '100%',
+    borderRadius: 4,
+  },
+
   placementBtn: {
     backgroundColor: '#FFD700',
     flexDirection: 'row',

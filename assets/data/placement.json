@@ -10,7 +10,7 @@
       "options": [
         "Bugün",
         "Sarışın",
-        "İt",
+        "Köpek",
         "Bal"
       ],
       "answer": "Bugün"
@@ -52,10 +52,10 @@
       "options": [
         "Tekne",
         "Kahverengi",
-        "Yumruklamak",
+        "Sterlin",
         "Futbol"
       ],
-      "answer": "Yumruklamak"
+      "answer": "Sterlin"
     },
     {
       "id": "placement-a1-005",
@@ -1130,7 +1130,7 @@
       "options": [
         "Hüsran",
         "Masraf",
-        "Eş",
+        "Muhabir",
         "Danışma"
       ],
       "answer": "Masraf"
@@ -1159,9 +1159,9 @@
         "Amatör",
         "Riayet",
         "Kaydolmak",
-        "Eş"
+        "İkili"
       ],
-      "answer": "Eş"
+      "answer": "İkili"
     },
     {
       "id": "placement-c1-004",

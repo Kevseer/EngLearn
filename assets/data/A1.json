@@ -6,7 +6,6 @@
       "word": "Dear",
       "translation": "Sevgili",
       "meanings": [
-        "Sevgili",
         "Canım, değerli",
         "Sevgili (hitap)"
       ],
@@ -23,7 +22,6 @@
       "word": "Let",
       "translation": "İzin vermek",
       "meanings": [
-        "İzin vermek",
         "Bırakmak",
         "Müsaade etmek"
       ],
@@ -43,7 +41,6 @@
       "word": "Across",
       "translation": "Karşıya",
       "meanings": [
-        "Karşıya",
         "(deniz/okyanus) aşırı",
         "Karşı karşıya"
       ],
@@ -60,7 +57,6 @@
       "word": "My",
       "translation": "Benim",
       "meanings": [
-        "Benim",
         "Bana ait"
       ],
       "sentence": "My little cat sleeps on the soft chair near the kitchen.",
@@ -72,10 +68,7 @@
       "id": "A1-25-6",
       "word": "Horse",
       "translation": "At",
-      "meanings": [
-        "At",
-        "At"
-      ],
+      "meanings": [],
       "sentence": "The brown horse runs fast across the green village field.",
       "synonyms": [
         "Knight",
@@ -88,9 +81,7 @@
       "id": "A1-36-1",
       "word": "October",
       "translation": "Ekim",
-      "meanings": [
-        "Ekim"
-      ],
+      "meanings": [],
       "sentence": "Yellow leaves fall softly from the tall trees in October.",
       "synonyms": [],
       "opposites": [],
@@ -101,7 +92,6 @@
       "word": "Life",
       "translation": "Yaşam",
       "meanings": [
-        "Yaşam",
         "Hayat",
         "Can"
       ],
@@ -118,7 +108,6 @@
       "word": "Hello",
       "translation": "Merhaba",
       "meanings": [
-        "Merhaba",
         "Selam"
       ],
       "sentence": "Hello, my name is Emre and I live next door.",
@@ -133,7 +122,6 @@
       "word": "Find",
       "translation": "Bulmak",
       "meanings": [
-        "Bulmak",
         "Rastlamak"
       ],
       "sentence": "I cannot find my blue notebook inside this school bag.",
@@ -151,7 +139,6 @@
       "word": "Angry",
       "translation": "Kızmış",
       "meanings": [
-        "Kızmış",
         "Sinirli",
         "Hiddetli"
       ],
@@ -168,7 +155,6 @@
       "word": "Start",
       "translation": "Başlamak",
       "meanings": [
-        "Başlamak",
         "Başlatmak",
         "Başlangıç"
       ],
@@ -188,7 +174,6 @@
       "word": "Listen",
       "translation": "Dinlemek",
       "meanings": [
-        "Dinlemek",
         "Kulak asmak"
       ],
       "sentence": "Grandpa likes to listen to classical radio music at night.",
@@ -204,7 +189,6 @@
       "word": "Work",
       "translation": "Çalışmak",
       "meanings": [
-        "Çalışmak",
         "İşe yaramak",
         "İş yapmak"
       ],
@@ -223,7 +207,6 @@
       "word": "Still",
       "translation": "Hâlâ",
       "meanings": [
-        "Hâlâ",
         "Yine de",
         "Durgun, hareketsiz"
       ],
@@ -243,7 +226,6 @@
       "word": "Programme",
       "translation": "Program",
       "meanings": [
-        "Program",
         "Programlamak",
         "Planlamak"
       ],
@@ -260,7 +242,6 @@
       "word": "Hi",
       "translation": "Merhaba",
       "meanings": [
-        "Merhaba",
         "Selam"
       ],
       "sentence": "Hi, how are you doing on this sunny Saturday morning?",
@@ -275,7 +256,6 @@
       "word": "Writing",
       "translation": "Yazma",
       "meanings": [
-        "Yazma",
         "Yazım",
         "Yazı"
       ],
@@ -291,7 +271,6 @@
       "word": "Spring",
       "translation": "Memba",
       "meanings": [
-        "Memba",
         "İlkbahar",
         "Bahar"
       ],
@@ -308,7 +287,6 @@
       "word": "Early",
       "translation": "Erken",
       "meanings": [
-        "Erken",
         "İlkel"
       ],
       "sentence": "We catch an early bus to the seaside market tomorrow.",
@@ -327,7 +305,6 @@
       "word": "Shoe",
       "translation": "Ayakkabı",
       "meanings": [
-        "Ayakkabı",
         "Pabuç"
       ],
       "sentence": "My left leather shoe feels too tight for my foot.",
@@ -340,7 +317,6 @@
       "word": "Candy",
       "translation": "Şeker",
       "meanings": [
-        "Şeker",
         "Şekerleme"
       ],
       "sentence": "The little girl shares sweet fruit candy with her classmates.",
@@ -353,7 +329,6 @@
       "word": "Man",
       "translation": "İnsan",
       "meanings": [
-        "İnsan",
         "Adam",
         "Erkek"
       ],
@@ -372,7 +347,6 @@
       "word": "Adult",
       "translation": "Yetişkin",
       "meanings": [
-        "Yetişkin",
         "Er kişi",
         "Yetişkin kişi"
       ],
@@ -391,7 +365,6 @@
       "word": "Plant",
       "translation": "Dikmek",
       "meanings": [
-        "Dikmek",
         "Ekmek",
         "Tesis"
       ],
@@ -408,7 +381,6 @@
       "word": "Paragraph",
       "translation": "Fıkra",
       "meanings": [
-        "Fıkra",
         "Paragraf",
         "Makale"
       ],
@@ -422,7 +394,6 @@
       "word": "Dancer",
       "translation": "Dansöz",
       "meanings": [
-        "Dansöz",
         "Dansçı",
         "Rakkase"
       ],
@@ -436,7 +407,6 @@
       "word": "There",
       "translation": "Oraya",
       "meanings": [
-        "Oraya",
         "Orada",
         "Ora"
       ],
@@ -450,7 +420,6 @@
       "word": "Island",
       "translation": "Ada",
       "meanings": [
-        "Ada",
         "Adacık"
       ],
       "sentence": "We take a white ferry boat to the small island.",
@@ -463,7 +432,6 @@
       "word": "Meat",
       "translation": "Et",
       "meanings": [
-        "Et",
         "Yenecek et",
         "Öz"
       ],
@@ -480,7 +448,6 @@
       "word": "Thousand",
       "translation": "Bin",
       "meanings": [
-        "Bin",
         "Bin sayısı (1000, M)",
         "Binlik"
       ],
@@ -496,7 +463,6 @@
       "word": "As",
       "translation": "Olarak",
       "meanings": [
-        "Olarak",
         "Gibi",
         "Dahi"
       ],
@@ -512,7 +478,6 @@
       "word": "Note",
       "translation": "Not etmek",
       "meanings": [
-        "Not etmek",
         "Senet",
         "Nota"
       ],
@@ -531,7 +496,6 @@
       "word": "Euro",
       "translation": "Euro",
       "meanings": [
-        "Euro",
         "Avro"
       ],
       "sentence": "One warm sesame bagel costs just one euro at the station.",
@@ -544,7 +508,6 @@
       "word": "Cool",
       "translation": "Soğutmak",
       "meanings": [
-        "Soğutmak",
         "Serinlik",
         "Serin"
       ],
@@ -564,7 +527,6 @@
       "word": "Success",
       "translation": "Muvaffakiyet",
       "meanings": [
-        "Muvaffakiyet",
         "Başarı",
         "Başarılmış iş"
       ],
@@ -580,26 +542,25 @@
     {
       "id": "A1-40-14",
       "word": "Pound",
-      "translation": "Yumruklamak",
+      "translation": "Sterlin",
       "meanings": [
-        "Yumruklamak",
-        "Çakmak",
-        "Dalgaya çarpmak (gemi)"
+        "Sterlin (para birimi)",
+        "Libre (ağırlık)",
+        "Yumruklamak"
       ],
-      "sentence": "Do not pound on the wooden door with your fists.",
+      "sentence": "This warm winter scarf costs only ten pounds today.",
       "synonyms": [
         "Beat",
         "Lumber"
       ],
       "opposites": [],
-      "pos": "verb"
+      "pos": "noun"
     },
     {
       "id": "A1-40-10",
       "word": "Positive",
       "translation": "Pozitif",
       "meanings": [
-        "Pozitif",
         "Artı",
         "Olumlu"
       ],
@@ -619,7 +580,6 @@
       "word": "Beginning",
       "translation": "Başlangıç",
       "meanings": [
-        "Başlangıç",
         "Baş",
         "İlk adım"
       ],
@@ -639,7 +599,6 @@
       "word": "Health",
       "translation": "Sıhhat",
       "meanings": [
-        "Sıhhat",
         "Sağlık",
         "Afiyet"
       ],
@@ -652,9 +611,7 @@
       "id": "A1-17-7",
       "word": "Everything",
       "translation": "Her şey",
-      "meanings": [
-        "Her şey"
-      ],
+      "meanings": [],
       "sentence": "We packed everything we need into two small travel bags.",
       "synonyms": [],
       "opposites": [],
@@ -665,7 +622,6 @@
       "word": "Boy",
       "translation": "Delikanlı",
       "meanings": [
-        "Delikanlı",
         "Erkek çocuk",
         "Oğlan"
       ],
@@ -683,7 +639,6 @@
       "word": "Close",
       "translation": "Kapamak",
       "meanings": [
-        "Kapamak",
         "Kapatmak",
         "Yakın"
       ],
@@ -703,7 +658,6 @@
       "word": "Bread",
       "translation": "Ekmek",
       "meanings": [
-        "Ekmek",
         "Pane etmek",
         "Geçim"
       ],
@@ -717,7 +671,6 @@
       "word": "Black",
       "translation": "Siyahi",
       "meanings": [
-        "Siyahi",
         "Kara",
         "Siyah"
       ],
@@ -736,7 +689,6 @@
       "word": "Believe",
       "translation": "İnanmak",
       "meanings": [
-        "İnanmak",
         "Kanmak"
       ],
       "sentence": "I truly believe that honest friends always help one another.",
@@ -752,7 +704,6 @@
       "word": "Put",
       "translation": "Koymak",
       "meanings": [
-        "Koymak",
         "Hamletmek"
       ],
       "sentence": "Please put your clean teacup carefully on the wooden shelf.",
@@ -770,7 +721,6 @@
       "word": "Without",
       "translation": "Dış",
       "meanings": [
-        "Dış",
         "Dıştan",
         "Dışarıda"
       ],
@@ -784,7 +734,6 @@
       "word": "January",
       "translation": "Ocak",
       "meanings": [
-        "Ocak",
         "Ocak (ay)",
         "Ocak ayı"
       ],
@@ -798,7 +747,6 @@
       "word": "Post",
       "translation": "Postalamak",
       "meanings": [
-        "Postalamak",
         "Makam",
         "Direk"
       ],
@@ -815,7 +763,6 @@
       "word": "Money",
       "translation": "Para",
       "meanings": [
-        "Para",
         "Para kırmak",
         "Patpat"
       ],
@@ -829,7 +776,6 @@
       "word": "Grey",
       "translation": "Ağartmak",
       "meanings": [
-        "Ağartmak",
         "Ağarmak",
         "Gri"
       ],
@@ -846,7 +792,6 @@
       "word": "Metre",
       "translation": "Metre",
       "meanings": [
-        "Metre",
         "Saat ile ölçmek",
         "Vezin"
       ],
@@ -862,7 +807,6 @@
       "word": "Extra",
       "translation": "Ekstra",
       "meanings": [
-        "Ekstra",
         "İlave gazete",
         "İlave"
       ],
@@ -879,7 +823,6 @@
       "word": "Interview",
       "translation": "Görüşmek",
       "meanings": [
-        "Görüşmek",
         "Görüşme",
         "Mülakat"
       ],
@@ -896,7 +839,6 @@
       "word": "Skill",
       "translation": "Maharet",
       "meanings": [
-        "Maharet",
         "Beceri",
         "Hüner"
       ],
@@ -913,7 +855,6 @@
       "word": "Father",
       "translation": "Papaz",
       "meanings": [
-        "Papaz",
         "Peder",
         "Baba"
       ],
@@ -932,7 +873,6 @@
       "word": "Full",
       "translation": "Tok",
       "meanings": [
-        "Tok",
         "Tam",
         "Dolu"
       ],
@@ -952,7 +892,6 @@
       "word": "Begin",
       "translation": "Başlatmak",
       "meanings": [
-        "Başlatmak",
         "Başlamak"
       ],
       "sentence": "The teacher rings a small silver bell to begin class.",
@@ -971,7 +910,6 @@
       "word": "Get",
       "translation": "Elde etmek",
       "meanings": [
-        "Elde etmek",
         "Almak",
         "Kazanmak"
       ],
@@ -991,7 +929,6 @@
       "word": "Gym",
       "translation": "Spor salonu",
       "meanings": [
-        "Spor salonu",
         "Jimnastik",
         "Beden eğitimi"
       ],
@@ -1005,7 +942,6 @@
       "word": "No",
       "translation": "Hayır",
       "meanings": [
-        "Hayır",
         "Aleyhte oy",
         "Red"
       ],
@@ -1021,7 +957,6 @@
       "word": "Visit",
       "translation": "Ziyaret etmek",
       "meanings": [
-        "Ziyaret etmek",
         "Ziyaret",
         "Gezmek"
       ],
@@ -1038,7 +973,6 @@
       "word": "Spell",
       "translation": "Hecelemek",
       "meanings": [
-        "Hecelemek",
         "Büyü",
         "Sphere küre"
       ],
@@ -1055,7 +989,6 @@
       "word": "Snow",
       "translation": "Kar",
       "meanings": [
-        "Kar",
         "Yağmak",
         "Karla kaplamak"
       ],
@@ -1071,7 +1004,6 @@
       "word": "Machine",
       "translation": "Makine",
       "meanings": [
-        "Makine",
         "Makine ile yapmak veya şekil vermek",
         "Makine ile yapmak"
       ],
@@ -1088,7 +1020,6 @@
       "word": "Sandwich",
       "translation": "Sandviç",
       "meanings": [
-        "Sandviç",
         "Sıkıştırmak",
         "Arasına sıkıştırmak"
       ],
@@ -1102,7 +1033,6 @@
       "word": "Thing",
       "translation": "Şey",
       "meanings": [
-        "Şey",
         "Nesne",
         "Olay"
       ],
@@ -1119,7 +1049,6 @@
       "word": "Dancing",
       "translation": "Dans etme",
       "meanings": [
-        "Dans etme",
         "Dans",
         "Oynama"
       ],
@@ -1135,9 +1064,7 @@
       "id": "A1-32-14",
       "word": "Monday",
       "translation": "Pazartesi",
-      "meanings": [
-        "Pazartesi"
-      ],
+      "meanings": [],
       "sentence": "School starts again early on Monday after the weekend break.",
       "synonyms": [],
       "opposites": [],
@@ -1148,7 +1075,6 @@
       "word": "Table",
       "translation": "Masa",
       "meanings": [
-        "Masa",
         "Tablo",
         "Sofra"
       ],
@@ -1164,7 +1090,6 @@
       "word": "Game",
       "translation": "Oyun",
       "meanings": [
-        "Oyun",
         "Kumar oynamak",
         "Maç"
       ],
@@ -1181,7 +1106,6 @@
       "word": "However",
       "translation": "Bununla birlikte",
       "meanings": [
-        "Bununla birlikte",
         "Yine de",
         "Her nasılsa"
       ],
@@ -1198,7 +1122,6 @@
       "word": "Speak",
       "translation": "Konuşmak",
       "meanings": [
-        "Konuşmak",
         "Ses çıkarmak"
       ],
       "sentence": "My cousin can speak both Turkish and English very well.",
@@ -1214,7 +1137,6 @@
       "word": "Dish",
       "translation": "Tabak",
       "meanings": [
-        "Tabak",
         "Mahvetmek",
         "Oymak"
       ],
@@ -1231,7 +1153,6 @@
       "word": "Quick",
       "translation": "Süratli",
       "meanings": [
-        "Süratli",
         "Hızlı",
         "Çabuk"
       ],
@@ -1248,7 +1169,6 @@
       "word": "Winter",
       "translation": "Kış",
       "meanings": [
-        "Kış",
         "Kışlık",
         "Kışlamak"
       ],
@@ -1262,7 +1182,6 @@
       "word": "Slow",
       "translation": "Yavaşlatmak",
       "meanings": [
-        "Yavaşlatmak",
         "Yavaş",
         "Ağır"
       ],
@@ -1282,7 +1201,6 @@
       "word": "Meet",
       "translation": "Karşılaşmak",
       "meanings": [
-        "Karşılaşmak",
         "Buluşmak",
         "Görüşme yapmak"
       ],
@@ -1299,7 +1217,6 @@
       "word": "Should",
       "translation": "Gerekmek (-meli/-malı)",
       "meanings": [
-        "Gerekmek (-meli/-malı)",
         "Tavsiye bildiren yardımcı fiil"
       ],
       "sentence": "You should drink plenty of cool water on hot days.",
@@ -1315,7 +1232,6 @@
       "word": "Movie",
       "translation": "Film (sinemada gösterilen)",
       "meanings": [
-        "Film (sinemada gösterilen)",
         "Sinema",
         "Film"
       ],
@@ -1331,9 +1247,7 @@
       "id": "A1-28-4",
       "word": "Kilometre",
       "translation": "Kilometre",
-      "meanings": [
-        "Kilometre"
-      ],
+      "meanings": [],
       "sentence": "The nearest bus stop is one kilometre from our farm.",
       "synonyms": [],
       "opposites": [],
@@ -1344,7 +1258,6 @@
       "word": "Thirsty",
       "translation": "Susuz",
       "meanings": [
-        "Susuz",
         "Susamış",
         "Kurak"
       ],
@@ -1360,7 +1273,6 @@
       "word": "Fly",
       "translation": "Uçmak",
       "meanings": [
-        "Uçmak",
         "Sinek"
       ],
       "sentence": "White seagulls fly low over the calm blue harbour water.",
@@ -1376,7 +1288,6 @@
       "word": "Guitar",
       "translation": "Gitarist",
       "meanings": [
-        "Gitarist",
         "Kitara",
         "Gitar"
       ],
@@ -1390,7 +1301,6 @@
       "word": "Family",
       "translation": "Sülale",
       "meanings": [
-        "Sülale",
         "Aile",
         "Hamile"
       ],
@@ -1407,7 +1317,6 @@
       "word": "Many",
       "translation": "Birçok",
       "meanings": [
-        "Birçok",
         "Çok",
         "Çoğu"
       ],
@@ -1425,7 +1334,6 @@
       "word": "City",
       "translation": "Kent",
       "meanings": [
-        "Kent",
         "Şehir",
         "Metropol"
       ],
@@ -1439,7 +1347,6 @@
       "word": "Here",
       "translation": "Burada",
       "meanings": [
-        "Burada",
         "Buraya",
         "Burda"
       ],
@@ -1453,7 +1360,6 @@
       "word": "Carry",
       "translation": "Taşımak",
       "meanings": [
-        "Taşımak",
         "Sürüklemek",
         "Elde etmek"
       ],
@@ -1470,7 +1376,6 @@
       "word": "Cousin",
       "translation": "Kuzen",
       "meanings": [
-        "Kuzen",
         "Teyze oğlu/kızı",
         "Amca oğlu"
       ],
@@ -1484,7 +1389,6 @@
       "word": "Fat",
       "translation": "Semirtmek",
       "meanings": [
-        "Semirtmek",
         "Şişmanlatmak",
         "Yağ"
       ],
@@ -1504,7 +1408,6 @@
       "word": "Cup",
       "translation": "Kupa",
       "meanings": [
-        "Kupa",
         "Fincan",
         "Kavramak"
       ],
@@ -1518,7 +1421,6 @@
       "word": "Land",
       "translation": "Karaya ayak basmak",
       "meanings": [
-        "Karaya ayak basmak",
         "Kıyıya çıkmak",
         "Karaya çıkmak"
       ],
@@ -1535,7 +1437,6 @@
       "word": "Else",
       "translation": "Başka",
       "meanings": [
-        "Başka",
         "Başka türlü",
         "Daha"
       ],
@@ -1552,7 +1453,6 @@
       "word": "Nothing",
       "translation": "Hiç",
       "meanings": [
-        "Hiç",
         "Hiçbir şey",
         "Önemsiz (şey)"
       ],
@@ -1568,7 +1468,6 @@
       "word": "Egg",
       "translation": "Yumurta",
       "meanings": [
-        "Yumurta",
         "Teşvik etmek",
         "Tahrik etmek"
       ],
@@ -1585,7 +1484,6 @@
       "word": "Club",
       "translation": "Kulüp",
       "meanings": [
-        "Kulüp",
         "Ortakça yatırmak",
         "Sopa ile dövmek"
       ],
@@ -1602,7 +1500,6 @@
       "word": "Date",
       "translation": "(biriyle) çıkmak",
       "meanings": [
-        "(biriyle) çıkmak",
         "Randevuya çıkmak",
         "Zaman"
       ],
@@ -1619,7 +1516,6 @@
       "word": "Delicious",
       "translation": "Nefis",
       "meanings": [
-        "Nefis",
         "Leziz",
         "Lezzetli"
       ],
@@ -1636,7 +1532,6 @@
       "word": "Plan",
       "translation": "Planlamak",
       "meanings": [
-        "Planlamak",
         "Tasarlamak",
         "Plan"
       ],
@@ -1653,7 +1548,6 @@
       "word": "Cent",
       "translation": "Sent",
       "meanings": [
-        "Sent",
         "Metelik",
         "Sent amerikan dolarının yüzde biri"
       ],
@@ -1669,7 +1563,6 @@
       "word": "And",
       "translation": "İle",
       "meanings": [
-        "İle",
         "Ve",
         "Sonra"
       ],
@@ -1682,9 +1575,7 @@
       "id": "A1-60-6",
       "word": "Honey",
       "translation": "Bal",
-      "meanings": [
-        "Bal"
-      ],
+      "meanings": [],
       "sentence": "Bees make sweet golden honey from wild mountain flowers.",
       "synonyms": [
         "Love",
@@ -1698,7 +1589,6 @@
       "word": "Thirteen",
       "translation": "On üç sayısı (13, XIII)",
       "meanings": [
-        "On üç sayısı (13, XIII)",
         "Onüç",
         "On üç"
       ],
@@ -1712,7 +1602,6 @@
       "word": "Area",
       "translation": "Alan",
       "meanings": [
-        "Alan",
         "Saha",
         "Bölge"
       ],
@@ -1729,7 +1618,6 @@
       "word": "Play",
       "translation": "Oynamak",
       "meanings": [
-        "Oynamak",
         "Çalmak",
         "Piyes"
       ],
@@ -1746,7 +1634,6 @@
       "word": "Pepper",
       "translation": "Biber",
       "meanings": [
-        "Biber",
         "Üzerine biber ekmek",
         "Pul biber koymak"
       ],
@@ -1760,7 +1647,6 @@
       "word": "Beautiful",
       "translation": "Güzel",
       "meanings": [
-        "Güzel",
         "Tatlı",
         "Ahım şahım"
       ],
@@ -1779,7 +1665,6 @@
       "word": "Only",
       "translation": "Tek",
       "meanings": [
-        "Tek",
         "Sırf",
         "Yalnızca"
       ],
@@ -1796,7 +1681,6 @@
       "word": "Take",
       "translation": "Almak",
       "meanings": [
-        "Almak",
         "(fotoğraf) çekmek",
         "Götürmek"
       ],
@@ -1815,9 +1699,7 @@
       "id": "A1-15-11",
       "word": "DVD",
       "translation": "Dvd",
-      "meanings": [
-        "Dvd"
-      ],
+      "meanings": [],
       "sentence": "We borrowed an old nature DVD from our town library.",
       "synonyms": [],
       "opposites": [],
@@ -1828,7 +1710,6 @@
       "word": "Future",
       "translation": "İstikbal",
       "meanings": [
-        "İstikbal",
         "Gelecek",
         "Gelecek zaman"
       ],
@@ -1847,7 +1728,6 @@
       "word": "Rice",
       "translation": "Pirinç",
       "meanings": [
-        "Pirinç",
         "Çeltik",
         "Pilav"
       ],
@@ -1860,9 +1740,7 @@
       "id": "A1-56-15",
       "word": "We",
       "translation": "Biz",
-      "meanings": [
-        "Biz"
-      ],
+      "meanings": [],
       "sentence": "We clean our classroom together every Friday afternoon before leaving.",
       "synonyms": [],
       "opposites": [],
@@ -1873,7 +1751,6 @@
       "word": "Than",
       "translation": "-den",
       "meanings": [
-        "-den",
         "Hariç",
         "-mektense"
       ],
@@ -1887,7 +1764,6 @@
       "word": "Word",
       "translation": "Laf",
       "meanings": [
-        "Laf",
         "Söz",
         "Sözcük"
       ],
@@ -1904,7 +1780,6 @@
       "word": "Snake",
       "translation": "Yılan",
       "meanings": [
-        "Yılan",
         "Yılan gibi gitmek",
         "Yılan gibi kıvrılmak"
       ],
@@ -1918,7 +1793,6 @@
       "word": "Capital",
       "translation": "Sermaye",
       "meanings": [
-        "Sermaye",
         "Başkent",
         "Kapital"
       ],
@@ -1934,7 +1808,6 @@
       "word": "Both",
       "translation": "Her ikisi de",
       "meanings": [
-        "Her ikisi de",
         "Her iki",
         "Her ikisi (de)"
       ],
@@ -1948,7 +1821,6 @@
       "word": "Yeah",
       "translation": "Tamam",
       "meanings": [
-        "Tamam",
         "He",
         "Evet"
       ],
@@ -1962,7 +1834,6 @@
       "word": "Feeling",
       "translation": "His",
       "meanings": [
-        "His",
         "Duygu",
         "Şefkat"
       ],
@@ -1979,7 +1850,6 @@
       "word": "Office",
       "translation": "Makam",
       "meanings": [
-        "Makam",
         "Ofis",
         "Büro"
       ],
@@ -1996,7 +1866,6 @@
       "word": "Band",
       "translation": "Bant",
       "meanings": [
-        "Bant",
         "Bando",
         "Şerit"
       ],
@@ -2013,7 +1882,6 @@
       "word": "Lot",
       "translation": "Pay",
       "meanings": [
-        "Pay",
         "Bölüştürmek",
         "Taksim etmek"
       ],
@@ -2030,7 +1898,6 @@
       "word": "Country",
       "translation": "Yurt",
       "meanings": [
-        "Yurt",
         "Memleket",
         "Ülke"
       ],
@@ -2047,7 +1914,6 @@
       "word": "Song",
       "translation": "Şarkı",
       "meanings": [
-        "Şarkı",
         "Şakıma",
         "Güfte"
       ],
@@ -2064,7 +1930,6 @@
       "word": "If",
       "translation": "Eğer",
       "meanings": [
-        "Eğer",
         "Belirsizlik",
         "Şart"
       ],
@@ -2077,9 +1942,7 @@
       "id": "A1-35-10",
       "word": "November",
       "translation": "Kasım",
-      "meanings": [
-        "Kasım"
-      ],
+      "meanings": [],
       "sentence": "Cold autumn winds blow across the northern hills in November.",
       "synonyms": [],
       "opposites": [],
@@ -2090,7 +1953,6 @@
       "word": "Tonight",
       "translation": "Akşama",
       "meanings": [
-        "Akşama",
         "Bu akşam",
         "Bu gece"
       ],
@@ -2104,7 +1966,6 @@
       "word": "Special",
       "translation": "Özel",
       "meanings": [
-        "Özel",
         "Yemek (lokantaya has)",
         "Özel sayı"
       ],
@@ -2121,7 +1982,6 @@
       "word": "Again",
       "translation": "Bir daha",
       "meanings": [
-        "Bir daha",
         "Daha",
         "Tekrar"
       ],
@@ -2135,7 +1995,6 @@
       "word": "Five",
       "translation": "Beş",
       "meanings": [
-        "Beş",
         "Beş rakamı (5, V)",
         "İskambilde beşli"
       ],
@@ -2151,7 +2010,6 @@
       "word": "Remember",
       "translation": "Hatırlamak",
       "meanings": [
-        "Hatırlamak",
         "Anımsamak",
         "Anmak"
       ],
@@ -2171,7 +2029,6 @@
       "word": "Pay",
       "translation": "Ödemek",
       "meanings": [
-        "Ödemek",
         "Ödeme",
         "Ücret"
       ],
@@ -2190,7 +2047,6 @@
       "word": "Pink",
       "translation": "Pembe",
       "meanings": [
-        "Pembe",
         "Delmek (süngü ile)",
         "Süngü ile delmek"
       ],
@@ -2206,7 +2062,6 @@
       "word": "Bad",
       "translation": "Kötü",
       "meanings": [
-        "Kötü",
         "Fena",
         "Bozuk"
       ],
@@ -2226,7 +2081,6 @@
       "word": "Why",
       "translation": "Neden",
       "meanings": [
-        "Neden",
         "Niçin",
         "Niye"
       ],
@@ -2240,7 +2094,6 @@
       "word": "Worker",
       "translation": "İşçi",
       "meanings": [
-        "İşçi",
         "Adam",
         "Amele"
       ],
@@ -2256,7 +2109,6 @@
       "word": "Form",
       "translation": "Biçimlendirmek",
       "meanings": [
-        "Biçimlendirmek",
         "Şekillendirmek",
         "Oluşturmak"
       ],
@@ -2273,7 +2125,6 @@
       "word": "Farmer",
       "translation": "Çiftçi",
       "meanings": [
-        "Çiftçi",
         "Çiftlik sahibi",
         "Rençper"
       ],
@@ -2287,7 +2138,6 @@
       "word": "Floor",
       "translation": "Yeri kaplamak",
       "meanings": [
-        "Yeri kaplamak",
         "Kat",
         "Yer"
       ],
@@ -2304,7 +2154,6 @@
       "word": "Compare",
       "translation": "Mukayese etmek",
       "meanings": [
-        "Mukayese etmek",
         "Kıyaslamak",
         "Karşılaştırmak"
       ],
@@ -2320,7 +2169,6 @@
       "word": "With",
       "translation": "İle",
       "meanings": [
-        "İle",
         "-lı",
         "Beraberinde"
       ],
@@ -2334,7 +2182,6 @@
       "word": "Cafe",
       "translation": "Kafe",
       "meanings": [
-        "Kafe",
         "Bar",
         "Kahve"
       ],
@@ -2348,7 +2195,6 @@
       "word": "Dark",
       "translation": "Karanlık",
       "meanings": [
-        "Karanlık",
         "Koyu",
         "Belirsizlik"
       ],
@@ -2368,7 +2214,6 @@
       "word": "Boat",
       "translation": "Tekne",
       "meanings": [
-        "Tekne",
         "Bot",
         "Kayık"
       ],
@@ -2382,7 +2227,6 @@
       "word": "Shopping",
       "translation": "Alışveriş",
       "meanings": [
-        "Alışveriş",
         "Çarşı pazar dolaşma",
         "Çarşıya çıkma"
       ],
@@ -2396,7 +2240,6 @@
       "word": "Keep",
       "translation": "Tutmak",
       "meanings": [
-        "Tutmak",
         "Saklamak"
       ],
       "sentence": "Always keep fresh milk cold inside the kitchen fridge.",
@@ -2415,7 +2258,6 @@
       "word": "Love",
       "translation": "Sevmek",
       "meanings": [
-        "Sevmek",
         "Sevda",
         "Aşk"
       ],
@@ -2435,7 +2277,6 @@
       "word": "Beach",
       "translation": "Sahil",
       "meanings": [
-        "Sahil",
         "Kumsal",
         "Plaj"
       ],
@@ -2449,7 +2290,6 @@
       "word": "Stand",
       "translation": "(teklif) geçerli olmak",
       "meanings": [
-        "(teklif) geçerli olmak",
         "Katlanmak",
         "Ayakta durmak"
       ],
@@ -2469,7 +2309,6 @@
       "word": "Right",
       "translation": "Sağ",
       "meanings": [
-        "Sağ",
         "Hak",
         "Haklı"
       ],
@@ -2489,7 +2328,6 @@
       "word": "Next",
       "translation": "Sonraki",
       "meanings": [
-        "Sonraki",
         "Bundan sonraki",
         "En bitişik"
       ],
@@ -2506,7 +2344,6 @@
       "word": "Change",
       "translation": "Değişmek",
       "meanings": [
-        "Değişmek",
         "Değiştirmek",
         "Değişiklik"
       ],
@@ -2526,7 +2363,6 @@
       "word": "Modern",
       "translation": "Çağdaş",
       "meanings": [
-        "Çağdaş",
         "Modern",
         "Modern kimse"
       ],
@@ -2541,11 +2377,10 @@
     {
       "id": "A1-42-14",
       "word": "Red",
-      "translation": "Al",
+      "translation": "Kırmızı",
       "meanings": [
-        "Al",
         "Kızıl",
-        "Kırmızı"
+        "Al"
       ],
       "sentence": "Ripe red strawberries grow sweet under the warm June sun.",
       "synonyms": [
@@ -2562,7 +2397,6 @@
       "word": "Would",
       "translation": "İstemek",
       "meanings": [
-        "İstemek",
         "-ecekti",
         "-çekti"
       ],
@@ -2576,7 +2410,6 @@
       "word": "Coat",
       "translation": "Kaplamak",
       "meanings": [
-        "Kaplamak",
         "Kaban",
         "Mont"
       ],
@@ -2593,7 +2426,6 @@
       "word": "Science",
       "translation": "İlim",
       "meanings": [
-        "İlim",
         "Bilim",
         "Beceri"
       ],
@@ -2609,7 +2441,6 @@
       "word": "Photograph",
       "translation": "Fotoğraflamak",
       "meanings": [
-        "Fotoğraflamak",
         "Fotoğrafını çekmek",
         "Resim vermek"
       ],
@@ -2626,7 +2457,6 @@
       "word": "Jacket",
       "translation": "Ceket",
       "meanings": [
-        "Ceket",
         "Kaplamak",
         "Zarf"
       ],
@@ -2640,7 +2470,6 @@
       "word": "Park",
       "translation": "Park etmek",
       "meanings": [
-        "Park etmek",
         "Park",
         "Park yapmak"
       ],
@@ -2657,7 +2486,6 @@
       "word": "Easy",
       "translation": "Rahat",
       "meanings": [
-        "Rahat",
         "Kolay",
         "Basit"
       ],
@@ -2677,7 +2505,6 @@
       "word": "Address",
       "translation": "Hitap etmek",
       "meanings": [
-        "Hitap etmek",
         "Söylev",
         "Adres"
       ],
@@ -2694,7 +2521,6 @@
       "word": "Period",
       "translation": "Devir",
       "meanings": [
-        "Devir",
         "Dönem",
         "Çağ"
       ],
@@ -2711,7 +2537,6 @@
       "word": "Nice",
       "translation": "Sevimli",
       "meanings": [
-        "Sevimli",
         "Güzel",
         "Hoş"
       ],
@@ -2730,7 +2555,6 @@
       "word": "Until",
       "translation": "İla",
       "meanings": [
-        "İla",
         "Değin",
         "Dek"
       ],
@@ -2744,7 +2568,6 @@
       "word": "Under",
       "translation": "Altında",
       "meanings": [
-        "Altında",
         "Alt",
         "Az"
       ],
@@ -2761,7 +2584,6 @@
       "word": "House",
       "translation": "Ev",
       "meanings": [
-        "Ev",
         "Konut",
         "Kendi evine almak"
       ],
@@ -2778,7 +2600,6 @@
       "word": "Can",
       "translation": "Olabilmek",
       "meanings": [
-        "Olabilmek",
         "Kovmak",
         "Konservelemek"
       ],
@@ -2798,7 +2619,6 @@
       "word": "Main",
       "translation": "Esas",
       "meanings": [
-        "Esas",
         "Ana",
         "Baş"
       ],
@@ -2815,7 +2635,6 @@
       "word": "Midnight",
       "translation": "Geceyarısı",
       "meanings": [
-        "Geceyarısı",
         "Gece yarısı"
       ],
       "sentence": "Fireworks lit up the harbour sky right at midnight.",
@@ -2828,7 +2647,6 @@
       "word": "Usually",
       "translation": "Genellikle",
       "meanings": [
-        "Genellikle",
         "Çoğunlukla",
         "Çoğu zaman"
       ],
@@ -2847,7 +2665,6 @@
       "word": "Ever",
       "translation": "Durmadan",
       "meanings": [
-        "Durmadan",
         "Her zaman",
         "Daima"
       ],
@@ -2863,7 +2680,6 @@
       "word": "Flower",
       "translation": "Çiçek",
       "meanings": [
-        "Çiçek",
         "Gelişmek",
         "Çiçeklenmek"
       ],
@@ -2880,7 +2696,6 @@
       "word": "Ice",
       "translation": "Buz",
       "meanings": [
-        "Buz",
         "Öldürmek",
         "Buzda soğutmak"
       ],
@@ -2896,7 +2711,6 @@
       "word": "Lose",
       "translation": "Kaybetmek",
       "meanings": [
-        "Kaybetmek",
         "Yitirmek"
       ],
       "sentence": "Zip your pocket so you do not lose your keys.",
@@ -2914,7 +2728,6 @@
       "word": "Blonde",
       "translation": "Sarışın",
       "meanings": [
-        "Sarışın",
         "Sarışın kız",
         "Sarı"
       ],
@@ -2931,7 +2744,6 @@
       "word": "First",
       "translation": "Birinci",
       "meanings": [
-        "Birinci",
         "İlk",
         "Önce"
       ],
@@ -2951,7 +2763,6 @@
       "word": "Must",
       "translation": "Gerekmek",
       "meanings": [
-        "Gerekmek",
         "-malı",
         "-meli"
       ],
@@ -2968,7 +2779,6 @@
       "word": "Sit",
       "translation": "Oturmak",
       "meanings": [
-        "Oturmak",
         "Tünemek"
       ],
       "sentence": "Grandfather likes to sit in his armchair near the window.",
@@ -2987,7 +2797,6 @@
       "word": "Singer",
       "translation": "Şarkıcı",
       "meanings": [
-        "Şarkıcı",
         "Hanende",
         "Şair"
       ],
@@ -3001,7 +2810,6 @@
       "word": "Topic",
       "translation": "Konu",
       "meanings": [
-        "Konu",
         "Başlık",
         "Bahis"
       ],
@@ -3018,7 +2826,6 @@
       "word": "Picture",
       "translation": "Resim",
       "meanings": [
-        "Resim",
         "Yansıtmak",
         "Resmetmek"
       ],
@@ -3035,7 +2842,6 @@
       "word": "Sixty",
       "translation": "Altmış",
       "meanings": [
-        "Altmış",
         "LX",
         "Altmış sayısı (60, LX)"
       ],
@@ -3049,7 +2855,6 @@
       "word": "List",
       "translation": "Listelemek",
       "meanings": [
-        "Listelemek",
         "Liste",
         "Kaydetmek"
       ],
@@ -3066,7 +2871,6 @@
       "word": "Yes",
       "translation": "Evet",
       "meanings": [
-        "Evet",
         "Olumlu cevap",
         "Olumlu oy"
       ],
@@ -3082,7 +2886,6 @@
       "word": "Partner",
       "translation": "Eş",
       "meanings": [
-        "Eş",
         "Ortak",
         "Ortak etmek"
       ],
@@ -3099,7 +2902,6 @@
       "word": "Hate",
       "translation": "Nefret etmek",
       "meanings": [
-        "Nefret etmek",
         "Nefret",
         "Kin beslemek"
       ],
@@ -3117,7 +2919,6 @@
       "word": "Or",
       "translation": "Ya da",
       "meanings": [
-        "Ya da",
         "Veya",
         "Altın sarısı"
       ],
@@ -3131,7 +2932,6 @@
       "word": "Shop",
       "translation": "Mağaza",
       "meanings": [
-        "Mağaza",
         "Dükkan",
         "Ele vermek"
       ],
@@ -3148,7 +2948,6 @@
       "word": "Orange",
       "translation": "Portakal",
       "meanings": [
-        "Portakal",
         "Portakal rengi",
         "Portakalrengi"
       ],
@@ -3162,7 +2961,6 @@
       "word": "Routine",
       "translation": "Rutin",
       "meanings": [
-        "Rutin",
         "Adet",
         "Hergünkü işler"
       ],
@@ -3179,7 +2977,6 @@
       "word": "Apartment",
       "translation": "Daire",
       "meanings": [
-        "Daire",
         "Apartman katı",
         "Apartman dairesi"
       ],
@@ -3195,7 +2992,6 @@
       "word": "Station",
       "translation": "Terminal",
       "meanings": [
-        "Terminal",
         "İstasyon",
         "Görevlendirmek"
       ],
@@ -3212,7 +3008,6 @@
       "word": "April",
       "translation": "Nisan",
       "meanings": [
-        "Nisan",
         "Yılın dördüncü ayı",
         "Nisan ayı"
       ],
@@ -3225,9 +3020,7 @@
       "id": "A1-59-15",
       "word": "Tiger",
       "translation": "Kaplan",
-      "meanings": [
-        "Kaplan"
-      ],
+      "meanings": [],
       "sentence": "An orange tiger with black stripes walked through tall grass.",
       "synonyms": [],
       "opposites": [],
@@ -3238,7 +3031,6 @@
       "word": "Exam",
       "translation": "İmtihan",
       "meanings": [
-        "İmtihan",
         "Sınav",
         "Muayene"
       ],
@@ -3254,7 +3046,6 @@
       "word": "Shower",
       "translation": "Sağanak",
       "meanings": [
-        "Sağanak",
         "Duş",
         "Duş almak"
       ],
@@ -3268,7 +3059,6 @@
       "word": "Different",
       "translation": "Farklı",
       "meanings": [
-        "Farklı",
         "Değişik",
         "Başka"
       ],
@@ -3288,7 +3078,6 @@
       "word": "Draw",
       "translation": "Karalamak",
       "meanings": [
-        "Karalamak",
         "Çekmek",
         "Çizmek"
       ],
@@ -3308,7 +3097,6 @@
       "word": "Library",
       "translation": "Kitaplık",
       "meanings": [
-        "Kitaplık",
         "Kütüphane",
         "Kütüphane binası"
       ],
@@ -3322,7 +3110,6 @@
       "word": "Diet",
       "translation": "Diyet",
       "meanings": [
-        "Diyet",
         "Perhiz",
         "Perhiz vermek"
       ],
@@ -3338,7 +3125,6 @@
       "word": "Magazine",
       "translation": "Fişek haznesi",
       "meanings": [
-        "Fişek haznesi",
         "Dergi",
         "Mecmua"
       ],
@@ -3353,9 +3139,7 @@
       "id": "A1-60-14",
       "word": "Pasta",
       "translation": "Makarna",
-      "meanings": [
-        "Makarna"
-      ],
+      "meanings": [],
       "sentence": "We cook Italian pasta with basil and tomato sauce tonight.",
       "synonyms": [],
       "opposites": [],
@@ -3366,7 +3150,6 @@
       "word": "Favourite",
       "translation": "Gözde",
       "meanings": [
-        "Gözde",
         "Favori"
       ],
       "sentence": "Homemade walnut baklava is a holiday favourite in our home.",
@@ -3382,7 +3165,6 @@
       "word": "Mean",
       "translation": "Demek istemek",
       "meanings": [
-        "Demek istemek",
         "Kastetmek",
         "Anlamına gelmek"
       ],
@@ -3399,7 +3181,6 @@
       "word": "Sorry",
       "translation": "Üzgün",
       "meanings": [
-        "Üzgün",
         "Esef etmek",
         "Eseflenmek"
       ],
@@ -3416,7 +3197,6 @@
       "word": "Want",
       "translation": "İstemek",
       "meanings": [
-        "İstemek",
         "İstek",
         "İsteklenmek"
       ],
@@ -3433,7 +3213,6 @@
       "word": "Eighty",
       "translation": "Seksen",
       "meanings": [
-        "Seksen",
         "Seksen sayısı (80)",
         "80"
       ],
@@ -3447,7 +3226,6 @@
       "word": "Window",
       "translation": "Pencere",
       "meanings": [
-        "Pencere",
         "Camekan",
         "Vitrin"
       ],
@@ -3460,9 +3238,7 @@
       "id": "A1-53-5",
       "word": "Tomato",
       "translation": "Domates",
-      "meanings": [
-        "Domates"
-      ],
+      "meanings": [],
       "sentence": "Slice one ripe red tomato for the breakfast plate.",
       "synonyms": [],
       "opposites": [],
@@ -3473,7 +3249,6 @@
       "word": "Girlfriend",
       "translation": "Kız arkadaş",
       "meanings": [
-        "Kız arkadaş",
         "Manita",
         "Flört"
       ],
@@ -3487,7 +3262,6 @@
       "word": "Laugh",
       "translation": "Gülmek",
       "meanings": [
-        "Gülmek",
         "Gülme",
         "Gülüş"
       ],
@@ -3504,9 +3278,7 @@
       "id": "A1-32-7",
       "word": "Million",
       "translation": "Milyon",
-      "meanings": [
-        "Milyon"
-      ],
+      "meanings": [],
       "sentence": "More than five million people live and work in Ankara.",
       "synonyms": [],
       "opposites": [],
@@ -3517,7 +3289,6 @@
       "word": "Soon",
       "translation": "Birazdan",
       "meanings": [
-        "Birazdan",
         "Kısa süre içinde",
         "Az sonra"
       ],
@@ -3534,7 +3305,6 @@
       "word": "Telephone",
       "translation": "Telefon",
       "meanings": [
-        "Telefon",
         "Telefon etmek",
         "Telefon açmak"
       ],
@@ -3551,7 +3321,6 @@
       "word": "Colour",
       "translation": "Renk",
       "meanings": [
-        "Renk",
         "Boya",
         "Yüzü kızarmak"
       ],
@@ -3567,7 +3336,6 @@
       "word": "Paper",
       "translation": "Kağıt",
       "meanings": [
-        "Kağıt",
         "Duvar kağıdı kaplamak",
         "Örtbas etmek"
       ],
@@ -3584,7 +3352,6 @@
       "word": "Lunch",
       "translation": "Öğle yemeği",
       "meanings": [
-        "Öğle yemeği",
         "Öğle yemeği yemek",
         "Tümsek"
       ],
@@ -3598,7 +3365,6 @@
       "word": "Good",
       "translation": "Güzel",
       "meanings": [
-        "Güzel",
         "Hayırlı",
         "İyi"
       ],
@@ -3618,7 +3384,6 @@
       "word": "Look",
       "translation": "Bakmak",
       "meanings": [
-        "Bakmak",
         "Görünüş",
         "Bakış"
       ],
@@ -3637,7 +3402,6 @@
       "word": "Summer",
       "translation": "Yaz",
       "meanings": [
-        "Yaz",
         "Yazı geçirmek",
         "Hayatın baharı"
       ],
@@ -3651,7 +3415,6 @@
       "word": "School",
       "translation": "Mektep",
       "meanings": [
-        "Mektep",
         "Okul",
         "Yetiştirmek"
       ],
@@ -3668,7 +3431,6 @@
       "word": "Sun",
       "translation": "Güneş",
       "meanings": [
-        "Güneş",
         "Güneşte bırakmak",
         "Güneşlenmek"
       ],
@@ -3682,7 +3444,6 @@
       "word": "Married",
       "translation": "Evli",
       "meanings": [
-        "Evli",
         "Evliliğe/evlilere özgü",
         "Başı bağlı"
       ],
@@ -3701,7 +3462,6 @@
       "word": "Cheap",
       "translation": "Ucuz",
       "meanings": [
-        "Ucuz",
         "Ucuzlatmak",
         "Değersiz"
       ],
@@ -3720,7 +3480,6 @@
       "word": "Chair",
       "translation": "Koltuk",
       "meanings": [
-        "Koltuk",
         "Sandalye",
         "İskemle"
       ],
@@ -3737,7 +3496,6 @@
       "word": "Little",
       "translation": "Ufak",
       "meanings": [
-        "Ufak",
         "Az",
         "Küçük"
       ],
@@ -3757,7 +3515,6 @@
       "word": "Dollar",
       "translation": "Amerikan parası",
       "meanings": [
-        "Amerikan parası",
         "Dolar"
       ],
       "sentence": "This museum postcard costs only one dollar at the counter.",
@@ -3772,7 +3529,6 @@
       "word": "Bicycle",
       "translation": "Bisiklet",
       "meanings": [
-        "Bisiklet",
         "Bisiklet kullanarak gitmek",
         "Bisikletle gezmek"
       ],
@@ -3788,7 +3544,6 @@
       "word": "College",
       "translation": "Yüksekokul",
       "meanings": [
-        "Yüksekokul",
         "Kolej",
         "Üniversite"
       ],
@@ -3802,7 +3557,6 @@
       "word": "Clean",
       "translation": "Temizlemek",
       "meanings": [
-        "Temizlemek",
         "Temiz",
         "Temizlenmek"
       ],
@@ -3822,7 +3576,6 @@
       "word": "His",
       "translation": "Eril onunki",
       "meanings": [
-        "Eril onunki",
         "Onun",
         "Onunki"
       ],
@@ -3836,7 +3589,6 @@
       "word": "Hard",
       "translation": "Çetin",
       "meanings": [
-        "Çetin",
         "Sert",
         "Zahmetli"
       ],
@@ -3855,9 +3607,7 @@
       "id": "A1-60-12",
       "word": "Ruler",
       "translation": "Cetvel",
-      "meanings": [
-        "Cetvel"
-      ],
+      "meanings": [],
       "sentence": "Use a plastic ruler to draw straight lines in geometry.",
       "synonyms": [],
       "opposites": [],
@@ -3868,7 +3618,6 @@
       "word": "Off",
       "translation": "Kapalı",
       "meanings": [
-        "Kapalı",
         "Dışında",
         "Kalkmak"
       ],
@@ -3887,7 +3636,6 @@
       "word": "Drink",
       "translation": "İçmek",
       "meanings": [
-        "İçmek",
         "İçki"
       ],
       "sentence": "In Turkey, people drink hot tea in small glass tulip cups.",
@@ -3903,7 +3651,6 @@
       "word": "TRUE",
       "translation": "Hakiki",
       "meanings": [
-        "Hakiki",
         "Gerçek",
         "Doğru"
       ],
@@ -3922,7 +3669,6 @@
       "word": "Piece",
       "translation": "Tane",
       "meanings": [
-        "Tane",
         "Parça",
         "Yamamak"
       ],
@@ -3939,7 +3685,6 @@
       "word": "See",
       "translation": "Görmek",
       "meanings": [
-        "Görmek",
         "Bakmak"
       ],
       "sentence": "You can see snowy mountain peaks clearly on cloudless mornings.",
@@ -3955,7 +3700,6 @@
       "word": "Nose",
       "translation": "Burun",
       "meanings": [
-        "Burun",
         "Koku almak",
         "Yavaş ilerlemek"
       ],
@@ -3972,7 +3716,6 @@
       "word": "Buy",
       "translation": "Ismarlamak",
       "meanings": [
-        "Ismarlamak",
         "Satın almak",
         "Almak"
       ],
@@ -3991,7 +3734,6 @@
       "word": "Write",
       "translation": "Yazmak",
       "meanings": [
-        "Yazmak",
         "Kaydetmek"
       ],
       "sentence": "I write short postcards to my grandparents from every holiday.",
@@ -4007,7 +3749,6 @@
       "word": "Fire",
       "translation": "Ateşlemek",
       "meanings": [
-        "Ateşlemek",
         "Kovmak",
         "Yangın"
       ],
@@ -4027,7 +3768,6 @@
       "word": "Best",
       "translation": "En iyi",
       "meanings": [
-        "En iyi",
         "Geçmek",
         "Baskın çıkmak"
       ],
@@ -4046,7 +3786,6 @@
       "word": "Article",
       "translation": "Bent",
       "meanings": [
-        "Bent",
         "Madde",
         "(sözleşmede) madde"
       ],
@@ -4062,7 +3801,6 @@
       "word": "Centre",
       "translation": "Merkez",
       "meanings": [
-        "Merkez",
         "Merkezde toplanmak",
         "Konsantre olmak"
       ],
@@ -4079,7 +3817,6 @@
       "word": "Description",
       "translation": "Tasvir",
       "meanings": [
-        "Tasvir",
         "Betimleme",
         "Tarif"
       ],
@@ -4093,7 +3830,6 @@
       "word": "World",
       "translation": "Alem",
       "meanings": [
-        "Alem",
         "Dünya",
         "Evren"
       ],
@@ -4110,7 +3846,6 @@
       "word": "Child",
       "translation": "Evlat",
       "meanings": [
-        "Evlat",
         "Çocuk",
         "Ürün"
       ],
@@ -4128,7 +3863,6 @@
       "word": "Town",
       "translation": "Şehir",
       "meanings": [
-        "Şehir",
         "Kasaba",
         "Şehir merkezi"
       ],
@@ -4142,7 +3876,6 @@
       "word": "Friday",
       "translation": "Cuma",
       "meanings": [
-        "Cuma",
         "Cuma günü"
       ],
       "sentence": "Our school choir practises new folk songs every Friday afternoon.",
@@ -4155,7 +3888,6 @@
       "word": "Tree",
       "translation": "Ağaç",
       "meanings": [
-        "Ağaç",
         "Ağaca çıkarmak",
         "Çarmıh"
       ],
@@ -4169,7 +3901,6 @@
       "word": "Juice",
       "translation": "Meyve suyu",
       "meanings": [
-        "Meyve suyu",
         "Özsu",
         "Benzin"
       ],
@@ -4183,7 +3914,6 @@
       "word": "Husband",
       "translation": "Koca",
       "meanings": [
-        "Koca",
         "Eş",
         "İdareli kullanmak"
       ],
@@ -4200,7 +3930,6 @@
       "word": "Car",
       "translation": "Otomobil",
       "meanings": [
-        "Otomobil",
         "Araba",
         "Kabin"
       ],
@@ -4217,7 +3946,6 @@
       "word": "Above",
       "translation": "Üzerine",
       "meanings": [
-        "Üzerine",
         "Yukarısında",
         "Yukarıda"
       ],
@@ -4236,7 +3964,6 @@
       "word": "Bus",
       "translation": "Otobüs",
       "meanings": [
-        "Otobüs",
         "Otobüsle taşımak",
         "Otobüsle gitmek"
       ],
@@ -4253,7 +3980,6 @@
       "word": "Chicken",
       "translation": "Tavuk",
       "meanings": [
-        "Tavuk",
         "Piliç",
         "Korkak davranmak"
       ],
@@ -4270,7 +3996,6 @@
       "word": "Feel",
       "translation": "Hissetmek",
       "meanings": [
-        "Hissetmek",
         "Sezmek"
       ],
       "sentence": "After a warm shower and hot soup, I feel rested.",
@@ -4286,7 +4011,6 @@
       "word": "North",
       "translation": "Kuzey",
       "meanings": [
-        "Kuzey",
         "Şimal",
         "Kuzeye bakan"
       ],
@@ -4302,7 +4026,6 @@
       "word": "New",
       "translation": "Yeni",
       "meanings": [
-        "Yeni",
         "Keşfedilmemiş",
         "Değişik"
       ],
@@ -4321,7 +4044,6 @@
       "word": "Sunday",
       "translation": "Pazar",
       "meanings": [
-        "Pazar",
         "Pazar günü",
         "Bayramlık"
       ],
@@ -4338,7 +4060,6 @@
       "word": "Paint",
       "translation": "Boyamak",
       "meanings": [
-        "Boyamak",
         "Boya",
         "Portresini yapmak"
       ],
@@ -4352,7 +4073,6 @@
       "word": "Action",
       "translation": "Çalışma",
       "meanings": [
-        "Çalışma",
         "Davranış",
         "Aksiyon"
       ],
@@ -4368,7 +4088,6 @@
       "word": "Message",
       "translation": "İleti",
       "meanings": [
-        "İleti",
         "Mesaj",
         "Resmi bildiri"
       ],
@@ -4385,7 +4104,6 @@
       "word": "Practise",
       "translation": "Pratik yapmak",
       "meanings": [
-        "Pratik yapmak",
         "Alıştırma yapmak",
         "Etmek"
       ],
@@ -4402,7 +4120,6 @@
       "word": "Trip",
       "translation": "Seyahat",
       "meanings": [
-        "Seyahat",
         "Yolculuk",
         "Gezi"
       ],
@@ -4419,7 +4136,6 @@
       "word": "Wash",
       "translation": "Yıkanmak",
       "meanings": [
-        "Yıkanmak",
         "Aşındırmak",
         "Yıkamak"
       ],
@@ -4435,7 +4151,6 @@
       "word": "Sport",
       "translation": "Spor",
       "meanings": [
-        "Spor",
         "Şaka söylemek",
         "Oynamak"
       ],
@@ -4452,7 +4167,6 @@
       "word": "Letter",
       "translation": "Mektup",
       "meanings": [
-        "Mektup",
         "Harf",
         "Basmak"
       ],
@@ -4466,7 +4180,6 @@
       "word": "Weekend",
       "translation": "Hafta sonu",
       "meanings": [
-        "Hafta sonu",
         "Hafta sonunu geçirmek",
         "Haftasonu"
       ],
@@ -4480,7 +4193,6 @@
       "word": "Check",
       "translation": "Denetlemek",
       "meanings": [
-        "Denetlemek",
         "Kontrol etmek",
         "Kontrol"
       ],
@@ -4499,7 +4211,6 @@
       "word": "Someone",
       "translation": "Birisi",
       "meanings": [
-        "Birisi",
         "Kimse",
         "Bir kimse"
       ],
@@ -4516,7 +4227,6 @@
       "word": "Face",
       "translation": "Yüzleşmek",
       "meanings": [
-        "Yüzleşmek",
         "Yüz yüze gelmek",
         "Yönelmek"
       ],
@@ -4536,7 +4246,6 @@
       "word": "Head",
       "translation": "Kelle",
       "meanings": [
-        "Kelle",
         "Kafa",
         "Baş"
       ],
@@ -4556,7 +4265,6 @@
       "word": "Mother",
       "translation": "Ana",
       "meanings": [
-        "Ana",
         "Anne",
         "Anne gibi davranmak"
       ],
@@ -4575,7 +4283,6 @@
       "word": "Line",
       "translation": "Astarlamak",
       "meanings": [
-        "Astarlamak",
         "Satır",
         "Hat"
       ],
@@ -4592,7 +4299,6 @@
       "word": "June",
       "translation": "Haziran",
       "meanings": [
-        "Haziran",
         "Yılın altıncı ayı",
         "Haziran ayı"
       ],
@@ -4606,7 +4312,6 @@
       "word": "Own",
       "translation": "Sahip olmak",
       "meanings": [
-        "Sahip olmak",
         "Kendi",
         "İtiraf etmek"
       ],
@@ -4623,7 +4328,6 @@
       "word": "Fact",
       "translation": "Vaka",
       "meanings": [
-        "Vaka",
         "Gerçek durum",
         "Vak’a"
       ],
@@ -4637,7 +4341,6 @@
       "word": "At",
       "translation": "Üzere",
       "meanings": [
-        "Üzere",
         "Nezdinde",
         "Haliyle"
       ],
@@ -4651,7 +4354,6 @@
       "word": "Painting",
       "translation": "Tablo",
       "meanings": [
-        "Tablo",
         "Resim",
         "Ressamlık"
       ],
@@ -4667,7 +4369,6 @@
       "word": "Its",
       "translation": "Onun",
       "meanings": [
-        "Onun",
         "-in"
       ],
       "sentence": "The puppy wagged its fluffy tail when dinner was ready.",
@@ -4680,7 +4381,6 @@
       "word": "Leave",
       "translation": "Bırakmak",
       "meanings": [
-        "Bırakmak",
         "Ayrılmak",
         "Terk etmek"
       ],
@@ -4700,7 +4400,6 @@
       "word": "O'clock",
       "translation": "Saat",
       "meanings": [
-        "Saat",
         "Saate göre",
         "Saat (tam saatlerle kullanılır)"
       ],
@@ -4714,7 +4413,6 @@
       "word": "Kind",
       "translation": "Tür",
       "meanings": [
-        "Tür",
         "Çeşit",
         "Cins"
       ],
@@ -4731,7 +4429,6 @@
       "word": "Climb",
       "translation": "Tırmanmak",
       "meanings": [
-        "Tırmanmak",
         "Tırmanış",
         "Çıkmak"
       ],
@@ -4751,7 +4448,6 @@
       "word": "Baby",
       "translation": "Yavru",
       "meanings": [
-        "Yavru",
         "Bebek",
         "Şımartmak"
       ],
@@ -4768,7 +4464,6 @@
       "word": "Fifty",
       "translation": "Elli sayısı (50)",
       "meanings": [
-        "Elli sayısı (50)",
         "Elli",
         "50"
       ],
@@ -4782,7 +4477,6 @@
       "word": "Football",
       "translation": "Futbol",
       "meanings": [
-        "Futbol",
         "Futbol topu",
         "Amerikan futbolu"
       ],
@@ -4796,7 +4490,6 @@
       "word": "Butter",
       "translation": "Tereyağı",
       "meanings": [
-        "Tereyağı",
         "Tereyağı sürmek",
         "Yağ sürmek"
       ],
@@ -4810,7 +4503,6 @@
       "word": "Event",
       "translation": "Olay",
       "meanings": [
-        "Olay",
         "Aksiyon",
         "Yarışma"
       ],
@@ -4826,7 +4518,6 @@
       "word": "Travel",
       "translation": "Gezmek",
       "meanings": [
-        "Gezmek",
         "Seyahat etmek",
         "Yolculuk etmek"
       ],
@@ -4843,7 +4534,6 @@
       "word": "Police",
       "translation": "Polis",
       "meanings": [
-        "Polis",
         "İnzibat altına almak",
         "Güvenliği sağlamak"
       ],
@@ -4860,7 +4550,6 @@
       "word": "Ride",
       "translation": "Binmek",
       "meanings": [
-        "Binmek",
         "Gezinti"
       ],
       "sentence": "Children ride wooden ponies happily on the fairground carousel.",
@@ -4877,9 +4566,7 @@
       "id": "A1-60-7",
       "word": "Pillow",
       "translation": "Yastık",
-      "meanings": [
-        "Yastık"
-      ],
+      "meanings": [],
       "sentence": "Fluff your soft cotton pillow before turning off the lamp.",
       "synonyms": [
         "Rest"
@@ -4892,7 +4579,6 @@
       "word": "Bed",
       "translation": "Yatak",
       "meanings": [
-        "Yatak",
         "Gömmek",
         "Oturtmak"
       ],
@@ -4908,7 +4594,6 @@
       "word": "Introduce",
       "translation": "Tanıtmak",
       "meanings": [
-        "Tanıtmak",
         "Tanıştırmak",
         "İçeri sokmak"
       ],
@@ -4925,7 +4610,6 @@
       "word": "Friend",
       "translation": "Ahbap",
       "meanings": [
-        "Ahbap",
         "Arkadaş",
         "Dost"
       ],
@@ -4944,7 +4628,6 @@
       "word": "Also",
       "translation": "Ayrıca",
       "meanings": [
-        "Ayrıca",
         "Yine",
         "Da"
       ],
@@ -4961,7 +4644,6 @@
       "word": "Piano",
       "translation": "Piyano çalgı",
       "meanings": [
-        "Piyano çalgı",
         "Piyano",
         "Hafif"
       ],
@@ -4981,7 +4663,6 @@
       "word": "Bye",
       "translation": "Ast",
       "meanings": [
-        "Ast",
         "Çiftli yarışan çiftlerden biri",
         "Hoşçakal"
       ],
@@ -4998,7 +4679,6 @@
       "word": "Brother",
       "translation": "Kardeş",
       "meanings": [
-        "Kardeş",
         "Erkek kardeş"
       ],
       "sentence": "My younger brother collects colourful stamps from distant countries.",
@@ -5015,7 +4695,6 @@
       "word": "Spend",
       "translation": "Geçirmek (geceyi vb)",
       "meanings": [
-        "Geçirmek (geceyi vb)",
         "Harcamak"
       ],
       "sentence": "We usually spend rainy winter Sundays baking cinnamon rolls indoors.",
@@ -5031,7 +4710,6 @@
       "word": "Jeans",
       "translation": "Kot",
       "meanings": [
-        "Kot",
         "Kot pantolon",
         "Blucin"
       ],
@@ -5045,7 +4723,6 @@
       "word": "Quickly",
       "translation": "Hızla",
       "meanings": [
-        "Hızla",
         "Aceleyle",
         "Süratle"
       ],
@@ -5065,7 +4742,6 @@
       "word": "Strong",
       "translation": "Güçlü",
       "meanings": [
-        "Güçlü",
         "Kuvvetli",
         "Domuz gibi"
       ],
@@ -5084,7 +4760,6 @@
       "word": "Vacation",
       "translation": "Tatil",
       "meanings": [
-        "Tatil",
         "Tatil yapmak",
         "İzin"
       ],
@@ -5100,7 +4775,6 @@
       "word": "Shirt",
       "translation": "Gömlek",
       "meanings": [
-        "Gömlek",
         "Mintan"
       ],
       "sentence": "Iron your clean white cotton shirt before the school concert.",
@@ -5113,7 +4787,6 @@
       "word": "Drive",
       "translation": "Sürmek",
       "meanings": [
-        "Sürmek",
         "Araba sürmek",
         "Dürtü"
       ],
@@ -5133,7 +4806,6 @@
       "word": "Explain",
       "translation": "Açıklamak",
       "meanings": [
-        "Açıklamak",
         "İzah etmek"
       ],
       "sentence": "Good maths teachers explain difficult rules with clear everyday examples.",
@@ -5150,7 +4822,6 @@
       "word": "Talk",
       "translation": "Konuşmak",
       "meanings": [
-        "Konuşmak",
         "Sohbet",
         "Konuşma"
       ],
@@ -5167,7 +4838,6 @@
       "word": "Grandmother",
       "translation": "Babaanne",
       "meanings": [
-        "Babaanne",
         "Anneanne",
         "Nine"
       ],
@@ -5180,9 +4850,7 @@
       "id": "A1-60-2",
       "word": "Duck",
       "translation": "Ördek",
-      "meanings": [
-        "Ördek"
-      ],
+      "meanings": [],
       "sentence": "A yellow duck paddled calmly across the glassy village pond.",
       "synonyms": [
         "Skirt",
@@ -5196,7 +4864,6 @@
       "word": "Name",
       "translation": "İsim",
       "meanings": [
-        "İsim",
         "Ad",
         "İsmiyle çağırmak"
       ],
@@ -5212,9 +4879,7 @@
       "id": "A1-60-11",
       "word": "Eraser",
       "translation": "Silgi",
-      "meanings": [
-        "Silgi"
-      ],
+      "meanings": [],
       "sentence": "Use a clean white eraser to rub out pencil marks.",
       "synonyms": [],
       "opposites": [],
@@ -5225,7 +4890,6 @@
       "word": "Because",
       "translation": "Çünkü",
       "meanings": [
-        "Çünkü",
         "-dığı için",
         "Zira"
       ],
@@ -5239,7 +4903,6 @@
       "word": "Create",
       "translation": "Meydana getirmek",
       "meanings": [
-        "Meydana getirmek",
         "Oluşturmak",
         "Yaratmak"
       ],
@@ -5256,7 +4919,6 @@
       "word": "Upstairs",
       "translation": "Üst kat",
       "meanings": [
-        "Üst kat",
         "Yukarı kat"
       ],
       "sentence": "Carry these folded clean towels carefully to the quiet upstairs.",
@@ -5272,7 +4934,6 @@
       "word": "Very",
       "translation": "Çok",
       "meanings": [
-        "Çok",
         "Hatta",
         "Bile"
       ],
@@ -5289,7 +4950,6 @@
       "word": "Then",
       "translation": "O zamanlar",
       "meanings": [
-        "O zamanlar",
         "O zamanki",
         "O zamanın"
       ],
@@ -5305,7 +4965,6 @@
       "word": "Traffic",
       "translation": "Gidiş geliş",
       "meanings": [
-        "Gidiş geliş",
         "Trafik",
         "İş yapmak"
       ],
@@ -5319,7 +4978,6 @@
       "word": "Nineteen",
       "translation": "XIX",
       "meanings": [
-        "XIX",
         "On dokuz",
         "On dokuz sayısı"
       ],
@@ -5333,7 +4991,6 @@
       "word": "Swimming",
       "translation": "Yüzme",
       "meanings": [
-        "Yüzme",
         "Yüzücülük",
         "Yüzme sporu"
       ],
@@ -5350,7 +5007,6 @@
       "word": "Common",
       "translation": "Alışılmış",
       "meanings": [
-        "Alışılmış",
         "Alelade",
         "Yaygın"
       ],
@@ -5369,7 +5025,6 @@
       "word": "But",
       "translation": "Ancak",
       "meanings": [
-        "Ancak",
         "Fakat",
         "İtiraz"
       ],
@@ -5385,9 +5040,7 @@
       "id": "A1-44-6",
       "word": "Saturday",
       "translation": "Cumartesi",
-      "meanings": [
-        "Cumartesi"
-      ],
+      "meanings": [],
       "sentence": "Our local farmers' market opens early every Saturday morning.",
       "synonyms": [],
       "opposites": [],
@@ -5398,7 +5051,6 @@
       "word": "Point",
       "translation": "Nokta",
       "meanings": [
-        "Nokta",
         "Puan",
         "Uç"
       ],
@@ -5415,7 +5067,6 @@
       "word": "Salt",
       "translation": "Tuz",
       "meanings": [
-        "Tuz",
         "Biriktirmek",
         "Tuzlayarak saklamak"
       ],
@@ -5433,7 +5084,6 @@
       "word": "Bath",
       "translation": "Yıkanmak",
       "meanings": [
-        "Yıkanmak",
         "Banyo",
         "Banyo yapmak"
       ],
@@ -5447,7 +5097,6 @@
       "word": "Bored",
       "translation": "Sıkılmış",
       "meanings": [
-        "Sıkılmış",
         "Delinmiş",
         "Bıkkın"
       ],
@@ -5463,7 +5112,6 @@
       "word": "Type",
       "translation": "Yazmak",
       "meanings": [
-        "Yazmak",
         "Tür",
         "Tip"
       ],
@@ -5478,11 +5126,10 @@
     {
       "id": "A1-19-5",
       "word": "Few",
-      "translation": "Az",
+      "translation": "Birkaç",
       "meanings": [
         "Az",
-        "Birkaç",
-        "Az miktar"
+        "Az sayıda"
       ],
       "sentence": "Only a few ripe apricots remain on the top branch.",
       "synonyms": [],
@@ -5496,7 +5143,6 @@
       "word": "Wrong",
       "translation": "Yanlış",
       "meanings": [
-        "Yanlış",
         "Gadretmek",
         "Haksızlık etmek"
       ],
@@ -5516,7 +5162,6 @@
       "word": "Clock",
       "translation": "Saat",
       "meanings": [
-        "Saat",
         "Saat tutmak",
         "Ölçmek"
       ],
@@ -5532,7 +5177,6 @@
       "word": "Bathroom",
       "translation": "Tuvalet",
       "meanings": [
-        "Tuvalet",
         "Banyo",
         "Banyo odası"
       ],
@@ -5549,7 +5193,6 @@
       "word": "Eat",
       "translation": "Yemek yemek",
       "meanings": [
-        "Yemek yemek",
         "Yemek"
       ],
       "sentence": "Villagers eat fresh olives, feta cheese, and warm flatbread daily.",
@@ -5565,7 +5208,6 @@
       "word": "Big",
       "translation": "İri",
       "meanings": [
-        "İri",
         "Büyük",
         "Kapı gibi"
       ],
@@ -5585,7 +5227,6 @@
       "word": "Cake",
       "translation": "Kek",
       "meanings": [
-        "Kek",
         "Pasta",
         "Kabuklaşmak"
       ],
@@ -5602,7 +5243,6 @@
       "word": "Go",
       "translation": "Hareket etmek",
       "meanings": [
-        "Hareket etmek",
         "Gitmek"
       ],
       "sentence": "Trains go directly from this platform to the airport terminal.",
@@ -5619,9 +5259,7 @@
       "id": "A1-57-3",
       "word": "Website",
       "translation": "İnternet sitesi",
-      "meanings": [
-        "İnternet sitesi"
-      ],
+      "meanings": [],
       "sentence": "Check the library website for holiday opening hours before leaving.",
       "synonyms": [],
       "opposites": [],
@@ -5632,7 +5270,6 @@
       "word": "Road",
       "translation": "Yol",
       "meanings": [
-        "Yol",
         "Uyulan ilke",
         "Bir amaca ulaşmak için başvurulması gereken yöntem"
       ],
@@ -5649,7 +5286,6 @@
       "word": "White",
       "translation": "Beyaz",
       "meanings": [
-        "Beyaz",
         "Ak",
         "Solgun"
       ],
@@ -5668,7 +5304,6 @@
       "word": "West",
       "translation": "Batı",
       "meanings": [
-        "Batı",
         "Batıdaki",
         "Batıya doğru"
       ],
@@ -5684,7 +5319,6 @@
       "word": "Any",
       "translation": "Lalettayin",
       "meanings": [
-        "Lalettayin",
         "Bazı",
         "Her"
       ],
@@ -5701,7 +5335,6 @@
       "word": "Just",
       "translation": "Sadece",
       "meanings": [
-        "Sadece",
         "Adil",
         "Yalnızca"
       ],
@@ -5719,9 +5352,7 @@
       "id": "A1-53-6",
       "word": "Tomorrow",
       "translation": "Yarın",
-      "meanings": [
-        "Yarın"
-      ],
+      "meanings": [],
       "sentence": "Pack your swimming goggles tonight for our beach picnic tomorrow.",
       "synonyms": [],
       "opposites": [],
@@ -5732,7 +5363,6 @@
       "word": "Part",
       "translation": "Parça",
       "meanings": [
-        "Parça",
         "Kısım",
         "Taraf"
       ],
@@ -5752,7 +5382,6 @@
       "word": "Ready",
       "translation": "Hazır",
       "meanings": [
-        "Hazır",
         "Hazırlamak",
         "Peşin para"
       ],
@@ -5769,7 +5398,6 @@
       "word": "Include",
       "translation": "Katmak",
       "meanings": [
-        "Katmak",
         "İçermek",
         "Kapsamak"
       ],
@@ -5788,7 +5416,6 @@
       "word": "Course",
       "translation": "Kurs",
       "meanings": [
-        "Kurs",
         "İzlenen yol",
         "Rota"
       ],
@@ -5805,7 +5432,6 @@
       "word": "Choose",
       "translation": "Seçmek",
       "meanings": [
-        "Seçmek",
         "Ayırmak"
       ],
       "sentence": "Take your time and choose ripe melons with sweet scent.",
@@ -5821,7 +5447,6 @@
       "word": "Quarter",
       "translation": "Çeyrek",
       "meanings": [
-        "Çeyrek",
         "Yerleştirmek (bir kimseyi bir yere/birinin yanına)",
         "Yerleştirmek"
       ],
@@ -5838,7 +5463,6 @@
       "word": "Describe",
       "translation": "Betimlemek",
       "meanings": [
-        "Betimlemek",
         "Tanımlamak",
         "Tarif etmek"
       ],
@@ -5855,7 +5479,6 @@
       "word": "Happen",
       "translation": "Meydana gelmek",
       "meanings": [
-        "Meydana gelmek",
         "Olmak",
         "Başından geçmek"
       ],
@@ -5872,7 +5495,6 @@
       "word": "I",
       "translation": "Ben",
       "meanings": [
-        "Ben",
         "İngiliz alfabesinin dokuzuncu harfi",
         "Romen rakamları dizisinde 1 sayısı"
       ],
@@ -5887,9 +5509,7 @@
       "id": "A1-16-7",
       "word": "Elephant",
       "translation": "Fil",
-      "meanings": [
-        "Fil"
-      ],
+      "meanings": [],
       "sentence": "A grey baby elephant sprayed cool river water with joy.",
       "synonyms": [],
       "opposites": [],
@@ -5899,9 +5519,7 @@
       "id": "A1-60-3",
       "word": "Grape",
       "translation": "Üzüm",
-      "meanings": [
-        "Üzüm"
-      ],
+      "meanings": [],
       "sentence": "Pick one sweet green grape from the washed fruit bowl.",
       "synonyms": [],
       "opposites": [],
@@ -5912,7 +5530,6 @@
       "word": "Fourth",
       "translation": "Dörtte bir",
       "meanings": [
-        "Dörtte bir",
         "Dördü",
         "Dördüncü"
       ],
@@ -5929,7 +5546,6 @@
       "word": "Ear",
       "translation": "Kulak",
       "meanings": [
-        "Kulak",
         "Başaklanmak"
       ],
       "sentence": "Whisper the secret answer softly into your teammate's right ear.",
@@ -5942,7 +5558,6 @@
       "word": "Seventy",
       "translation": "Yetmiş",
       "meanings": [
-        "Yetmiş",
         "LXX",
         "Yetmiş sayısı"
       ],
@@ -5956,7 +5571,6 @@
       "word": "Key",
       "translation": "Anahtar",
       "meanings": [
-        "Anahtar",
         "Tuş",
         "Girmek bilgisayar"
       ],
@@ -5972,7 +5586,6 @@
       "word": "So",
       "translation": "Bu yüzden",
       "meanings": [
-        "Bu yüzden",
         "Öyle",
         "Böyle"
       ],
@@ -5989,7 +5602,6 @@
       "word": "Stay",
       "translation": "Kalmak",
       "meanings": [
-        "Kalmak",
         "Kalma süresi",
         "Kalma"
       ],
@@ -6009,7 +5621,6 @@
       "word": "December",
       "translation": "Aralık (ayı)",
       "meanings": [
-        "Aralık (ayı)",
         "Aralık ayı"
       ],
       "sentence": "Pine trees sparkle with white frost throughout cold December.",
@@ -6022,7 +5633,6 @@
       "word": "Moment",
       "translation": "An",
       "meanings": [
-        "An",
         "Önem",
         "Cevher"
       ],
@@ -6039,7 +5649,6 @@
       "word": "Her",
       "translation": "Ona",
       "meanings": [
-        "Ona",
         "Dişil onu",
         "Ondan"
       ],
@@ -6052,9 +5661,7 @@
       "id": "A1-60-10",
       "word": "Goat",
       "translation": "Keçi",
-      "meanings": [
-        "Keçi"
-      ],
+      "meanings": [],
       "sentence": "A curious white mountain goat nibbled leaves beside the trail.",
       "synonyms": [],
       "opposites": [],
@@ -6065,7 +5672,6 @@
       "word": "Journey",
       "translation": "Yolculuk",
       "meanings": [
-        "Yolculuk",
         "Seyahat",
         "Yolculuk etmek"
       ],
@@ -6081,7 +5687,6 @@
       "word": "Daughter",
       "translation": "Kız çocuk",
       "meanings": [
-        "Kız çocuk",
         "Kız evlat",
         "İlişki"
       ],
@@ -6100,7 +5705,6 @@
       "word": "Correct",
       "translation": "Düzeltmek",
       "meanings": [
-        "Düzeltmek",
         "Doğru",
         "Haddini bildirmek"
       ],
@@ -6119,7 +5723,6 @@
       "word": "Animal",
       "translation": "Hayvan",
       "meanings": [
-        "Hayvan",
         "Hayvani"
       ],
       "sentence": "National parks protect wild animal habitats from noisy city traffic.",
@@ -6138,7 +5741,6 @@
       "word": "Leg",
       "translation": "Ayak (mobilya/pergel)",
       "meanings": [
-        "Ayak (mobilya/pergel)",
         "Bacak",
         "Koşmak"
       ],
@@ -6155,7 +5757,6 @@
       "word": "Soup",
       "translation": "Çorba",
       "meanings": [
-        "Çorba",
         "Nitrogliserin",
         "Yoğun sis"
       ],
@@ -6169,7 +5770,6 @@
       "word": "Which",
       "translation": "Hangi",
       "meanings": [
-        "Hangi",
         "Kaçıncı"
       ],
       "sentence": "Tell me which hiking trail leads to the hidden waterfall.",
@@ -6182,7 +5782,6 @@
       "word": "Natural",
       "translation": "Tabii",
       "meanings": [
-        "Tabii",
         "Doğuştan",
         "Natürel"
       ],
@@ -6202,7 +5801,6 @@
       "word": "Negative",
       "translation": "Negatif",
       "meanings": [
-        "Negatif",
         "Olumsuz",
         "Etkisiz hale getirmek"
       ],
@@ -6222,7 +5820,6 @@
       "word": "Wait",
       "translation": "Beklemek",
       "meanings": [
-        "Beklemek",
         "Bekleyiş",
         "Bekleme"
       ],
@@ -6239,7 +5836,6 @@
       "word": "Fast",
       "translation": "Süratli",
       "meanings": [
-        "Süratli",
         "Çabuk",
         "Hızlı"
       ],
@@ -6258,7 +5854,6 @@
       "word": "Last",
       "translation": "Sonuncu",
       "meanings": [
-        "Sonuncu",
         "Son",
         "Tutunmak"
       ],
@@ -6278,7 +5873,6 @@
       "word": "Place",
       "translation": "Koymak",
       "meanings": [
-        "Koymak",
         "Oturtmak",
         "Yerleştirmek"
       ],
@@ -6295,7 +5889,6 @@
       "word": "Menu",
       "translation": "Menü",
       "meanings": [
-        "Menü",
         "Mönü",
         "Bir restoranda mevcut yiyecek ve içeceklerin listesi"
       ],
@@ -6312,7 +5905,6 @@
       "word": "Tooth",
       "translation": "Diş",
       "meanings": [
-        "Diş",
         "Dişle kaplamak",
         "Dişlemek"
       ],
@@ -6326,7 +5918,6 @@
       "word": "Map",
       "translation": "Harita",
       "meanings": [
-        "Harita",
         "Planlamak",
         "Saptamak"
       ],
@@ -6343,7 +5934,6 @@
       "word": "Space",
       "translation": "Aralık",
       "meanings": [
-        "Aralık",
         "Açıklık",
         "Mekan"
       ],
@@ -6360,7 +5950,6 @@
       "word": "Far",
       "translation": "Uzak",
       "meanings": [
-        "Uzak",
         "Öteki",
         "Çok fazla"
       ],
@@ -6380,7 +5969,6 @@
       "word": "Doctor",
       "translation": "Doktor",
       "meanings": [
-        "Doktor",
         "Değiştirmek (kötü bir amaçla)",
         "Tahrif etmek"
       ],
@@ -6399,7 +5987,6 @@
       "word": "Similar",
       "translation": "Benzer",
       "meanings": [
-        "Benzer",
         "Eş",
         "Benzeş"
       ],
@@ -6419,7 +6006,6 @@
       "word": "Cow",
       "translation": "İnek",
       "meanings": [
-        "İnek",
         "Korkutmak",
         "Posta koymak"
       ],
@@ -6433,7 +6019,6 @@
       "word": "Win",
       "translation": "Kazanmak",
       "meanings": [
-        "Kazanmak",
         "Galip gelmek",
         "Zafer"
       ],
@@ -6453,7 +6038,6 @@
       "word": "Purple",
       "translation": "Mor",
       "meanings": [
-        "Mor",
         "Mora boyamak",
         "Erguvan rengi"
       ],
@@ -6469,9 +6053,7 @@
       "id": "A1-5-7",
       "word": "Beer",
       "translation": "Bira",
-      "meanings": [
-        "Bira"
-      ],
+      "meanings": [],
       "sentence": "German tourists ordered cold wheat beer with salty warm pretzels.",
       "synonyms": [],
       "opposites": [],
@@ -6482,7 +6064,6 @@
       "word": "Each",
       "translation": "Her biri",
       "meanings": [
-        "Her biri",
         "Herbir",
         "Beher"
       ],
@@ -6496,7 +6077,6 @@
       "word": "Detail",
       "translation": "Detay",
       "meanings": [
-        "Detay",
         "Ayrıntı",
         "Ayrıntılı anlatmak"
       ],
@@ -6513,7 +6093,6 @@
       "word": "Rain",
       "translation": "Yağmur yağmak",
       "meanings": [
-        "Yağmur yağmak",
         "Yağmur",
         "Yağmur gibi yağdırmak"
       ],
@@ -6527,7 +6106,6 @@
       "word": "Some",
       "translation": "Biraz",
       "meanings": [
-        "Biraz",
         "Bazı",
         "Birkaç"
       ],
@@ -6544,7 +6122,6 @@
       "word": "Interesting",
       "translation": "İlginç",
       "meanings": [
-        "İlginç",
         "İlgi çekici",
         "İlgilenme"
       ],
@@ -6560,7 +6137,6 @@
       "word": "Between",
       "translation": "Arasında",
       "meanings": [
-        "Arasında",
         "Arasına",
         "Ortada"
       ],
@@ -6574,7 +6150,6 @@
       "word": "Relax",
       "translation": "Rahatlamak",
       "meanings": [
-        "Rahatlamak",
         "Rahatlatmak",
         "Dinlenmek"
       ],
@@ -6593,7 +6168,6 @@
       "word": "Bike",
       "translation": "Bisiklete binmek",
       "meanings": [
-        "Bisiklete binmek",
         "Bisiklet",
         "Bisiklet sürmek"
       ],
@@ -6610,7 +6184,6 @@
       "word": "Ten",
       "translation": "On",
       "meanings": [
-        "On",
         "Onluk",
         "Onlu"
       ],
@@ -6625,9 +6198,7 @@
       "id": "A1-60-13",
       "word": "Backpack",
       "translation": "Sırt çantası",
-      "meanings": [
-        "Sırt çantası"
-      ],
+      "meanings": [],
       "sentence": "Pack a water bottle and raincoat inside your hiking backpack.",
       "synonyms": [],
       "opposites": [],
@@ -6637,9 +6208,7 @@
       "id": "A1-54-9",
       "word": "TV",
       "translation": "Televizyon",
-      "meanings": [
-        "Televizyon"
-      ],
+      "meanings": [],
       "sentence": "We turn off the living room TV during family dinner.",
       "synonyms": [
         "Television",
@@ -6653,7 +6222,6 @@
       "word": "Week",
       "translation": "Hafta",
       "meanings": [
-        "Hafta",
         "Ardışık yedi günlük süre"
       ],
       "sentence": "There are seven busy days in every single school week.",
@@ -6665,9 +6233,7 @@
       "id": "A1-17-6",
       "word": "Everyone",
       "translation": "Herkes",
-      "meanings": [
-        "Herkes"
-      ],
+      "meanings": [],
       "sentence": "Everyone in our apartment building helped plant courtyard roses.",
       "synonyms": [],
       "opposites": [],
@@ -6678,7 +6244,6 @@
       "word": "Enjoy",
       "translation": "Tadını çıkarmak",
       "meanings": [
-        "Tadını çıkarmak",
         "Zevk almak",
         "Anlamak"
       ],
@@ -6698,7 +6263,6 @@
       "word": "Street",
       "translation": "Cadde",
       "meanings": [
-        "Cadde",
         "Sokak",
         "Mahalle"
       ],
@@ -6712,7 +6276,6 @@
       "word": "Discuss",
       "translation": "Görüşmek",
       "meanings": [
-        "Görüşmek",
         "Tartışmak",
         "Müzakere etmek"
       ],
@@ -6728,7 +6291,6 @@
       "word": "Show",
       "translation": "Göstermek",
       "meanings": [
-        "Göstermek",
         "Gösteri"
       ],
       "sentence": "Please show the ticket inspector your student pass at boarding.",
@@ -6747,7 +6309,6 @@
       "word": "Writer",
       "translation": "Yazar",
       "meanings": [
-        "Yazar",
         "Müellif",
         "Muharrir"
       ],
@@ -6763,7 +6324,6 @@
       "word": "Me",
       "translation": "Ben",
       "meanings": [
-        "Ben",
         "Mi",
         "Beni"
       ],
@@ -6777,7 +6337,6 @@
       "word": "Open",
       "translation": "Açılmak",
       "meanings": [
-        "Açılmak",
         "Açmak",
         "Açık"
       ],
@@ -6797,8 +6356,6 @@
       "word": "Seven",
       "translation": "Yedi",
       "meanings": [
-        "Yedi",
-        "7",
         "Yedi rakamı"
       ],
       "sentence": "Rainbows display seven distinct colours across the bright damp sky.",
@@ -6811,7 +6368,6 @@
       "word": "Your",
       "translation": "Senin",
       "meanings": [
-        "Senin",
         "Sizin"
       ],
       "sentence": "Remember to tie your scarf tightly before walking into wind.",
@@ -6824,7 +6380,6 @@
       "word": "Hear",
       "translation": "Duymak",
       "meanings": [
-        "Duymak",
         "İşitmek"
       ],
       "sentence": "Wake early and you can hear nightingales in the orchard.",
@@ -6840,7 +6395,6 @@
       "word": "Sound",
       "translation": "Ses",
       "meanings": [
-        "Ses",
         "Söylemek",
         "Derine dalmak (balina)"
       ],
@@ -6858,11 +6412,10 @@
     {
       "id": "A1-47-2",
       "word": "Small",
-      "translation": "Az",
+      "translation": "Küçük",
       "meanings": [
-        "Az",
-        "Küçük",
-        "Ufak"
+        "Ufak",
+        "Az"
       ],
       "sentence": "Add only a small spoonful of honey to herbal tea.",
       "synonyms": [
@@ -6880,7 +6433,6 @@
       "word": "Anything",
       "translation": "Hiçbir şey",
       "meanings": [
-        "Hiçbir şey",
         "Her şey",
         "Bir şey"
       ],
@@ -6894,7 +6446,6 @@
       "word": "Chocolate",
       "translation": "Çikolata",
       "meanings": [
-        "Çikolata",
         "Çikolatalı şekerleme",
         "Çikolatadan yapılmış"
       ],
@@ -6910,7 +6461,6 @@
       "word": "Book",
       "translation": "Ayırtmak",
       "meanings": [
-        "Ayırtmak",
         "Kitap",
         "Deftere işlemek"
       ],
@@ -6927,7 +6477,6 @@
       "word": "Green",
       "translation": "Yeşil",
       "meanings": [
-        "Yeşil",
         "Yeşermek",
         "Yeşile boyamak"
       ],
@@ -6947,7 +6496,6 @@
       "word": "Vegetable",
       "translation": "Sebze",
       "meanings": [
-        "Sebze",
         "Bitkisel",
         "Göveri"
       ],
@@ -6964,7 +6512,6 @@
       "word": "Train",
       "translation": "Eğitim vermek",
       "meanings": [
-        "Eğitim vermek",
         "Eğitmek",
         "Tren"
       ],
@@ -6981,7 +6528,6 @@
       "word": "Personal",
       "translation": "Kişisel",
       "meanings": [
-        "Kişisel",
         "Özel",
         "Şahsi"
       ],
@@ -6998,7 +6544,6 @@
       "word": "Water",
       "translation": "Sulamak",
       "meanings": [
-        "Sulamak",
         "Su",
         "İslatmak"
       ],
@@ -7015,7 +6560,6 @@
       "word": "On",
       "translation": "Üstünde",
       "meanings": [
-        "Üstünde",
         "Üzerinde",
         "Yanmak"
       ],
@@ -7033,7 +6577,6 @@
       "word": "Online",
       "translation": "Bağlantılı",
       "meanings": [
-        "Bağlantılı",
         "Online olarak"
       ],
       "sentence": "Many village artisans now sell handwoven wool carpets online.",
@@ -7046,7 +6589,6 @@
       "word": "Use",
       "translation": "Kullanmak",
       "meanings": [
-        "Kullanmak",
         "Kullanım",
         "Kullanma"
       ],
@@ -7063,7 +6605,6 @@
       "word": "When",
       "translation": "Ne zaman",
       "meanings": [
-        "Ne zaman",
         "Zaman",
         "Ne vakit"
       ],
@@ -7079,7 +6620,6 @@
       "word": "Below",
       "translation": "Alttaki",
       "meanings": [
-        "Alttaki",
         "Aşağıdaki",
         "Altta"
       ],
@@ -7099,7 +6639,6 @@
       "word": "Dirty",
       "translation": "Pisletmek",
       "meanings": [
-        "Pisletmek",
         "Pis",
         "Kirli"
       ],
@@ -7118,7 +6657,6 @@
       "word": "Join",
       "translation": "Birleştirmek",
       "meanings": [
-        "Birleştirmek",
         "Katılmak",
         "Katmak"
       ],
@@ -7135,7 +6673,6 @@
       "word": "Funny",
       "translation": "Komik",
       "meanings": [
-        "Komik",
         "Gırgır",
         "Güldürücü"
       ],
@@ -7152,7 +6689,6 @@
       "word": "Add",
       "translation": "Toplamak",
       "meanings": [
-        "Toplamak",
         "Eklemek",
         "İlave etmek"
       ],
@@ -7169,7 +6705,6 @@
       "word": "Grow",
       "translation": "Yetişmek",
       "meanings": [
-        "Yetişmek",
         "Büyümek"
       ],
       "sentence": "Sweet strawberries grow well in sunny pots on warm balconies.",
@@ -7184,9 +6719,7 @@
       "id": "A1-44-2",
       "word": "Salad",
       "translation": "Salata",
-      "meanings": [
-        "Salata"
-      ],
+      "meanings": [],
       "sentence": "Toss crisp lettuce, cucumber, and olives for a Greek salad.",
       "synonyms": [],
       "opposites": [],
@@ -7197,7 +6730,6 @@
       "word": "Brown",
       "translation": "Kahverengi",
       "meanings": [
-        "Kahverengi",
         "Kızarmak",
         "Karartmak"
       ],
@@ -7211,7 +6743,6 @@
       "word": "Difference",
       "translation": "Ayrım",
       "meanings": [
-        "Ayrım",
         "Fark",
         "Dava"
       ],
@@ -7228,7 +6759,6 @@
       "word": "Holiday",
       "translation": "Bayram",
       "meanings": [
-        "Bayram",
         "Tatil",
         "Tatil yapmak"
       ],
@@ -7244,7 +6774,6 @@
       "word": "Grandfather",
       "translation": "Dede",
       "meanings": [
-        "Dede",
         "Büyükbaba",
         "Cet"
       ],
@@ -7258,7 +6787,6 @@
       "word": "Know",
       "translation": "Bilmek",
       "meanings": [
-        "Bilmek",
         "Tanımak"
       ],
       "sentence": "Do you know what time the village bakery closes tonight?",
@@ -7276,7 +6804,6 @@
       "word": "Prepare",
       "translation": "Hazırlamak",
       "meanings": [
-        "Hazırlamak",
         "Düzmek",
         "Pişirmek"
       ],
@@ -7293,7 +6820,6 @@
       "word": "Understand",
       "translation": "Anlayış göstermek",
       "meanings": [
-        "Anlayış göstermek",
         "Anlamak"
       ],
       "sentence": "Kind friends listen patiently and understand when you feel tired.",
@@ -7309,7 +6835,6 @@
       "word": "Complete",
       "translation": "Tamamlamak",
       "meanings": [
-        "Tamamlamak",
         "Tam",
         "Bütün"
       ],
@@ -7326,7 +6851,6 @@
       "word": "Nurse",
       "translation": "Hemşirelik yapmak",
       "meanings": [
-        "Hemşirelik yapmak",
         "Meme vermek",
         "Bakıcılık yapmak"
       ],
@@ -7343,7 +6867,6 @@
       "word": "Miss",
       "translation": "Iska geçmek",
       "meanings": [
-        "Iska geçmek",
         "Özlemek",
         "Kaçırmak"
       ],
@@ -7363,7 +6886,6 @@
       "word": "Bird",
       "translation": "Kuş",
       "meanings": [
-        "Kuş",
         "Manita",
         "Kus"
       ],
@@ -7380,7 +6902,6 @@
       "word": "Second",
       "translation": "Saniye",
       "meanings": [
-        "Saniye",
         "İkinci",
         "Destek vermek"
       ],
@@ -7399,7 +6920,6 @@
       "word": "Expensive",
       "translation": "Masraflı",
       "meanings": [
-        "Masraflı",
         "Pahalı",
         "Pahalıya mal olan"
       ],
@@ -7417,7 +6937,6 @@
       "word": "East",
       "translation": "Doğu",
       "meanings": [
-        "Doğu",
         "Doğudaki bölüm",
         "Gündoğusu"
       ],
@@ -7433,7 +6952,6 @@
       "word": "Forget",
       "translation": "Unutmak",
       "meanings": [
-        "Unutmak",
         "İhmal etmek"
       ],
       "sentence": "Please do not forget your house keys on the table.",
@@ -7452,7 +6970,6 @@
       "word": "Live",
       "translation": "Yaşamak",
       "meanings": [
-        "Yaşamak",
         "Naklen",
         "İkamet etmek"
       ],
@@ -7472,7 +6989,6 @@
       "word": "Thanks",
       "translation": "Teşekkür",
       "meanings": [
-        "Teşekkür",
         "Teşekkürler",
         "Sağ ol"
       ],
@@ -7486,7 +7002,6 @@
       "word": "Ago",
       "translation": "Evvel",
       "meanings": [
-        "Evvel",
         "Önce"
       ],
       "sentence": "My older brother started his new school two weeks ago.",
@@ -7501,9 +7016,7 @@
       "word": "Nine",
       "translation": "Dokuz",
       "meanings": [
-        "Dokuz",
-        "Dokuzu",
-        "9"
+        "Dokuzu"
       ],
       "sentence": "Our first morning lesson begins at nine o'clock every weekday.",
       "synonyms": [
@@ -7517,7 +7030,6 @@
       "word": "Arm",
       "translation": "Kol",
       "meanings": [
-        "Kol",
         "Sarılmak",
         "Destek olmak"
       ],
@@ -7532,11 +7044,10 @@
     {
       "id": "A1-45-14",
       "word": "Short",
-      "translation": "Az",
+      "translation": "Kısa",
       "meanings": [
-        "Az",
         "Alçak",
-        "Kısa"
+        "Az"
       ],
       "sentence": "We are short of milk for our morning coffee today.",
       "synonyms": [
@@ -7554,7 +7065,6 @@
       "word": "Cut",
       "translation": "Kesmek",
       "meanings": [
-        "Kesmek",
         "Pay",
         "Kesik"
       ],
@@ -7573,7 +7083,6 @@
       "word": "Company",
       "translation": "Bölük",
       "meanings": [
-        "Bölük",
         "Şirket",
         "Firma"
       ],
@@ -7590,7 +7099,6 @@
       "word": "Around",
       "translation": "Sularında",
       "meanings": [
-        "Sularında",
         "Çevrede",
         "Etrafında"
       ],
@@ -7606,9 +7114,7 @@
       "id": "A1-3-4",
       "word": "Apple",
       "translation": "Elma",
-      "meanings": [
-        "Elma"
-      ],
+      "meanings": [],
       "sentence": "She eats a sweet red apple with her midday meal.",
       "synonyms": [],
       "opposites": [],
@@ -7619,7 +7125,6 @@
       "word": "Long",
       "translation": "Uzun",
       "meanings": [
-        "Uzun",
         "Hasretini çekmek",
         "Susamak"
       ],
@@ -7637,9 +7142,7 @@
       "id": "A1-54-3",
       "word": "Trousers",
       "translation": "Pantolon",
-      "meanings": [
-        "Pantolon"
-      ],
+      "meanings": [],
       "sentence": "He bought dark grey trousers for his new office job.",
       "synonyms": [
         "Pants"
@@ -7652,8 +7155,6 @@
       "word": "He",
       "translation": "Eril o",
       "meanings": [
-        "Eril o",
-        "O",
         "Kendileri"
       ],
       "sentence": "He rides his blue bicycle to school every sunny morning.",
@@ -7666,7 +7167,6 @@
       "word": "Amazing",
       "translation": "Şaşırtıcı",
       "meanings": [
-        "Şaşırtıcı",
         "Şaşırtma",
         "Hayrete düşürücü"
       ],
@@ -7682,7 +7182,6 @@
       "word": "From",
       "translation": "İtibaren",
       "meanings": [
-        "İtibaren",
         "-den beri",
         "-den"
       ],
@@ -7696,7 +7195,6 @@
       "word": "Have",
       "translation": "Sahip olmak",
       "meanings": [
-        "Sahip olmak",
         "Elinde tutmak",
         "Have to mecburiyetinde kalmak"
       ],
@@ -7716,7 +7214,6 @@
       "word": "News",
       "translation": "Haber",
       "meanings": [
-        "Haber",
         "Havadis",
         "Bilgi"
       ],
@@ -7733,7 +7230,6 @@
       "word": "Three",
       "translation": "İskambilde üçlü",
       "meanings": [
-        "İskambilde üçlü",
         "Üç rakamı (3, III)",
         "Se"
       ],
@@ -7747,7 +7243,6 @@
       "word": "Boot",
       "translation": "Bot",
       "meanings": [
-        "Bot",
         "Çizme",
         "Kovmak"
       ],
@@ -7764,7 +7259,6 @@
       "word": "Near",
       "translation": "Yakın",
       "meanings": [
-        "Yakın",
         "Yakınlaşmak",
         "Yaklaşmak"
       ],
@@ -7782,7 +7276,6 @@
       "word": "Fruit",
       "translation": "Meyve vermek",
       "meanings": [
-        "Meyve vermek",
         "Meyve",
         "Meyvelenmek"
       ],
@@ -7798,7 +7291,6 @@
       "word": "Supermarket",
       "translation": "Süpermarket",
       "meanings": [
-        "Süpermarket",
         "Market"
       ],
       "sentence": "My mother buys fresh green vegetables at the local supermarket.",
@@ -7811,7 +7303,6 @@
       "word": "Answer",
       "translation": "Yanıt vermek",
       "meanings": [
-        "Yanıt vermek",
         "Cevaplamak",
         "Cevap vermek"
       ],
@@ -7831,7 +7322,6 @@
       "word": "Woman",
       "translation": "Kadın",
       "meanings": [
-        "Kadın",
         "Hanım"
       ],
       "sentence": "A kind woman helped the lost child find her mother.",
@@ -7844,7 +7334,6 @@
       "word": "Sheep",
       "translation": "Koyun",
       "meanings": [
-        "Koyun",
         "Koyun gibi tip",
         "Ezik kimse"
       ],
@@ -7858,7 +7347,6 @@
       "word": "Poor",
       "translation": "Kötü",
       "meanings": [
-        "Kötü",
         "Fakir",
         "Zavallı"
       ],
@@ -7877,7 +7365,6 @@
       "word": "Tourist",
       "translation": "Turist",
       "meanings": [
-        "Turist",
         "Gezgin",
         "Seyyah"
       ],
@@ -7890,9 +7377,7 @@
       "id": "A1-33-1",
       "word": "Month",
       "translation": "Ay",
-      "meanings": [
-        "Ay"
-      ],
+      "meanings": [],
       "sentence": "January is usually the coldest month of the whole year.",
       "synonyms": [],
       "opposites": [],
@@ -7903,7 +7388,6 @@
       "word": "Sentence",
       "translation": "Cümle",
       "meanings": [
-        "Cümle",
         "Mahkum etmek",
         "Hüküm giydirmek"
       ],
@@ -7920,7 +7404,6 @@
       "word": "People",
       "translation": "İnsanlar",
       "meanings": [
-        "İnsanlar",
         "Ulus",
         "Halk"
       ],
@@ -7937,7 +7420,6 @@
       "word": "Local",
       "translation": "Lokal",
       "meanings": [
-        "Lokal",
         "Yerel",
         "Yerli"
       ],
@@ -7957,7 +7439,6 @@
       "word": "Same",
       "translation": "Aynı",
       "meanings": [
-        "Aynı",
         "Eşit",
         "Farksız"
       ],
@@ -7977,7 +7458,6 @@
       "word": "Sweater",
       "translation": "Süveter",
       "meanings": [
-        "Süveter",
         "Hırka",
         "Sömüren işveren"
       ],
@@ -7991,7 +7471,6 @@
       "word": "Rich",
       "translation": "Zengin",
       "meanings": [
-        "Zengin",
         "Varsıl",
         "Bol bol"
       ],
@@ -8011,7 +7490,6 @@
       "word": "Theatre",
       "translation": "Tiyatro",
       "meanings": [
-        "Tiyatro",
         "Amfi",
         "Alan"
       ],
@@ -8028,7 +7506,6 @@
       "word": "Teach",
       "translation": "Ders vermek",
       "meanings": [
-        "Ders vermek",
         "Öğretmek"
       ],
       "sentence": "Mr Clark will teach maths at our village school tomorrow.",
@@ -8043,7 +7520,6 @@
       "word": "Every",
       "translation": "Her",
       "meanings": [
-        "Her",
         "Bütün",
         "Alışılmış"
       ],
@@ -8057,7 +7533,6 @@
       "word": "Sick",
       "translation": "Hasta",
       "meanings": [
-        "Hasta",
         "Yakalatmak",
         "Kusmak"
       ],
@@ -8076,7 +7551,6 @@
       "word": "Home",
       "translation": "Ev",
       "meanings": [
-        "Ev",
         "Yerleştirmek",
         "Yuvasına dönmek"
       ],
@@ -8093,7 +7567,6 @@
       "word": "Tell",
       "translation": "Haber vermek",
       "meanings": [
-        "Haber vermek",
         "Söylemek",
         "Anlatmak"
       ],
@@ -8110,7 +7583,6 @@
       "word": "Player",
       "translation": "Oyuncu",
       "meanings": [
-        "Oyuncu",
         "Çalgıcı",
         "Sporcu"
       ],
@@ -8127,7 +7599,6 @@
       "word": "History",
       "translation": "Geçmiş",
       "meanings": [
-        "Geçmiş",
         "Tarih",
         "Kayıtlar"
       ],
@@ -8144,7 +7615,6 @@
       "word": "Cinema",
       "translation": "Sinema",
       "meanings": [
-        "Sinema",
         "Sinema salonu"
       ],
       "sentence": "My school friends met outside the cinema on Friday evening.",
@@ -8159,7 +7629,6 @@
       "word": "Excited",
       "translation": "Heyecanlı",
       "meanings": [
-        "Heyecanlı",
         "Hararetli",
         "Coşkulu"
       ],
@@ -8176,7 +7645,6 @@
       "word": "In",
       "translation": "İçeri",
       "meanings": [
-        "İçeri",
         "İçinde",
         "İç"
       ],
@@ -8194,7 +7662,6 @@
       "word": "Policeman",
       "translation": "Polis",
       "meanings": [
-        "Polis",
         "Zabıta memuru",
         "Polis (memuru)"
       ],
@@ -8210,7 +7677,6 @@
       "word": "Famous",
       "translation": "Ünlü",
       "meanings": [
-        "Ünlü",
         "Meşhur"
       ],
       "sentence": "Paris is famous around the world for fine art museums.",
@@ -8226,7 +7692,6 @@
       "word": "All",
       "translation": "Tüm",
       "meanings": [
-        "Tüm",
         "Bütün",
         "Hepsi"
       ],
@@ -8246,7 +7711,6 @@
       "word": "Swim",
       "translation": "Yüzmek",
       "meanings": [
-        "Yüzmek",
         "Yüzme"
       ],
       "sentence": "My cousins swim in the calm blue sea every August.",
@@ -8265,7 +7729,6 @@
       "word": "University",
       "translation": "Üniversite",
       "meanings": [
-        "Üniversite",
         "Bilimyurt"
       ],
       "sentence": "Her older brother studies medicine at a famous northern university.",
@@ -8278,7 +7741,6 @@
       "word": "Six",
       "translation": "Şeş",
       "meanings": [
-        "Şeş",
         "Altı rakamı",
         "Altı"
       ],
@@ -8292,7 +7754,6 @@
       "word": "Garden",
       "translation": "Bahçe",
       "meanings": [
-        "Bahçe",
         "Çiçeklerle uğraşmak",
         "Bahçede çalışmak"
       ],
@@ -8306,7 +7767,6 @@
       "word": "Meal",
       "translation": "Öğün",
       "meanings": [
-        "Öğün",
         "Yemek",
         "Sofra"
       ],
@@ -8320,7 +7780,6 @@
       "word": "Cost",
       "translation": "Mal olmak",
       "meanings": [
-        "Mal olmak",
         "Masraf",
         "Ücret"
       ],
@@ -8337,7 +7796,6 @@
       "word": "Sugar",
       "translation": "Şeker",
       "meanings": [
-        "Şeker",
         "Kompliman yapmak",
         "Şeker katmak"
       ],
@@ -8353,7 +7811,6 @@
       "word": "Century",
       "translation": "Asır",
       "meanings": [
-        "Asır",
         "Yüzyıl"
       ],
       "sentence": "Town workers built that stone bridge over a century ago.",
@@ -8368,7 +7825,6 @@
       "word": "Rule",
       "translation": "Hüküm sürmek",
       "meanings": [
-        "Hüküm sürmek",
         "Hükmetmek",
         "Kural"
       ],
@@ -8385,7 +7841,6 @@
       "word": "Sell",
       "translation": "Satılmak",
       "meanings": [
-        "Satılmak",
         "Satmak"
       ],
       "sentence": "Fresh red strawberries sell very fast at the Saturday market.",
@@ -8404,7 +7859,6 @@
       "word": "Statement",
       "translation": "İfade",
       "meanings": [
-        "İfade",
         "Söz",
         "Beyan"
       ],
@@ -8421,7 +7875,6 @@
       "word": "Evening",
       "translation": "Akşam",
       "meanings": [
-        "Akşam",
         "Son evreler"
       ],
       "sentence": "My parents watch the evening news together at seven o'clock.",
@@ -8434,7 +7887,6 @@
       "word": "Anyone",
       "translation": "Hiç kimse",
       "meanings": [
-        "Hiç kimse",
         "Kimse",
         "Herhangi bir kimse"
       ],
@@ -8448,7 +7900,6 @@
       "word": "Star",
       "translation": "Yıldız",
       "meanings": [
-        "Yıldız",
         "Yıldızlarla süslemek",
         "Başrolde oynatmak"
       ],
@@ -8464,9 +7915,7 @@
       "id": "A1-54-6",
       "word": "T-shirt",
       "translation": "Tişört",
-      "meanings": [
-        "Tişört"
-      ],
+      "meanings": [],
       "sentence": "Sam wore a clean white T-shirt to the summer park.",
       "synonyms": [
         "Jersey"
@@ -8479,7 +7928,6 @@
       "word": "Food",
       "translation": "Besin",
       "meanings": [
-        "Besin",
         "Yiyecek",
         "Gıda"
       ],
@@ -8495,7 +7943,6 @@
       "word": "Way",
       "translation": "Yol",
       "meanings": [
-        "Yol",
         "Taraf",
         "Tarz"
       ],
@@ -8512,7 +7959,6 @@
       "word": "Dad",
       "translation": "Babacığım",
       "meanings": [
-        "Babacığım",
         "Baba",
         "Babacık"
       ],
@@ -8529,7 +7975,6 @@
       "word": "Thirty",
       "translation": "Otuz sayısı (30, XXX)",
       "meanings": [
-        "Otuz sayısı (30, XXX)",
         "Otuz",
         "30"
       ],
@@ -8543,7 +7988,6 @@
       "word": "FALSE",
       "translation": "Takma",
       "meanings": [
-        "Takma",
         "Düzmece",
         "Sahte"
       ],
@@ -8562,7 +8006,6 @@
       "word": "Yellow",
       "translation": "Sarı",
       "meanings": [
-        "Sarı",
         "Sararmak",
         "Sarartmak"
       ],
@@ -8579,7 +8022,6 @@
       "word": "Who",
       "translation": "Kimi",
       "meanings": [
-        "Kimi",
         "Kim",
         "Kime"
       ],
@@ -8593,7 +8035,6 @@
       "word": "Class",
       "translation": "Ders",
       "meanings": [
-        "Ders",
         "Sınıf",
         "Saymak"
       ],
@@ -8610,7 +8051,6 @@
       "word": "Career",
       "translation": "Kariyer",
       "meanings": [
-        "Kariyer",
         "Hız yapmak",
         "Son hızda gitmek"
       ],
@@ -8626,7 +8066,6 @@
       "word": "Parent",
       "translation": "Ebeveynlik etmek",
       "meanings": [
-        "Ebeveynlik etmek",
         "Ata",
         "Soy"
       ],
@@ -8646,7 +8085,6 @@
       "word": "What",
       "translation": "Ne",
       "meanings": [
-        "Ne",
         "Neyi",
         "Hangi"
       ],
@@ -8660,7 +8098,6 @@
       "word": "Minute",
       "translation": "Dakika",
       "meanings": [
-        "Dakika",
         "Zabıt tutmak",
         "Tutanak tutmak"
       ],
@@ -8677,7 +8114,6 @@
       "word": "Dress",
       "translation": "Giyinmek",
       "meanings": [
-        "Giyinmek",
         "Giymek",
         "Giysi"
       ],
@@ -8696,7 +8132,6 @@
       "word": "Come",
       "translation": "Gelmek",
       "meanings": [
-        "Gelmek",
         "Gelip dayanmak"
       ],
       "sentence": "Our cousins always come to visit our farm in spring.",
@@ -8715,7 +8150,6 @@
       "word": "Passport",
       "translation": "Geçiş belgesi",
       "meanings": [
-        "Geçiş belgesi",
         "Taşıyıcısının kendisininkinden başka ülkelere seyahat etmesine imkan tanıyan kimlik belgesi",
         "Pasaport"
       ],
@@ -8729,7 +8163,6 @@
       "word": "Dinner",
       "translation": "Akşam yemeği",
       "meanings": [
-        "Akşam yemeği",
         "Yemek",
         "Günün esas yemeği"
       ],
@@ -8743,7 +8176,6 @@
       "word": "Mile",
       "translation": "Mil",
       "meanings": [
-        "Mil",
         "Mil uzaklık ölçü birimi 1609 m"
       ],
       "sentence": "The sandy public beach lies just one mile from here.",
@@ -8758,7 +8190,6 @@
       "word": "Box",
       "translation": "Kutu",
       "meanings": [
-        "Kutu",
         "Boks etmek",
         "Yumruk atmak"
       ],
@@ -8775,7 +8206,6 @@
       "word": "Cat",
       "translation": "Kedi",
       "meanings": [
-        "Kedi",
         "İstifra etmek",
         "Kusmak"
       ],
@@ -8792,7 +8222,6 @@
       "word": "Customer",
       "translation": "Müşteri",
       "meanings": [
-        "Müşteri",
         "Alıcı",
         "Tip"
       ],
@@ -8808,7 +8237,6 @@
       "word": "Hat",
       "translation": "Şapka",
       "meanings": [
-        "Şapka",
         "Başlık"
       ],
       "sentence": "Put on a wide straw hat under the midday sun.",
@@ -8823,7 +8251,6 @@
       "word": "Job",
       "translation": "Görev",
       "meanings": [
-        "Görev",
         "İş",
         "Kiraya vermek"
       ],
@@ -8840,7 +8267,6 @@
       "word": "Information",
       "translation": "Bilgi",
       "meanings": [
-        "Bilgi",
         "İlmi vukuf",
         "İddia"
       ],
@@ -8856,7 +8282,6 @@
       "word": "Decide",
       "translation": "Karar vermek",
       "meanings": [
-        "Karar vermek",
         "Belirlemek",
         "Azmetmek"
       ],
@@ -8872,9 +8297,7 @@
       "id": "A1-26-3",
       "word": "Internet",
       "translation": "İnternet",
-      "meanings": [
-        "İnternet"
-      ],
+      "meanings": [],
       "sentence": "Many students read helpful English stories on the internet daily.",
       "synonyms": [],
       "opposites": [],
@@ -8885,7 +8308,6 @@
       "word": "Friendly",
       "translation": "Arkadaş canlısı",
       "meanings": [
-        "Arkadaş canlısı",
         "Arkadaşça",
         "Cana yakın"
       ],
@@ -8904,7 +8326,6 @@
       "word": "Scientist",
       "translation": "Bilgin",
       "meanings": [
-        "Bilgin",
         "Bilim insanı",
         "Bilim adamı"
       ],
@@ -8918,7 +8339,6 @@
       "word": "During",
       "translation": "Zarfında",
       "meanings": [
-        "Zarfında",
         "Süresince",
         "Sırasında"
       ],
@@ -8932,7 +8352,6 @@
       "word": "Do",
       "translation": "Etmek",
       "meanings": [
-        "Etmek",
         "Yapmak"
       ],
       "sentence": "Always do your best work in every school art lesson.",
@@ -8948,7 +8367,6 @@
       "word": "Opposite",
       "translation": "Zıt",
       "meanings": [
-        "Zıt",
         "Aksi",
         "Karşıt"
       ],
@@ -8967,7 +8385,6 @@
       "word": "Breakfast",
       "translation": "Kahvaltı",
       "meanings": [
-        "Kahvaltı",
         "Kahvaltı etmek"
       ],
       "sentence": "We enjoy scrambled eggs and warm brown toast for breakfast.",
@@ -8980,7 +8397,6 @@
       "word": "Sleep",
       "translation": "Uyumak",
       "meanings": [
-        "Uyumak",
         "Uyku"
       ],
       "sentence": "Tired hikers sleep deeply inside their tents under tall pines.",
@@ -8996,9 +8412,7 @@
       "id": "A1-36-12",
       "word": "Onion",
       "translation": "Soğan",
-      "meanings": [
-        "Soğan"
-      ],
+      "meanings": [],
       "sentence": "Slice one fresh white onion for the hot lentil soup.",
       "synonyms": [],
       "opposites": [],
@@ -9009,7 +8423,6 @@
       "word": "Later",
       "translation": "Sonradan",
       "meanings": [
-        "Sonradan",
         "Sonra",
         "Sonraki"
       ],
@@ -9026,7 +8439,6 @@
       "word": "Tennis",
       "translation": "Tenis",
       "meanings": [
-        "Tenis",
         "Alantopu"
       ],
       "sentence": "Clara plays outdoor tennis with her cousin every sunny Saturday.",
@@ -9039,7 +8451,6 @@
       "word": "Neighbour",
       "translation": "Komşu",
       "meanings": [
-        "Komşu",
         "Komşu olmak",
         "Yaklaşmak"
       ],
@@ -9056,7 +8467,6 @@
       "word": "Phone",
       "translation": "Telefon etmek",
       "meanings": [
-        "Telefon etmek",
         "Telefon açmak",
         "Telefonlamak"
       ],
@@ -9073,7 +8483,6 @@
       "word": "Behind",
       "translation": "Ardındaki",
       "meanings": [
-        "Ardındaki",
         "Arkaya",
         "Geriye"
       ],
@@ -9090,7 +8499,6 @@
       "word": "Past",
       "translation": "Geçmiş",
       "meanings": [
-        "Geçmiş",
         "Geçmiş zaman",
         "Bir kimsenin geçmişi"
       ],
@@ -9109,9 +8517,7 @@
       "id": "A1-54-7",
       "word": "Tuesday",
       "translation": "Salı",
-      "meanings": [
-        "Salı"
-      ],
+      "meanings": [],
       "sentence": "Our school chess club meets every Tuesday at four o'clock.",
       "synonyms": [],
       "opposites": [],
@@ -9122,7 +8528,6 @@
       "word": "Sea",
       "translation": "Deniz",
       "meanings": [
-        "Deniz",
         "Okyanus",
         "Dalga"
       ],
@@ -9138,7 +8543,6 @@
       "word": "High",
       "translation": "Yüksek",
       "meanings": [
-        "Yüksek",
         "Direnmek",
         "Öfkelenmek"
       ],
@@ -9158,7 +8562,6 @@
       "word": "Young",
       "translation": "Genç",
       "meanings": [
-        "Genç",
         "Hayvan yavrusu",
         "Döl"
       ],
@@ -9178,7 +8581,6 @@
       "word": "Tired",
       "translation": "Argın",
       "meanings": [
-        "Argın",
         "Yorgun",
         "Yorgun düşmüş"
       ],
@@ -9197,7 +8599,6 @@
       "word": "Time",
       "translation": "Kez",
       "meanings": [
-        "Kez",
         "Kere",
         "Müddet"
       ],
@@ -9214,7 +8615,6 @@
       "word": "Prefer",
       "translation": "Tercih etmek",
       "meanings": [
-        "Tercih etmek",
         "Yeğlemek",
         "Yeğ tutmak"
       ],
@@ -9231,7 +8631,6 @@
       "word": "Hand",
       "translation": "El",
       "meanings": [
-        "El",
         "Yakalamak",
         "Uzatmak"
       ],
@@ -9248,7 +8647,6 @@
       "word": "By",
       "translation": "Geçecek biçimde",
       "meanings": [
-        "Geçecek biçimde",
         "Yakın",
         "Evde"
       ],
@@ -9265,7 +8663,6 @@
       "word": "Give",
       "translation": "Vermek",
       "meanings": [
-        "Vermek",
         "Bahşetmek"
       ],
       "sentence": "Please give this basket of fresh figs to Aunt Rose.",
@@ -9283,7 +8680,6 @@
       "word": "Die",
       "translation": "Ölmek",
       "meanings": [
-        "Ölmek",
         "Çenesi atmak",
         "Kandilin yağı tükenmek"
       ],
@@ -9300,7 +8696,6 @@
       "word": "South",
       "translation": "Güney",
       "meanings": [
-        "Güney",
         "Cenup",
         "Lodos"
       ],
@@ -9316,7 +8711,6 @@
       "word": "Video",
       "translation": "Video terminal",
       "meanings": [
-        "Video terminal",
         "Ekran",
         "Video filmi"
       ],
@@ -9332,7 +8726,6 @@
       "word": "Tall",
       "translation": "Uzun",
       "meanings": [
-        "Uzun",
         "Yüksek",
         "Uzun boylu"
       ],
@@ -9350,9 +8743,7 @@
       "id": "A1-57-4",
       "word": "Wednesday",
       "translation": "Çarşamba",
-      "meanings": [
-        "Çarşamba"
-      ],
+      "meanings": [],
       "sentence": "Fresh fish arrives at the harbour market every Wednesday morning.",
       "synonyms": [],
       "opposites": [],
@@ -9363,7 +8754,6 @@
       "word": "Reading",
       "translation": "Okuma",
       "meanings": [
-        "Okuma",
         "Mana",
         "Yorum"
       ],
@@ -9380,7 +8770,6 @@
       "word": "Send",
       "translation": "Yollamak",
       "meanings": [
-        "Yollamak",
         "Göndermek"
       ],
       "sentence": "Did you send a thank-you note to Uncle Peter yesterday?",
@@ -9396,7 +8785,6 @@
       "word": "Finish",
       "translation": "Sona ermek",
       "meanings": [
-        "Sona ermek",
         "Bitirmek",
         "Bitmek"
       ],
@@ -9416,7 +8804,6 @@
       "word": "Actress",
       "translation": "Oyuncu",
       "meanings": [
-        "Oyuncu",
         "Artist",
         "Aktris"
       ],
@@ -9430,7 +8817,6 @@
       "word": "Another",
       "translation": "Öbür",
       "meanings": [
-        "Öbür",
         "Başka",
         "İkinci bir"
       ],
@@ -9447,7 +8833,6 @@
       "word": "Too",
       "translation": "Gereğinden çok",
       "meanings": [
-        "Gereğinden çok",
         "Çok",
         "Aşırı"
       ],
@@ -9464,7 +8849,6 @@
       "word": "Conversation",
       "translation": "Konuşma",
       "meanings": [
-        "Konuşma",
         "Sohbet",
         "Muhabbet"
       ],
@@ -9478,7 +8862,6 @@
       "word": "Share",
       "translation": "Paylaşmak",
       "meanings": [
-        "Paylaşmak",
         "Hisse",
         "Pay"
       ],
@@ -9494,9 +8877,7 @@
       "id": "A1-51-2",
       "word": "Television",
       "translation": "Televizyon",
-      "meanings": [
-        "Televizyon"
-      ],
+      "meanings": [],
       "sentence": "Switch off the living room television before bedtime tonight, please.",
       "synonyms": [
         "Video"
@@ -9509,7 +8890,6 @@
       "word": "Imagine",
       "translation": "Hayal etmek",
       "meanings": [
-        "Hayal etmek",
         "Sanmak",
         "Kafasında canlandırmak"
       ],
@@ -9526,7 +8906,6 @@
       "word": "Out",
       "translation": "Çıkış",
       "meanings": [
-        "Çıkış",
         "Dışarıda",
         "Dışarı"
       ],
@@ -9545,7 +8924,6 @@
       "word": "Useful",
       "translation": "Faydalı",
       "meanings": [
-        "Faydalı",
         "Yararlı",
         "Kullanışlı"
       ],
@@ -9564,7 +8942,6 @@
       "word": "Match",
       "translation": "Eşleştirmek",
       "meanings": [
-        "Eşleştirmek",
         "Eşlemek",
         "Eş"
       ],
@@ -9583,7 +8960,6 @@
       "word": "Like",
       "translation": "Beğenmek",
       "meanings": [
-        "Beğenmek",
         "Hoşlanmak",
         "Sevmek"
       ],
@@ -9603,7 +8979,6 @@
       "word": "Better",
       "translation": "Daha iyi",
       "meanings": [
-        "Daha iyi",
         "İyileştirmek",
         "Islah etmek"
       ],
@@ -9623,7 +8998,6 @@
       "word": "It",
       "translation": "Ona",
       "meanings": [
-        "Ona",
         "İlişki",
         "Ebe (oyunlarda)"
       ],
@@ -9637,7 +9011,6 @@
       "word": "Wear",
       "translation": "Giymek",
       "meanings": [
-        "Giymek",
         "Takmak",
         "Aşındırmak"
       ],
@@ -9654,7 +9027,6 @@
       "word": "Maybe",
       "translation": "Belki",
       "meanings": [
-        "Belki",
         "Belki de"
       ],
       "sentence": "Maybe snow will fall on the quiet hills tonight.",
@@ -9670,7 +9042,6 @@
       "word": "Once",
       "translation": "Bir kere",
       "meanings": [
-        "Bir kere",
         "Bir kez",
         "Birkez"
       ],
@@ -9687,7 +9058,6 @@
       "word": "Mum",
       "translation": "Maske ile oynamak",
       "meanings": [
-        "Maske ile oynamak",
         "Kasımpatı",
         "Hanımefendi"
       ],
@@ -9704,7 +9074,6 @@
       "word": "Into",
       "translation": "İçine",
       "meanings": [
-        "İçine",
         "Şekline",
         "Biçimine"
       ],
@@ -9718,7 +9087,6 @@
       "word": "Hobby",
       "translation": "Hobi",
       "meanings": [
-        "Hobi",
         "Şahin",
         "Merak"
       ],
@@ -9732,7 +9100,6 @@
       "word": "Teenager",
       "translation": "On üç ile on dokuz yaşlar arasındaki kimse",
       "meanings": [
-        "On üç ile on dokuz yaşlar arasındaki kimse",
         "Delikanlı",
         "Yeniyetme"
       ],
@@ -9748,7 +9115,6 @@
       "word": "Guess",
       "translation": "Tahmin etmek",
       "meanings": [
-        "Tahmin etmek",
         "Tahmin",
         "Sanmak"
       ],
@@ -9765,7 +9131,6 @@
       "word": "Desk",
       "translation": "Çalışma masası",
       "meanings": [
-        "Çalışma masası",
         "Okul sırası",
         "Kürsü"
       ],
@@ -9779,7 +9144,6 @@
       "word": "Order",
       "translation": "Sipariş vermek",
       "meanings": [
-        "Sipariş vermek",
         "Emretmek",
         "Buyurmak"
       ],
@@ -9795,9 +9159,7 @@
       "id": "A1-33-13",
       "word": "Museum",
       "translation": "Müze",
-      "meanings": [
-        "Müze"
-      ],
+      "meanings": [],
       "sentence": "Old steam trains stand inside the railway museum near York.",
       "synonyms": [],
       "opposites": [],
@@ -9808,7 +9170,6 @@
       "word": "Project",
       "translation": "Proje",
       "meanings": [
-        "Proje",
         "İz düşürmek",
         "Planını çizmek"
       ],
@@ -9825,7 +9186,6 @@
       "word": "Together",
       "translation": "Birlikte",
       "meanings": [
-        "Birlikte",
         "Beraber",
         "Kuyruk (kimse)"
       ],
@@ -9842,7 +9202,6 @@
       "word": "Twenty",
       "translation": "Yirmi",
       "meanings": [
-        "Yirmi",
         "Yirmi sayısı (20, XX)",
         "20"
       ],
@@ -9858,7 +9217,6 @@
       "word": "Sure",
       "translation": "Emin",
       "meanings": [
-        "Emin",
         "Elbette",
         "Soruşturmak"
       ],
@@ -9877,7 +9235,6 @@
       "word": "Airport",
       "translation": "Havalimanı",
       "meanings": [
-        "Havalimanı",
         "Havaalanı",
         "Hava limanı"
       ],
@@ -9891,7 +9248,6 @@
       "word": "Really",
       "translation": "Hakikaten",
       "meanings": [
-        "Hakikaten",
         "Gerçekten",
         "Cidden"
       ],
@@ -9908,7 +9264,6 @@
       "word": "Flight",
       "translation": "Uçuş",
       "meanings": [
-        "Uçuş",
         "Uçmak",
         "Yağmur (kurşun, ok vb)"
       ],
@@ -9925,7 +9280,6 @@
       "word": "Stop",
       "translation": "Durmak",
       "meanings": [
-        "Durmak",
         "Durdurmak",
         "Dinmek"
       ],
@@ -9945,7 +9299,6 @@
       "word": "Toilet",
       "translation": "Hela",
       "meanings": [
-        "Hela",
         "Tuvalet",
         "Makyaj"
       ],
@@ -9962,7 +9315,6 @@
       "word": "Born",
       "translation": "Doğan",
       "meanings": [
-        "Doğan",
         "Doğuştan",
         "Doğmuş"
       ],
@@ -9979,7 +9331,6 @@
       "word": "Help",
       "translation": "Yardım etmek",
       "meanings": [
-        "Yardım etmek",
         "Yardım",
         "Muavenet etmek"
       ],
@@ -9996,7 +9347,6 @@
       "word": "Enough",
       "translation": "Kafi",
       "meanings": [
-        "Kafi",
         "Yeterli",
         "Yeter"
       ],
@@ -10013,7 +9363,6 @@
       "word": "The",
       "translation": "Belirli durumlarda isimden önce kullanılır",
       "meanings": [
-        "Belirli durumlarda isimden önce kullanılır",
         "Belli bir objeyi/kişiyi/yeri nitelemek için kullanılır"
       ],
       "sentence": "Pass the salt shaker across the wooden kitchen table, please.",
@@ -10026,7 +9375,6 @@
       "word": "Happy",
       "translation": "Sevinçli",
       "meanings": [
-        "Sevinçli",
         "Mutlu",
         "Çakırkeyif"
       ],
@@ -10045,7 +9393,6 @@
       "word": "Meaning",
       "translation": "Mana",
       "meanings": [
-        "Mana",
         "Meal",
         "Anlam"
       ],
@@ -10062,7 +9409,6 @@
       "word": "Final",
       "translation": "Final",
       "meanings": [
-        "Final",
         "Nihai",
         "Kesin"
       ],
@@ -10079,7 +9425,6 @@
       "word": "Terrible",
       "translation": "Berbat",
       "meanings": [
-        "Berbat",
         "Korkunç",
         "Müthiş"
       ],
@@ -10096,7 +9441,6 @@
       "word": "Before",
       "translation": "Evvel",
       "meanings": [
-        "Evvel",
         "Önce",
         "Daha önce"
       ],
@@ -10113,7 +9457,6 @@
       "word": "Wife",
       "translation": "Kocanın eşi",
       "meanings": [
-        "Kocanın eşi",
         "Hanım",
         "Karı"
       ],
@@ -10129,7 +9472,6 @@
       "word": "Two",
       "translation": "İki",
       "meanings": [
-        "İki",
         "İskambilde ikili",
         "İki rakamı"
       ],
@@ -10143,7 +9485,6 @@
       "word": "Read",
       "translation": "Okumak",
       "meanings": [
-        "Okumak",
         "Read (sounds like \"red\") - read (sounds like \"red\")",
         "Çözmek"
       ],
@@ -10160,7 +9501,6 @@
       "word": "Turn",
       "translation": "Dönmek",
       "meanings": [
-        "Dönmek",
         "Döndürmek",
         "Çevirmek"
       ],
@@ -10177,7 +9517,6 @@
       "word": "Fall",
       "translation": "İnmek",
       "meanings": [
-        "İnmek",
         "Düşmek",
         "Güz"
       ],
@@ -10197,7 +9536,6 @@
       "word": "Cold",
       "translation": "Soğukluk",
       "meanings": [
-        "Soğukluk",
         "Soğukkanlı",
         "Soğuk"
       ],
@@ -10217,7 +9555,6 @@
       "word": "Fill",
       "translation": "Doldurmak",
       "meanings": [
-        "Doldurmak",
         "Kaplamak",
         "Şişirmek"
       ],
@@ -10237,7 +9574,6 @@
       "word": "Think",
       "translation": "Sanmak",
       "meanings": [
-        "Sanmak",
         "Düşünmek"
       ],
       "sentence": "I think those blue mittens belong to your cousin Lucy.",
@@ -10256,7 +9592,6 @@
       "word": "February",
       "translation": "Şubat",
       "meanings": [
-        "Şubat",
         "Yılın ikinci ayı",
         "Gücük ay"
       ],
@@ -10270,7 +9605,6 @@
       "word": "Real",
       "translation": "Hakiki",
       "meanings": [
-        "Hakiki",
         "Gerçek",
         "Taşınmaz"
       ],
@@ -10289,7 +9623,6 @@
       "word": "Cannot",
       "translation": "Edememek",
       "meanings": [
-        "Edememek",
         "Yapamamak",
         "Yetersizlik ya da izin vermemeyi anlatan olumsuz yardımcı fiil"
       ],
@@ -10303,7 +9636,6 @@
       "word": "Text",
       "translation": "Metin",
       "meanings": [
-        "Metin",
         "Mesaj atmak (cepten)",
         "Parça"
       ],
@@ -10317,7 +9649,6 @@
       "word": "Section",
       "translation": "Kesit",
       "meanings": [
-        "Kesit",
         "Bölüm",
         "Kısım"
       ],
@@ -10334,7 +9665,6 @@
       "word": "Bill",
       "translation": "Senet",
       "meanings": [
-        "Senet",
         "Fatura",
         "İlan etmek"
       ],
@@ -10351,7 +9681,6 @@
       "word": "Problem",
       "translation": "Problem",
       "meanings": [
-        "Problem",
         "Mesele",
         "Sorun"
       ],
@@ -10368,7 +9697,6 @@
       "word": "Plane",
       "translation": "Düzlemek",
       "meanings": [
-        "Düzlemek",
         "Düz (yüzey)",
         "Düzlem"
       ],
@@ -10385,7 +9713,6 @@
       "word": "Carrot",
       "translation": "Kızıl saç",
       "meanings": [
-        "Kızıl saç",
         "Havuç",
         "Ödül/teşvik"
       ],
@@ -10399,7 +9726,6 @@
       "word": "Downstairs",
       "translation": "Aşağı katta",
       "meanings": [
-        "Aşağı katta",
         "Altkat",
         "Alt kat"
       ],
@@ -10417,7 +9743,6 @@
       "word": "Exercise",
       "translation": "Alıştırma yapmak",
       "meanings": [
-        "Alıştırma yapmak",
         "Egzersiz yapmak",
         "Egzersiz"
       ],
@@ -10434,7 +9759,6 @@
       "word": "Dialogue",
       "translation": "Diyalog",
       "meanings": [
-        "Diyalog",
         "Karşılıklı konuşma",
         "Konuşma"
       ],
@@ -10448,7 +9772,6 @@
       "word": "Pair",
       "translation": "Çift",
       "meanings": [
-        "Çift",
         "Eşleştirmek",
         "Eşlemek"
       ],
@@ -10465,7 +9788,6 @@
       "word": "Party",
       "translation": "Taraf",
       "meanings": [
-        "Taraf",
         "Parti",
         "(parti yaparak) kutlamak"
       ],
@@ -10481,7 +9803,6 @@
       "word": "Milk",
       "translation": "Süt",
       "meanings": [
-        "Süt",
         "Süt vermek (inek)",
         "Faydalanmak"
       ],
@@ -10495,7 +9816,6 @@
       "word": "After",
       "translation": "Sonra",
       "meanings": [
-        "Sonra",
         "Öğleden sonra",
         "Sonra gelen"
       ],
@@ -10512,7 +9832,6 @@
       "word": "Of",
       "translation": "Karşı",
       "meanings": [
-        "Karşı",
         "Olan",
         "Hakkında"
       ],
@@ -10526,7 +9845,6 @@
       "word": "Fifth",
       "translation": "Beşinci",
       "meanings": [
-        "Beşinci",
         "Beşte bir",
         "Beşi"
       ],
@@ -10542,7 +9860,6 @@
       "word": "Even",
       "translation": "Düzgün",
       "meanings": [
-        "Düzgün",
         "Düz",
         "Pürüzsüz"
       ],
@@ -10561,7 +9878,6 @@
       "word": "Wall",
       "translation": "Duvar",
       "meanings": [
-        "Duvar",
         "Tecrit etmek",
         "Ayırmak"
       ],
@@ -10577,7 +9893,6 @@
       "word": "Lie",
       "translation": "Yatmak",
       "meanings": [
-        "Yatmak",
         "Uzanmak",
         "Yalan söylemek"
       ],
@@ -10597,7 +9912,6 @@
       "word": "Afternoon",
       "translation": "Öğleden sonra",
       "meanings": [
-        "Öğleden sonra",
         "Bir şeyin orta ve son bölümü",
         "Son kısım"
       ],
@@ -10611,7 +9925,6 @@
       "word": "About",
       "translation": "Hemen hemen",
       "meanings": [
-        "Hemen hemen",
         "Aşağı yukarı",
         "Yaklaşık"
       ],
@@ -10628,7 +9941,6 @@
       "word": "Welcome",
       "translation": "Hoş geldiniz",
       "meanings": [
-        "Hoş geldiniz",
         "Hoş geldin",
         "Hoş karşılamak"
       ],
@@ -10645,7 +9957,6 @@
       "word": "Film",
       "translation": "Film",
       "meanings": [
-        "Film",
         "Zar vb kaplamak",
         "Filme almak"
       ],
@@ -10662,7 +9973,6 @@
       "word": "One",
       "translation": "Bir",
       "meanings": [
-        "Bir",
         "Tek",
         "Biri"
       ],
@@ -10678,7 +9988,6 @@
       "word": "Seventeen",
       "translation": "XVII",
       "meanings": [
-        "XVII",
         "On yedi sayısı",
         "On yedi"
       ],
@@ -10692,7 +10001,6 @@
       "word": "Night",
       "translation": "Gece",
       "meanings": [
-        "Gece",
         "Tün",
         "Karanlık"
       ],
@@ -10711,7 +10019,6 @@
       "word": "Phrase",
       "translation": "İfade etmek",
       "meanings": [
-        "İfade etmek",
         "Uygun sözcük ve cümlelerle ifade etmek",
         "Cümle veya sözcüklerle anlatmak"
       ],
@@ -10728,7 +10035,6 @@
       "word": "Outside",
       "translation": "Dıştan",
       "meanings": [
-        "Dıştan",
         "Dışarı",
         "Dışarısı"
       ],
@@ -10748,7 +10054,6 @@
       "word": "Number",
       "translation": "Numaralamak",
       "meanings": [
-        "Numaralamak",
         "Saymak",
         "Sayı"
       ],
@@ -10765,7 +10070,6 @@
       "word": "Call",
       "translation": "Çağırmak",
       "meanings": [
-        "Çağırmak",
         "Telefon açmak",
         "Telefon etmek"
       ],
@@ -10784,7 +10088,6 @@
       "word": "Possible",
       "translation": "Olabilir",
       "meanings": [
-        "Olabilir",
         "Olanaklı",
         "Muhtemel"
       ],
@@ -10803,7 +10106,6 @@
       "word": "Be",
       "translation": "Bulunmak",
       "meanings": [
-        "Bulunmak",
         "Olmak",
         "Var olmak"
       ],
@@ -10821,9 +10123,7 @@
       "id": "A1-60-8",
       "word": "Rainbow",
       "translation": "Gökkuşağı",
-      "meanings": [
-        "Gökkuşağı"
-      ],
+      "meanings": [],
       "sentence": "Children pointed joyfully at a double rainbow over the harbour.",
       "synonyms": [],
       "opposites": [],
@@ -10834,7 +10134,6 @@
       "word": "Popular",
       "translation": "Popüler",
       "meanings": [
-        "Popüler",
         "Halkın kesesine elverişli",
         "Halka hitap eden"
       ],
@@ -10851,7 +10150,6 @@
       "word": "August",
       "translation": "Ağustos",
       "meanings": [
-        "Ağustos",
         "Yılın sekizinci ayı",
         "Ağustos ayı"
       ],
@@ -10868,7 +10166,6 @@
       "word": "Late",
       "translation": "Gecikmiş",
       "meanings": [
-        "Gecikmiş",
         "Geç",
         "Her zamanki"
       ],
@@ -10888,7 +10185,6 @@
       "word": "Quite",
       "translation": "Epeyce",
       "meanings": [
-        "Epeyce",
         "Pek",
         "Epey"
       ],
@@ -10904,7 +10200,6 @@
       "word": "Pig",
       "translation": "Domuz",
       "meanings": [
-        "Domuz",
         "Pislik içinde yaşamak",
         "Yavrulamak (domuz)"
       ],
@@ -10921,7 +10216,6 @@
       "word": "Idea",
       "translation": "Fikir",
       "meanings": [
-        "Fikir",
         "Düşünce",
         "Sanı"
       ],
@@ -10938,7 +10232,6 @@
       "word": "Us",
       "translation": "Biz",
       "meanings": [
-        "Biz",
         "Abd",
         "Bizi"
       ],
@@ -10954,7 +10247,6 @@
       "word": "Radio",
       "translation": "Radyo",
       "meanings": [
-        "Radyo",
         "Telsiz",
         "Telsizle haber vermek"
       ],
@@ -10970,7 +10262,6 @@
       "word": "Walk",
       "translation": "Yürümek",
       "meanings": [
-        "Yürümek",
         "Dolaşmak",
         "Yürüyerek gitmek"
       ],
@@ -10988,7 +10279,6 @@
       "word": "Group",
       "translation": "Grup",
       "meanings": [
-        "Grup",
         "Gruplandırmak",
         "Toplanmak"
       ],
@@ -11005,7 +10295,6 @@
       "word": "Often",
       "translation": "Sık sık",
       "meanings": [
-        "Sık sık",
         "Çoğu kez",
         "Sık"
       ],
@@ -11025,7 +10314,6 @@
       "word": "Door",
       "translation": "Kapı",
       "meanings": [
-        "Kapı",
         "Eşik"
       ],
       "sentence": "Someone knocked politely twice upon the heavy green cottage door.",
@@ -11040,7 +10328,6 @@
       "word": "Sad",
       "translation": "Hüzünlü",
       "meanings": [
-        "Hüzünlü",
         "Mahzun",
         "Üzücü"
       ],
@@ -11060,7 +10347,6 @@
       "word": "Mistake",
       "translation": "Yanılgı",
       "meanings": [
-        "Yanılgı",
         "Hata",
         "Yanlış"
       ],
@@ -11077,7 +10363,6 @@
       "word": "Sing",
       "translation": "Söylemek",
       "meanings": [
-        "Söylemek",
         "Ötmek",
         "Şarkı söylemek"
       ],
@@ -11093,7 +10378,6 @@
       "word": "Team",
       "translation": "Takım",
       "meanings": [
-        "Takım",
         "Ekip",
         "Takım halinde yapmak"
       ],
@@ -11107,7 +10391,6 @@
       "word": "Flat",
       "translation": "Düz yüzey",
       "meanings": [
-        "Düz yüzey",
         "Daire",
         "Yassı"
       ],
@@ -11127,7 +10410,6 @@
       "word": "Day",
       "translation": "Gün",
       "meanings": [
-        "Gün",
         "Dönem",
         "Gündüz"
       ],
@@ -11144,7 +10426,6 @@
       "word": "Fantastic",
       "translation": "Fantastik",
       "meanings": [
-        "Fantastik",
         "Şahane",
         "Harika"
       ],
@@ -11161,7 +10442,6 @@
       "word": "Fine",
       "translation": "Ceza kesmek",
       "meanings": [
-        "Ceza kesmek",
         "Para cezası",
         "Hoş"
       ],
@@ -11180,7 +10460,6 @@
       "word": "Hungry",
       "translation": "Acıkmış",
       "meanings": [
-        "Acıkmış",
         "Aç",
         "İstekli"
       ],
@@ -11196,7 +10475,6 @@
       "word": "Down",
       "translation": "Aşağıya doğru",
       "meanings": [
-        "Aşağıya doğru",
         "Aşağı",
         "Alaşağı etmek"
       ],
@@ -11216,7 +10494,6 @@
       "word": "Practice",
       "translation": "Uygulamak",
       "meanings": [
-        "Uygulamak",
         "Alıştırma yapmak",
         "Yapmak"
       ],
@@ -11233,7 +10510,6 @@
       "word": "Make",
       "translation": "Yapmak",
       "meanings": [
-        "Yapmak",
         "Katetmek"
       ],
       "sentence": "Let us make warm pumpkin soup for our grandparents tonight.",
@@ -11251,7 +10527,6 @@
       "word": "Now",
       "translation": "Şimdi",
       "meanings": [
-        "Şimdi",
         "Halen",
         "Derhal"
       ],
@@ -11268,7 +10543,6 @@
       "word": "Interest",
       "translation": "İlgilendirmek",
       "meanings": [
-        "İlgilendirmek",
         "Çıkar",
         "Faiz"
       ],
@@ -11288,8 +10562,6 @@
       "word": "That",
       "translation": "Şu",
       "meanings": [
-        "Şu",
-        "O",
         "O kadar"
       ],
       "sentence": "That is my uncle's wooden fishing boat beside the pier.",
@@ -11302,7 +10574,6 @@
       "word": "Much",
       "translation": "Fazla",
       "meanings": [
-        "Fazla",
         "Çok",
         "Çok şey"
       ],
@@ -11319,7 +10590,6 @@
       "word": "Ninety",
       "translation": "Doksan sayısı (90)",
       "meanings": [
-        "Doksan sayısı (90)",
         "Doksan",
         "90"
       ],
@@ -11333,7 +10603,6 @@
       "word": "How",
       "translation": "Nasıl",
       "meanings": [
-        "Nasıl",
         "Yapma yöntemi",
         "Yapma tarzı"
       ],
@@ -11347,7 +10616,6 @@
       "word": "Business",
       "translation": "İşletme",
       "meanings": [
-        "İşletme",
         "İş",
         "İş kuruluşu"
       ],
@@ -11364,7 +10632,6 @@
       "word": "May",
       "translation": "Mayıs ayı",
       "meanings": [
-        "Mayıs ayı",
         "Mayıs",
         "Mümkün olmak"
       ],
@@ -11381,7 +10648,6 @@
       "word": "Classroom",
       "translation": "Sınıf",
       "meanings": [
-        "Sınıf",
         "Dershane",
         "Derslik"
       ],
@@ -11395,7 +10661,6 @@
       "word": "Teacher",
       "translation": "Öğretmen",
       "meanings": [
-        "Öğretmen",
         "Hoca"
       ],
       "sentence": "Our music teacher played lively folk tunes on her violin.",
@@ -11410,7 +10675,6 @@
       "word": "Market",
       "translation": "Çarşı",
       "meanings": [
-        "Çarşı",
         "Pazar",
         "Piyasa"
       ],
@@ -11424,7 +10688,6 @@
       "word": "Clothes",
       "translation": "Giysi",
       "meanings": [
-        "Giysi",
         "Elbise",
         "Esvap"
       ],
@@ -11441,7 +10704,6 @@
       "word": "Light",
       "translation": "Aydınlık",
       "meanings": [
-        "Aydınlık",
         "Nur",
         "Işık"
       ],
@@ -11461,7 +10723,6 @@
       "word": "Cheese",
       "translation": "Peynir",
       "meanings": [
-        "Peynir",
         "Peynir kalıbı",
         "Meyve konservesi"
       ],
@@ -11475,7 +10736,6 @@
       "word": "Agree",
       "translation": "Aynı fikirde olmak",
       "meanings": [
-        "Aynı fikirde olmak",
         "Anlaşmak",
         "Razı olmak"
       ],
@@ -11494,7 +10754,6 @@
       "word": "Learn",
       "translation": "Öğrenmek",
       "meanings": [
-        "Öğrenmek",
         "İşitmek"
       ],
       "sentence": "Clever puppies learn simple hand signals quickly with tasty treats.",
@@ -11510,7 +10769,6 @@
       "word": "July",
       "translation": "Temmuz",
       "meanings": [
-        "Temmuz",
         "Yılın yedinci ayı",
         "Temmuz ayı"
       ],
@@ -11524,7 +10782,6 @@
       "word": "Pen",
       "translation": "Kalem",
       "meanings": [
-        "Kalem",
         "Hapsetmek",
         "Kaleme almak"
       ],
@@ -11540,7 +10797,6 @@
       "word": "Visitor",
       "translation": "Ziyaretçi",
       "meanings": [
-        "Ziyaretçi",
         "Ziyarete giden kimse",
         "Zair"
       ],
@@ -11554,7 +10810,6 @@
       "word": "Design",
       "translation": "Dizayn etmek",
       "meanings": [
-        "Dizayn etmek",
         "Tasarlamak",
         "Tasarım"
       ],
@@ -11571,7 +10826,6 @@
       "word": "Important",
       "translation": "Mühim",
       "meanings": [
-        "Mühim",
         "Önemli",
         "Gururlu"
       ],
@@ -11590,7 +10844,6 @@
       "word": "Fourteen",
       "translation": "On dört sayısı",
       "meanings": [
-        "On dört sayısı",
         "XIV",
         "On dört"
       ],
@@ -11604,7 +10857,6 @@
       "word": "Spelling",
       "translation": "Yazım",
       "meanings": [
-        "Yazım",
         "Yazılış",
         "İmla"
       ],
@@ -11618,7 +10870,6 @@
       "word": "Student",
       "translation": "Öğrenci",
       "meanings": [
-        "Öğrenci",
         "Talebe",
         "Mektepli"
       ],
@@ -11635,7 +10886,6 @@
       "word": "Waiter",
       "translation": "Garson",
       "meanings": [
-        "Garson",
         "Erkek garson"
       ],
       "sentence": "A cheerful waiter served warm garlic bread at our table.",
@@ -11650,7 +10900,6 @@
       "word": "Hair",
       "translation": "Tüy",
       "meanings": [
-        "Tüy",
         "Kıl",
         "Saç"
       ],
@@ -11664,7 +10913,6 @@
       "word": "Cook",
       "translation": "Yemek pişirmek",
       "meanings": [
-        "Yemek pişirmek",
         "Pişirmek",
         "Aşçı"
       ],
@@ -11681,7 +10929,6 @@
       "word": "They",
       "translation": "Onlar",
       "meanings": [
-        "Onlar",
         "Kendileri"
       ],
       "sentence": "They hung colourful paper lanterns between two tall garden oaks.",
@@ -11694,7 +10941,6 @@
       "word": "Artist",
       "translation": "Artist",
       "meanings": [
-        "Artist",
         "Sanatkar",
         "Sanatçı"
       ],
@@ -11708,7 +10954,6 @@
       "word": "Mountain",
       "translation": "Dağ",
       "meanings": [
-        "Dağ",
         "Yığın",
         "Cebel"
       ],
@@ -11721,9 +10966,7 @@
       "id": "A1-45-3",
       "word": "September",
       "translation": "Eylül",
-      "meanings": [
-        "Eylül"
-      ],
+      "meanings": [],
       "sentence": "Orchard apples turn crisp and sweet in early September sunshine.",
       "synonyms": [],
       "opposites": [],
@@ -11734,7 +10977,6 @@
       "word": "Repeat",
       "translation": "Yinelemek",
       "meanings": [
-        "Yinelemek",
         "Tekrarlamak",
         "Tekerrür etmek"
       ],
@@ -11751,7 +10993,6 @@
       "word": "You",
       "translation": "Siz",
       "meanings": [
-        "Siz",
         "Sen",
         "Seni"
       ],
@@ -11765,7 +11006,6 @@
       "word": "Weather",
       "translation": "Hava",
       "meanings": [
-        "Hava",
         "Hava durumu",
         "Yalpalamak"
       ],
@@ -11782,7 +11022,6 @@
       "word": "Perfect",
       "translation": "Kusursuz",
       "meanings": [
-        "Kusursuz",
         "Mükemmel",
         "Mükemmelleştirmek"
       ],
@@ -11799,7 +11038,6 @@
       "word": "Coffee",
       "translation": "Kahve",
       "meanings": [
-        "Kahve",
         "Kahvehane",
         "Kıraathane"
       ],
@@ -11816,7 +11054,6 @@
       "word": "Try",
       "translation": "Denemek",
       "meanings": [
-        "Denemek",
         "Deneme",
         "Yoklamak"
       ],
@@ -11833,7 +11070,6 @@
       "word": "Old",
       "translation": "Eskimiş",
       "meanings": [
-        "Eskimiş",
         "Yaşlı",
         "Eski"
       ],
@@ -11853,7 +11089,6 @@
       "word": "Pencil",
       "translation": "Kalem",
       "meanings": [
-        "Kalem",
         "Kurşunkalem",
         "Kurşunkalemle çizmek"
       ],
@@ -11867,7 +11102,6 @@
       "word": "Room",
       "translation": "Oda",
       "meanings": [
-        "Oda",
         "Oturmak",
         "Kalmak"
       ],
@@ -11883,9 +11117,7 @@
       "id": "A1-47-9",
       "word": "Something",
       "translation": "Bir şey",
-      "meanings": [
-        "Bir şey"
-      ],
+      "meanings": [],
       "sentence": "Grandma hid something delicious inside the woven picnic basket today.",
       "synonyms": [
         "Entity"
@@ -11900,7 +11132,6 @@
       "word": "Chart",
       "translation": "Çizelge",
       "meanings": [
-        "Çizelge",
         "Göstermek",
         "Haritaya almak"
       ],
@@ -11914,7 +11145,6 @@
       "word": "Over",
       "translation": "Bitmiş",
       "meanings": [
-        "Bitmiş",
         "Üzerine",
         "Üstüne"
       ],
@@ -11931,7 +11161,6 @@
       "word": "Large",
       "translation": "İri",
       "meanings": [
-        "İri",
         "Geniş",
         "Büyük"
       ],
@@ -11951,7 +11180,6 @@
       "word": "Subject",
       "translation": "Ders",
       "meanings": [
-        "Ders",
         "Özne",
         "Konu"
       ],
@@ -11968,7 +11196,6 @@
       "word": "Model",
       "translation": "Model",
       "meanings": [
-        "Model",
         "Manken",
         "Modellik etmek"
       ],
@@ -11985,7 +11212,6 @@
       "word": "Them",
       "translation": "Onlara",
       "meanings": [
-        "Onlara",
         "Onları"
       ],
       "sentence": "Two robins landed nearby, so Grandpa tossed breadcrumbs to them.",
@@ -11998,7 +11224,6 @@
       "word": "Blue",
       "translation": "Mavi",
       "meanings": [
-        "Mavi",
         "Çarçur etmek",
         "Har vurup harman savurmak"
       ],
@@ -12015,7 +11240,6 @@
       "word": "Half",
       "translation": "Yarım",
       "meanings": [
-        "Yarım",
         "Yarı",
         "Devre"
       ],
@@ -12031,7 +11255,6 @@
       "word": "For",
       "translation": "İçin",
       "meanings": [
-        "İçin",
         "Yönünden",
         "Zarfında"
       ],
@@ -12045,7 +11268,6 @@
       "word": "Interested",
       "translation": "Alakalı",
       "meanings": [
-        "Alakalı",
         "İlgili",
         "Hissedar"
       ],
@@ -12062,7 +11284,6 @@
       "word": "Report",
       "translation": "Haber vermek",
       "meanings": [
-        "Haber vermek",
         "Rapor etmek",
         "İhbar etmek"
       ],
@@ -12079,7 +11300,6 @@
       "word": "More",
       "translation": "Daha fazla",
       "meanings": [
-        "Daha fazla",
         "Daha",
         "Fazla şey"
       ],
@@ -12098,7 +11318,6 @@
       "word": "Concert",
       "translation": "Konser",
       "meanings": [
-        "Konser",
         "Anlaşmak",
         "Birlikte hareket etmek"
       ],
@@ -12112,7 +11331,6 @@
       "word": "Foot",
       "translation": "Ayak",
       "meanings": [
-        "Ayak",
         "Hesaplamak",
         "Çıkarmak"
       ],
@@ -12131,7 +11349,6 @@
       "word": "Front",
       "translation": "Yönelmek",
       "meanings": [
-        "Yönelmek",
         "Ön",
         "Cephe"
       ],
@@ -12151,7 +11368,6 @@
       "word": "Move",
       "translation": "Kımıldamak",
       "meanings": [
-        "Kımıldamak",
         "Kıpırdamak",
         "Hareket etmek"
       ],
@@ -12171,7 +11387,6 @@
       "word": "Sister",
       "translation": "Abla",
       "meanings": [
-        "Abla",
         "Kardeş",
         "Kız kardeş"
       ],
@@ -12190,7 +11405,6 @@
       "word": "Farm",
       "translation": "Çiftlik",
       "meanings": [
-        "Çiftlik",
         "Ekmek",
         "Ekip biçmek"
       ],
@@ -12207,7 +11421,6 @@
       "word": "Hot",
       "translation": "Kızgın",
       "meanings": [
-        "Kızgın",
         "Ateşli",
         "Acı"
       ],
@@ -12227,7 +11440,6 @@
       "word": "Person",
       "translation": "Kişi",
       "meanings": [
-        "Kişi",
         "Şahıs",
         "Kimse"
       ],
@@ -12244,7 +11456,6 @@
       "word": "Member",
       "translation": "Üye",
       "meanings": [
-        "Üye",
         "Organ",
         "Mensup"
       ],
@@ -12261,7 +11472,6 @@
       "word": "Nobody",
       "translation": "Hiç kimse",
       "meanings": [
-        "Hiç kimse",
         "Önemsiz biri",
         "Bir hiç"
       ],
@@ -12275,7 +11485,6 @@
       "word": "Sometimes",
       "translation": "Bazen",
       "meanings": [
-        "Bazen",
         "Ara sıra"
       ],
       "sentence": "Sometimes wild deer walk quietly past our orchard at dawn.",
@@ -12288,7 +11497,6 @@
       "word": "Reason",
       "translation": "Sebep",
       "meanings": [
-        "Sebep",
         "Akıl",
         "Gerekçe"
       ],
@@ -12305,7 +11513,6 @@
       "word": "OK",
       "translation": "Onaylamak",
       "meanings": [
-        "Onaylamak",
         "Okeylemek",
         "Kabul etmek"
       ],
@@ -12324,7 +11531,6 @@
       "word": "Could",
       "translation": "-abilirdi",
       "meanings": [
-        "-abilirdi",
         "-er misin(iz)",
         "-ebilirdi"
       ],
@@ -12340,7 +11546,6 @@
       "word": "Wonderful",
       "translation": "Müthiş",
       "meanings": [
-        "Müthiş",
         "Harikulade",
         "Harika"
       ],
@@ -12357,7 +11562,6 @@
       "word": "Him",
       "translation": "Ona",
       "meanings": [
-        "Ona",
         "Onu",
         "(erkek) onu"
       ],
@@ -12371,7 +11575,6 @@
       "word": "Other",
       "translation": "Öbür",
       "meanings": [
-        "Öbür",
         "Öteki",
         "Başka"
       ],
@@ -12390,7 +11593,6 @@
       "word": "Tea",
       "translation": "Çay",
       "meanings": [
-        "Çay",
         "Çeşitli bitkilerin demlenmesinden elde edilen içeceklerin tümü"
       ],
       "sentence": "Grandma makes hot lemon tea in a white kitchen pot.",
@@ -12403,7 +11605,6 @@
       "word": "Age",
       "translation": "Yaş",
       "meanings": [
-        "Yaş",
         "Çağ",
         "Devir"
       ],
@@ -12420,7 +11621,6 @@
       "word": "Difficult",
       "translation": "Çetin",
       "meanings": [
-        "Çetin",
         "Zor",
         "Zorlu"
       ],
@@ -12439,7 +11639,6 @@
       "word": "Improve",
       "translation": "Geliştirmek",
       "meanings": [
-        "Geliştirmek",
         "Gelişmek",
         "İlerletmek"
       ],
@@ -12455,10 +11654,9 @@
     {
       "id": "A1-36-6",
       "word": "Oh",
-      "translation": "Ey",
+      "translation": "Ah, ey",
       "meanings": [
-        "Ey",
-        "Ha"
+        "Şaşırma ünlemi"
       ],
       "sentence": "Oh, look at those baby ducks crossing the park path!",
       "synonyms": [],
@@ -12470,7 +11668,6 @@
       "word": "Study",
       "translation": "İncelemek",
       "meanings": [
-        "İncelemek",
         "Çalışmak",
         "Çalışma"
       ],
@@ -12487,7 +11684,6 @@
       "word": "Thank",
       "translation": "Teşekkür etmek",
       "meanings": [
-        "Teşekkür etmek",
         "Teşekkür"
       ],
       "sentence": "Let us thank Mrs Cole warmly for baking lemon tarts.",
@@ -12500,7 +11696,6 @@
       "word": "Watch",
       "translation": "Seyretmek (tv)",
       "meanings": [
-        "Seyretmek (tv)",
         "Seyretmek",
         "Gözlemek"
       ],
@@ -12517,7 +11712,6 @@
       "word": "Not",
       "translation": "Gayri",
       "meanings": [
-        "Gayri",
         "Yoksa",
         "Asla"
       ],
@@ -12531,7 +11725,6 @@
       "word": "Four",
       "translation": "Dört",
       "meanings": [
-        "Dört",
         "Kare",
         "Dört rakamı 4"
       ],
@@ -12545,7 +11738,6 @@
       "word": "Build",
       "translation": "İnşa etmek",
       "meanings": [
-        "İnşa etmek",
         "Bina etmek"
       ],
       "sentence": "Workers will build a new stone school near our park.",
@@ -12561,7 +11753,6 @@
       "word": "Story",
       "translation": "Hikaye",
       "meanings": [
-        "Hikaye",
         "Anlatı",
         "Tarih"
       ],
@@ -12578,7 +11769,6 @@
       "word": "Cream",
       "translation": "Kaymak",
       "meanings": [
-        "Kaymak",
         "Krema",
         "Krem"
       ],
@@ -12594,7 +11784,6 @@
       "word": "Wine",
       "translation": "Şarap sunmak",
       "meanings": [
-        "Şarap sunmak",
         "Şarap",
         "Şarap rengi"
       ],
@@ -12608,7 +11797,6 @@
       "word": "Say",
       "translation": "Söylemek",
       "meanings": [
-        "Söylemek",
         "Demek",
         "Scattered dağınık"
       ],
@@ -12625,7 +11813,6 @@
       "word": "Bank",
       "translation": "Banka",
       "meanings": [
-        "Banka",
         "Önlemek",
         "Kümelenmek"
       ],
@@ -12645,7 +11832,6 @@
       "word": "Back",
       "translation": "Art",
       "meanings": [
-        "Art",
         "Arkalık",
         "Sırt"
       ],
@@ -12665,7 +11851,6 @@
       "word": "Cookie",
       "translation": "Kurabiye",
       "meanings": [
-        "Kurabiye",
         "Bisküvi"
       ],
       "sentence": "Dip your crunchy oat cookie gently into warm cocoa milk.",
@@ -12678,7 +11863,6 @@
       "word": "Boyfriend",
       "translation": "Flört",
       "meanings": [
-        "Flört",
         "Sevgili",
         "Erkek arkadaş"
       ],
@@ -12694,7 +11878,6 @@
       "word": "Need",
       "translation": "İhtiyaç duymak",
       "meanings": [
-        "İhtiyaç duymak",
         "Gerek",
         "Gereksinim"
       ],
@@ -12713,7 +11896,6 @@
       "word": "Music",
       "translation": "Müzik",
       "meanings": [
-        "Müzik",
         "Ahenk",
         "Nağme"
       ],
@@ -12729,7 +11911,6 @@
       "word": "Dangerous",
       "translation": "Tehlikeli",
       "meanings": [
-        "Tehlikeli",
         "Çekinceli",
         "Riskli"
       ],
@@ -12748,7 +11929,6 @@
       "word": "Eight",
       "translation": "Sekiz",
       "meanings": [
-        "Sekiz",
         "Ambar",
         "Sekiz rakamı (8, VIII)"
       ],
@@ -12762,7 +11942,6 @@
       "word": "Air",
       "translation": "Havalandırmak",
       "meanings": [
-        "Havalandırmak",
         "Yayına girmek",
         "Hava"
       ],
@@ -12779,7 +11958,6 @@
       "word": "Advice",
       "translation": "Nasihat",
       "meanings": [
-        "Nasihat",
         "Tavsiye",
         "Öğüt"
       ],
@@ -12793,7 +11971,6 @@
       "word": "Umbrella",
       "translation": "Şemsiye",
       "meanings": [
-        "Şemsiye",
         "Şemsiyelik",
         "Koruyucu"
       ],
@@ -12809,7 +11986,6 @@
       "word": "Dictionary",
       "translation": "Sözlük",
       "meanings": [
-        "Sözlük",
         "Ansiklopedik sözlük"
       ],
       "sentence": "Keep a small pocket dictionary handy while reading French tales.",
@@ -12822,7 +11998,6 @@
       "word": "Free",
       "translation": "Bağımsız",
       "meanings": [
-        "Bağımsız",
         "Beleş",
         "Muaf"
       ],
@@ -12842,7 +12017,6 @@
       "word": "Forty",
       "translation": "Kırk sayısı (40)",
       "meanings": [
-        "Kırk sayısı (40)",
         "Kırk",
         "40"
       ],
@@ -12856,7 +12030,6 @@
       "word": "Opinion",
       "translation": "Kanaat",
       "meanings": [
-        "Kanaat",
         "Kanı",
         "Düşünce"
       ],
@@ -12873,7 +12046,6 @@
       "word": "Eleven",
       "translation": "Onbir",
       "meanings": [
-        "Onbir",
         "On bir sayısı (11, XI)",
         "On bir"
       ],
@@ -12887,7 +12059,6 @@
       "word": "Potato",
       "translation": "Patates",
       "meanings": [
-        "Patates",
         "Baş",
         "Kafa"
       ],
@@ -12903,7 +12074,6 @@
       "word": "Camera",
       "translation": "Fotoğraf makinesi",
       "meanings": [
-        "Fotoğraf makinesi",
         "Kamera",
         "Fotograf makinesi"
       ],
@@ -12917,7 +12087,6 @@
       "word": "Thursday",
       "translation": "Perşembe",
       "meanings": [
-        "Perşembe",
         "Perşembe ticket bilet",
         "Etiket koymak"
       ],
@@ -12929,11 +12098,9 @@
     {
       "id": "A1-14-15",
       "word": "Dog",
-      "translation": "İt",
+      "translation": "Köpek",
       "meanings": [
-        "İt",
-        "Köpek",
-        "Bozulmak"
+        "Evcil köpek"
       ],
       "sentence": "Our friendly brown dog waits happily beside the garden gate.",
       "synonyms": [
@@ -12948,7 +12115,6 @@
       "word": "Wake",
       "translation": "Canlanmak",
       "meanings": [
-        "Canlanmak",
         "Uyanmak"
       ],
       "sentence": "Songbirds wake at dawn and fill green woods with music.",
@@ -12965,7 +12131,6 @@
       "word": "Twice",
       "translation": "İki kez",
       "meanings": [
-        "İki kez",
         "İki sefer",
         "İki kere"
       ],
@@ -12981,7 +12146,6 @@
       "word": "Eye",
       "translation": "Göz",
       "meanings": [
-        "Göz",
         "Dikkatle bakmak",
         "Süzmek"
       ],
@@ -12998,7 +12162,6 @@
       "word": "Driver",
       "translation": "Sürücü",
       "meanings": [
-        "Sürücü",
         "Şoför",
         "Makinist"
       ],
@@ -13012,7 +12175,6 @@
       "word": "Taxi",
       "translation": "Taksi",
       "meanings": [
-        "Taksi",
         "Taksiyle gitmek",
         "Birini taksiyle götürmek"
       ],
@@ -13028,7 +12190,6 @@
       "word": "Uncle",
       "translation": "Dayı",
       "meanings": [
-        "Dayı",
         "Amca",
         "Enişte"
       ],
@@ -13044,7 +12205,6 @@
       "word": "Cherry",
       "translation": "Kiraz",
       "meanings": [
-        "Kiraz",
         "Vişne"
       ],
       "sentence": "Robins hopped among snowy blossoms on our old cherry tree.",
@@ -13057,7 +12217,6 @@
       "word": "Return",
       "translation": "Geri dönmek",
       "meanings": [
-        "Geri dönmek",
         "Dönmek",
         "İade etmek"
       ],
@@ -13074,7 +12233,6 @@
       "word": "Will",
       "translation": "Vasiyet",
       "meanings": [
-        "Vasiyet",
         "İrade",
         "Dilemek"
       ],
@@ -13091,7 +12249,6 @@
       "word": "Fun",
       "translation": "Eğlence",
       "meanings": [
-        "Eğlence",
         "Eğlenme",
         "Şaka etmek"
       ],
@@ -13107,9 +12264,7 @@
       "id": "A1-60-9",
       "word": "Peach",
       "translation": "Şeftali",
-      "meanings": [
-        "Şeftali"
-      ],
+      "meanings": [],
       "sentence": "Bite into a sweet ripe peach picked warm from branches.",
       "synonyms": [
         "Rat",
@@ -13123,7 +12278,6 @@
       "word": "Become",
       "translation": "Haline gelmek",
       "meanings": [
-        "Haline gelmek",
         "Olmak",
         "Dönüşmek"
       ],
@@ -13140,7 +12294,6 @@
       "word": "Autumn",
       "translation": "Güz",
       "meanings": [
-        "Güz",
         "Sonbahar",
         "Hazan"
       ],
@@ -13156,7 +12309,6 @@
       "word": "River",
       "translation": "Nehir",
       "meanings": [
-        "Nehir",
         "Akış"
       ],
       "sentence": "Wooden canoes glided silently down the wide peaceful forest river.",
@@ -13169,7 +12321,6 @@
       "word": "Kitchen",
       "translation": "Mutfak",
       "meanings": [
-        "Mutfak",
         "Kuzine",
         "Nevale"
       ],
@@ -13183,7 +12334,6 @@
       "word": "Arrive",
       "translation": "Varmak",
       "meanings": [
-        "Varmak",
         "Ulaşmak",
         "Gelip çatmak"
       ],
@@ -13202,7 +12352,6 @@
       "word": "March",
       "translation": "Yürüyüş yapmak (topluca)",
       "meanings": [
-        "Yürüyüş yapmak (topluca)",
         "Yürüyüş (topluca)",
         "Mart ayı"
       ],
@@ -13219,7 +12368,6 @@
       "word": "Girl",
       "translation": "Kız",
       "meanings": [
-        "Kız",
         "Kız arkadaş"
       ],
       "sentence": "A clever young girl solved the wooden puzzle in seconds.",
@@ -13236,7 +12384,6 @@
       "word": "End",
       "translation": "Sona ermek",
       "meanings": [
-        "Sona ermek",
         "Son vermek",
         "Son bulmak"
       ],
@@ -13256,7 +12403,6 @@
       "word": "Price",
       "translation": "Bedel",
       "meanings": [
-        "Bedel",
         "Fiyat",
         "Ücret"
       ],
@@ -13273,7 +12419,6 @@
       "word": "Today",
       "translation": "Bugün",
       "meanings": [
-        "Bugün",
         "Şimdi",
         "Bu günlerde"
       ],
@@ -13290,7 +12435,6 @@
       "word": "Cooking",
       "translation": "Yemek pişirme",
       "meanings": [
-        "Yemek pişirme",
         "Mutfak",
         "Pişim"
       ],
@@ -13304,7 +12448,6 @@
       "word": "Dance",
       "translation": "Dans etmek",
       "meanings": [
-        "Dans etmek",
         "Dans",
         "Sıçramak"
       ],
@@ -13320,7 +12463,6 @@
       "word": "Hope",
       "translation": "Ummak",
       "meanings": [
-        "Ummak",
         "Umut etmek",
         "Ümit etmek"
       ],
@@ -13339,7 +12481,6 @@
       "word": "Well",
       "translation": "Fışkırmak",
       "meanings": [
-        "Fışkırmak",
         "Kuyu",
         "İyi"
       ],
@@ -13359,7 +12500,6 @@
       "word": "Break",
       "translation": "Kopmak",
       "meanings": [
-        "Kopmak",
         "Kırmak",
         "Bozmak"
       ],
@@ -13379,7 +12519,6 @@
       "word": "Festival",
       "translation": "Bayram",
       "meanings": [
-        "Bayram",
         "Şenlik",
         "Festival"
       ],
@@ -13395,7 +12534,6 @@
       "word": "Quiet",
       "translation": "Sessizlik",
       "meanings": [
-        "Sessizlik",
         "Sakin",
         "Sessiz"
       ],
@@ -13415,7 +12553,6 @@
       "word": "Computer",
       "translation": "Bilgisayar",
       "meanings": [
-        "Bilgisayar",
         "Kompüter",
         "Elektronik beyin"
       ],
@@ -13429,7 +12566,6 @@
       "word": "Object",
       "translation": "İtiraz etmek",
       "meanings": [
-        "İtiraz etmek",
         "Razı olmamak",
         "Karşı çıkmak"
       ],
@@ -13446,7 +12582,6 @@
       "word": "Style",
       "translation": "Biçim",
       "meanings": [
-        "Biçim",
         "Tarz",
         "Biçem"
       ],
@@ -13463,7 +12598,6 @@
       "word": "Question",
       "translation": "Soru",
       "meanings": [
-        "Soru",
         "Sorular sormak",
         "Sorgulamak"
       ],
@@ -13482,7 +12616,6 @@
       "word": "Mouse",
       "translation": "Fare",
       "meanings": [
-        "Fare",
         "Fare avlamak",
         "Fare tutmak"
       ],
@@ -13499,7 +12632,6 @@
       "word": "Birthday",
       "translation": "Yaş günü",
       "meanings": [
-        "Yaş günü",
         "Doğum günü"
       ],
       "sentence": "Grandma baked a tall strawberry sponge for Nora's eighth birthday.",
@@ -13512,7 +12644,6 @@
       "word": "Where",
       "translation": "Nereye",
       "meanings": [
-        "Nereye",
         "Nerede",
         "Nere"
       ],
@@ -13526,7 +12657,6 @@
       "word": "Yourself",
       "translation": "Kendiniz",
       "meanings": [
-        "Kendiniz",
         "Kendin",
         "Kendini"
       ],
@@ -13540,7 +12670,6 @@
       "word": "Exciting",
       "translation": "Heyecanlı",
       "meanings": [
-        "Heyecanlı",
         "Heyecan verici",
         "Heyecanlandırma"
       ],
@@ -13556,9 +12685,7 @@
       "id": "A1-34-11",
       "word": "Newspaper",
       "translation": "Gazete",
-      "meanings": [
-        "Gazete"
-      ],
+      "meanings": [],
       "sentence": "Grandfather folds the morning newspaper neatly beside his teacup daily.",
       "synonyms": [],
       "opposites": [],
@@ -13569,7 +12696,6 @@
       "word": "Left",
       "translation": "Sol",
       "meanings": [
-        "Sol",
         "Kalmak",
         "Sol kanat"
       ],
@@ -13589,7 +12715,6 @@
       "word": "Pretty",
       "translation": "Şirin",
       "meanings": [
-        "Şirin",
         "Tatlı",
         "Güzel"
       ],
@@ -13606,7 +12731,6 @@
       "word": "Product",
       "translation": "Ürün",
       "meanings": [
-        "Ürün",
         "Mahsul",
         "Meyve"
       ],
@@ -13623,7 +12747,6 @@
       "word": "Bottle",
       "translation": "Şişe",
       "meanings": [
-        "Şişe",
         "Susturmak",
         "Şişelemek"
       ],
@@ -13637,7 +12760,6 @@
       "word": "Hundred",
       "translation": "Yüz",
       "meanings": [
-        "Yüz",
         "Yüzlük",
         "Yüz sayısı, 100"
       ],
@@ -13653,7 +12775,6 @@
       "word": "Body",
       "translation": "Ceset",
       "meanings": [
-        "Ceset",
         "Gövde",
         "Vücut"
       ],
@@ -13670,7 +12791,6 @@
       "word": "Actor",
       "translation": "Oyuncu",
       "meanings": [
-        "Oyuncu",
         "Erkek oyuncu",
         "Artist"
       ],
@@ -13687,7 +12807,6 @@
       "word": "Skirt",
       "translation": "Etek",
       "meanings": [
-        "Etek",
         "Kenarından geçmek",
         "Uzak durmak"
       ],
@@ -13704,7 +12823,6 @@
       "word": "Always",
       "translation": "Hep",
       "meanings": [
-        "Hep",
         "Her zaman",
         "Daima"
       ],
@@ -13723,7 +12841,6 @@
       "word": "Situation",
       "translation": "Hal",
       "meanings": [
-        "Hal",
         "Durum",
         "Ekmek kapısı"
       ],
@@ -13740,7 +12857,6 @@
       "word": "Aunt",
       "translation": "Hala",
       "meanings": [
-        "Hala",
         "Teyze",
         "Yenge"
       ],
@@ -13756,7 +12872,6 @@
       "word": "Follow",
       "translation": "Takip etmek",
       "meanings": [
-        "Takip etmek",
         "İzlemek",
         "Kollamak"
       ],
@@ -13775,7 +12890,6 @@
       "word": "Building",
       "translation": "İnşaat",
       "meanings": [
-        "İnşaat",
         "Bina",
         "Yapma"
       ],
@@ -13792,7 +12906,6 @@
       "word": "Language",
       "translation": "Lisan",
       "meanings": [
-        "Lisan",
         "Dil",
         "Edebiyat"
       ],
@@ -13809,7 +12922,6 @@
       "word": "Most",
       "translation": "En",
       "meanings": [
-        "En",
         "En çok",
         "En fazlası"
       ],
@@ -13828,7 +12940,6 @@
       "word": "Eighteen",
       "translation": "Onsekiz",
       "meanings": [
-        "Onsekiz",
         "Onsekiz sayısı (18, XVIII)",
         "On sekiz"
       ],
@@ -13842,7 +12953,6 @@
       "word": "Lion",
       "translation": "Aslan",
       "meanings": [
-        "Aslan",
         "Arslan",
         "Başarılı ve aranan kimse"
       ],
@@ -13856,7 +12966,6 @@
       "word": "Example",
       "translation": "Örnek",
       "meanings": [
-        "Örnek",
         "İbret",
         "Numune"
       ],
@@ -13873,7 +12982,6 @@
       "word": "Ask",
       "translation": "Soru sormak",
       "meanings": [
-        "Soru sormak",
         "İstemek",
         "Çağırmak"
       ],
@@ -13892,7 +13000,6 @@
       "word": "Fifteen",
       "translation": "Onbeş",
       "meanings": [
-        "Onbeş",
         "On beş sayısı (15, XV)",
         "On beş"
       ],
@@ -13906,7 +13013,6 @@
       "word": "Homework",
       "translation": "Ödev",
       "meanings": [
-        "Ödev",
         "Ev ödevi"
       ],
       "sentence": "Complete all your geography homework neatly before watching evening cartoons.",
@@ -13921,7 +13027,6 @@
       "word": "Bag",
       "translation": "Poşet",
       "meanings": [
-        "Poşet",
         "Torba",
         "Çanta"
       ],
@@ -13938,7 +13043,6 @@
       "word": "Activity",
       "translation": "Etkinlik",
       "meanings": [
-        "Etkinlik",
         "Faaliyet",
         "Meşguliyet"
       ],
@@ -13956,7 +13060,6 @@
       "word": "Mouth",
       "translation": "Ağız",
       "meanings": [
-        "Ağız",
         "Tane tane söylemek",
         "Dudaklarını oynatarak konuşur gibi yapmak"
       ],
@@ -13973,7 +13076,6 @@
       "word": "Third",
       "translation": "Üçte bir",
       "meanings": [
-        "Üçte bir",
         "Üçüncü",
         "Üçüncü olarak"
       ],
@@ -13990,7 +13092,6 @@
       "word": "Card",
       "translation": "Kart",
       "meanings": [
-        "Kart",
         "İskambil kağıdı",
         "Fişlemek"
       ],
@@ -14007,7 +13108,6 @@
       "word": "Culture",
       "translation": "Kültür",
       "meanings": [
-        "Kültür",
         "Zevk ve eleştirme yeteneklerinin öğrenim ve yaşantılar yoluyla geliştirilmiş olan biçimi",
         "Terbiye"
       ],
@@ -14021,7 +13121,6 @@
       "word": "Pool",
       "translation": "Havuz",
       "meanings": [
-        "Havuz",
         "Toplamak",
         "Karı paylaşmak"
       ],
@@ -14037,9 +13136,7 @@
       "id": "A1-37-7",
       "word": "Our",
       "translation": "Bizim",
-      "meanings": [
-        "Bizim"
-      ],
+      "meanings": [],
       "sentence": "Robins nested safely inside our thick green garden hedge again.",
       "synonyms": [],
       "opposites": [],
@@ -14050,7 +13147,6 @@
       "word": "Up",
       "translation": "Yukarı",
       "meanings": [
-        "Yukarı",
         "Yükseltmek",
         "Artırmak"
       ],
@@ -14070,7 +13166,6 @@
       "word": "Hour",
       "translation": "Saat",
       "meanings": [
-        "Saat",
         "Vakit",
         "Zaman"
       ],
@@ -14086,7 +13181,6 @@
       "word": "Away",
       "translation": "Uzak",
       "meanings": [
-        "Uzak",
         "Uzağa",
         "Uzakta"
       ],
@@ -14102,9 +13196,7 @@
       "id": "A1-16-10",
       "word": "Email",
       "translation": "Email göndermek",
-      "meanings": [
-        "Email göndermek"
-      ],
+      "meanings": [],
       "sentence": "Remember to email the updated train timetable to Clara tonight.",
       "synonyms": [],
       "opposites": [],
@@ -14115,7 +13207,6 @@
       "word": "Ball",
       "translation": "Balo",
       "meanings": [
-        "Balo",
         "Yumak",
         "Bilye"
       ],
@@ -14132,7 +13223,6 @@
       "word": "Warm",
       "translation": "Isıtmak",
       "meanings": [
-        "Isıtmak",
         "Isınmak",
         "Ilık"
       ],
@@ -14151,7 +13241,6 @@
       "word": "Title",
       "translation": "Unvan",
       "meanings": [
-        "Unvan",
         "Başlık",
         "İsimlendirmek"
       ],
@@ -14168,7 +13257,6 @@
       "word": "Meeting",
       "translation": "Toplantı",
       "meanings": [
-        "Toplantı",
         "Buluşma",
         "Miting"
       ],
@@ -14185,7 +13273,6 @@
       "word": "Bring",
       "translation": "Getirmek",
       "meanings": [
-        "Getirmek",
         "Neden olmak"
       ],
       "sentence": "Kindly bring extra folding chairs out onto the sunny lawn.",
@@ -14200,9 +13287,7 @@
       "id": "A1-4-10",
       "word": "Banana",
       "translation": "Muz",
-      "meanings": [
-        "Muz"
-      ],
+      "meanings": [],
       "sentence": "Mash one sweet ripe banana into your pancake batter bowl.",
       "synonyms": [],
       "opposites": [],
@@ -14213,7 +13298,6 @@
       "word": "Probably",
       "translation": "Galiba",
       "meanings": [
-        "Galiba",
         "Muhtemelen",
         "Muhtemel olarak"
       ],
@@ -14228,9 +13312,7 @@
       "id": "A1-59-10",
       "word": "Yesterday",
       "translation": "Dün",
-      "meanings": [
-        "Dün"
-      ],
+      "meanings": [],
       "sentence": "My father fixed the broken wooden garden gate yesterday morning.",
       "synonyms": [],
       "opposites": [],
@@ -14241,7 +13323,6 @@
       "word": "Village",
       "translation": "Köy",
       "meanings": [
-        "Köy",
         "Köy halkı",
         "Şehir ve kasabalardan küçük ama kalıcı yerleşim birimi"
       ],
@@ -14258,7 +13339,6 @@
       "word": "Healthy",
       "translation": "Sıhhatli",
       "meanings": [
-        "Sıhhatli",
         "Sağlıklı",
         "Sağlığa yararlı"
       ],
@@ -14275,7 +13355,6 @@
       "word": "Afraid",
       "translation": "Korkmuş",
       "meanings": [
-        "Korkmuş",
         "Korkan",
         "Ürkmüş"
       ],
@@ -14291,7 +13370,6 @@
       "word": "Result",
       "translation": "Netice",
       "meanings": [
-        "Netice",
         "Sonuç",
         "Sonucu olmak"
       ],
@@ -14308,7 +13386,6 @@
       "word": "Year",
       "translation": "Yıl",
       "meanings": [
-        "Yıl",
         "Sene",
         "İhtiyarlık"
       ],
@@ -14324,7 +13401,6 @@
       "word": "To",
       "translation": "Karşı",
       "meanings": [
-        "Karşı",
         "-mek/-mak (mastar)",
         "Kadar"
       ],
@@ -14338,7 +13414,6 @@
       "word": "Busy",
       "translation": "İşlek",
       "meanings": [
-        "İşlek",
         "Meşgul",
         "Faal"
       ],
@@ -14357,7 +13432,6 @@
       "word": "Please",
       "translation": "Memnun etmek",
       "meanings": [
-        "Memnun etmek",
         "Lütfen",
         "Gönlünü hoş etmek"
       ],
@@ -14373,7 +13447,6 @@
       "word": "Art",
       "translation": "Sanat",
       "meanings": [
-        "Sanat",
         "Beceri",
         "Maharet"
       ],
@@ -14388,9 +13461,7 @@
       "id": "A1-60-1",
       "word": "Rabbit",
       "translation": "Tavşan",
-      "meanings": [
-        "Tavşan"
-      ],
+      "meanings": [],
       "sentence": "A fluffy brown rabbit nibbled clover beside the wooden shed.",
       "synonyms": [],
       "opposites": [],
@@ -14401,7 +13472,6 @@
       "word": "Twelve",
       "translation": "Oniki",
       "meanings": [
-        "Oniki",
         "On iki sayısı (12, XII)",
         "On iki"
       ],
@@ -14417,7 +13487,6 @@
       "word": "Glass",
       "translation": "Kadeh",
       "meanings": [
-        "Kadeh",
         "Bardak",
         "Cam"
       ],
@@ -14431,7 +13500,6 @@
       "word": "Everybody",
       "translation": "Cümle alem",
       "meanings": [
-        "Cümle alem",
         "Dost düşman",
         "Herkes"
       ],
@@ -14445,7 +13513,6 @@
       "word": "Never",
       "translation": "Hiç",
       "meanings": [
-        "Hiç",
         "Asla",
         "Katiyen"
       ],
@@ -14461,7 +13528,6 @@
       "word": "Somebody",
       "translation": "Biri",
       "meanings": [
-        "Biri",
         "Birisi",
         "Şahsiyet"
       ],
@@ -14478,7 +13544,6 @@
       "word": "Grandparent",
       "translation": "Büyükbaba",
       "meanings": [
-        "Büyükbaba",
         "Büyük ebeveyn",
         "Büyükbaba veya büyükanne"
       ],
@@ -14491,9 +13556,7 @@
       "id": "A1-22-3",
       "word": "Geography",
       "translation": "Coğrafya",
-      "meanings": [
-        "Coğrafya"
-      ],
+      "meanings": [],
       "sentence": "Maps and globes make world geography exciting for curious pupils.",
       "synonyms": [],
       "opposites": [],
@@ -14504,7 +13567,6 @@
       "word": "Reader",
       "translation": "Okur",
       "meanings": [
-        "Okur",
         "Okuyucu",
         "Eleştirmen"
       ],
@@ -14517,9 +13579,7 @@
       "id": "A1-25-9",
       "word": "Hotel",
       "translation": "Otel",
-      "meanings": [
-        "Otel"
-      ],
+      "meanings": [],
       "sentence": "Sea views greet guests waking inside our cliffside family hotel.",
       "synonyms": [],
       "opposites": [],
@@ -14530,7 +13590,6 @@
       "word": "Test",
       "translation": "Sınamak",
       "meanings": [
-        "Sınamak",
         "Deneme",
         "Test"
       ],
@@ -14547,7 +13606,6 @@
       "word": "Photo",
       "translation": "Foto",
       "meanings": [
-        "Foto",
         "Fotoğraflamak",
         "Resim vermek"
       ],
@@ -14563,7 +13621,6 @@
       "word": "She",
       "translation": "Dişi hayvan",
       "meanings": [
-        "Dişi hayvan",
         "Dişi",
         "Kadın"
       ],
@@ -14577,7 +13634,6 @@
       "word": "Run",
       "translation": "Çalıştırmak",
       "meanings": [
-        "Çalıştırmak",
         "İşletmek",
         "Koşmak"
       ],
@@ -14596,7 +13652,6 @@
       "word": "Goodbye",
       "translation": "Hoşça kal",
       "meanings": [
-        "Hoşça kal",
         "Güle güle",
         "Elveda"
       ],
@@ -14610,7 +13665,6 @@
       "word": "Morning",
       "translation": "Sabah",
       "meanings": [
-        "Sabah",
         "Sabah vakti",
         "Başlama"
       ],
@@ -14626,7 +13680,6 @@
       "word": "Fish",
       "translation": "Balık",
       "meanings": [
-        "Balık",
         "Balığa çıkmak",
         "Avlamak"
       ],
@@ -14643,7 +13696,6 @@
       "word": "Hospital",
       "translation": "Hastane",
       "meanings": [
-        "Hastane",
         "Darüşşifa",
         "Darülaceze"
       ],
@@ -14657,7 +13709,6 @@
       "word": "Sixteen",
       "translation": "Onaltı",
       "meanings": [
-        "Onaltı",
         "XVI",
         "On altı sayısı"
       ],
@@ -14671,7 +13722,6 @@
       "word": "Lesson",
       "translation": "Ders",
       "meanings": [
-        "Ders",
         "Azar",
         "Hisse"
       ],
@@ -14688,7 +13738,6 @@
       "word": "Boring",
       "translation": "Bıktırıcı",
       "meanings": [
-        "Bıktırıcı",
         "Bıktıran",
         "Sıkıcı"
       ],
@@ -14705,7 +13754,6 @@
       "word": "Great",
       "translation": "Mükemmel",
       "meanings": [
-        "Mükemmel",
         "Müthiş",
         "Harika"
       ],
@@ -14722,7 +13770,6 @@
       "word": "Present",
       "translation": "Sunmak",
       "meanings": [
-        "Sunmak",
         "Takdim etmek",
         "Şimdiki zaman"
       ],
@@ -14740,9 +13787,7 @@
       "id": "A1-5-6",
       "word": "Bedroom",
       "translation": "Yatak odası",
-      "meanings": [
-        "Yatak odası"
-      ],
+      "meanings": [],
       "sentence": "Moonlight shone softly across the floorboards of my attic bedroom.",
       "synonyms": [
         "Chamber"
@@ -14755,7 +13800,6 @@
       "word": "Son",
       "translation": "Oğul",
       "meanings": [
-        "Oğul",
         "Evlat",
         "Mahdum"
       ],

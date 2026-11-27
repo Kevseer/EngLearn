@@ -10,16 +10,13 @@ import { toEnUpper } from '../utils/text';
 interface FlashcardItemProps {
   card: Word;
   isTopCard: boolean;
+  missedCount?: number;
 }
 
-/**
- * Örnek cümle içindeki hedef kelimeyi vurgulamak için parçalar.
- */
 function renderHighlightedSentence(sentence: string, word: string) {
   if (!sentence || !word) return <Text style={styles.sentenceText}>{`"${sentence}"`}</Text>;
 
   const escaped = word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  // Kelime kökünü ve basit çekimlerini (s, es, ed, ing, d) yakala
   const regex = new RegExp(`(\\b${escaped}(?:s|es|d|ed|ing)?\\b)`, 'gi');
   const parts = sentence.split(regex);
 
@@ -44,7 +41,7 @@ function renderHighlightedSentence(sentence: string, word: string) {
   );
 }
 
-export function FlashcardItem({ card, isTopCard }: FlashcardItemProps) {
+export function FlashcardItem({ card, isTopCard, missedCount = 0 }: FlashcardItemProps) {
   const [flipped, setFlipped] = useState(false);
   const [speakingTarget, setSpeakingTarget] = useState<'word' | 'sentence' | null>(null);
 
@@ -101,21 +98,45 @@ export function FlashcardItem({ card, isTopCard }: FlashcardItemProps) {
 
   const posLabel = card.pos ? toEnUpper(card.pos) : '';
   const accentShort = speechAccent === 'en-US' ? 'US' : 'UK';
+  const isHighDifficulty = missedCount >= 3;
 
   return (
     <Pressable
       onPress={handleFlip}
       style={[styles.card, flipped ? styles.cardBack : styles.cardFront]}
     >
-      {/* Üst kontrol satırı: POS etiketi + Offline TTS kontrolleri */}
+      {/* Üst kontrol satırı: POS etiketi + Zorluk Rozeti + Offline TTS kontrolleri */}
       <View style={styles.topRow}>
-        {posLabel ? (
-          <View style={styles.posBadge}>
-            <Text style={styles.posBadgeText}>{posLabel}</Text>
-          </View>
-        ) : (
-          <View />
-        )}
+        <View style={styles.badgesLeft}>
+          {posLabel ? (
+            <View style={styles.posBadge}>
+              <Text style={styles.posBadgeText}>{posLabel}</Text>
+            </View>
+          ) : null}
+
+          {missedCount > 0 ? (
+            <View
+              style={[
+                styles.missedBadge,
+                isHighDifficulty ? styles.missedBadgeHigh : styles.missedBadgeMed,
+              ]}
+            >
+              <MaterialCommunityIcons
+                name={isHighDifficulty ? 'fire' : 'alert-circle-outline'}
+                size={12}
+                color={isHighDifficulty ? '#FF8A80' : '#FFD54F'}
+              />
+              <Text
+                style={[
+                  styles.missedBadgeText,
+                  { color: isHighDifficulty ? '#FF8A80' : '#FFD54F' },
+                ]}
+              >
+                {toEnUpper(`Missed ${missedCount}x`)}
+              </Text>
+            </View>
+          ) : null}
+        </View>
 
         <View style={styles.ttsControls}>
           <TouchableOpacity
@@ -199,7 +220,7 @@ export function FlashcardItem({ card, isTopCard }: FlashcardItemProps) {
             {card.translation}
           </Text>
 
-          {/* Alt başlık: Türkçe anlam tekrarı YERİNE İngilizce kelime + kelime türü + fonetik */}
+          {/* Alt başlık: İngilizce kelime + kelime türü + fonetik */}
           <View style={styles.wordMetaRow}>
             <Text style={styles.wordMetaWord}>{card.word}</Text>
             {card.pos ? (
@@ -216,14 +237,12 @@ export function FlashcardItem({ card, isTopCard }: FlashcardItemProps) {
             ) : null}
           </View>
 
-          {/* Varsa ikincil farklı Türkçe anlamlar */}
           {secondaryMeanings.length > 0 && (
             <Text style={styles.secondaryMeaningsText}>
               {secondaryMeanings.slice(0, 2).join('  ·  ')}
             </Text>
           )}
 
-          {/* Eş ve zıt anlamlılar */}
           {(card.synonyms?.length > 0 || card.opposites?.length > 0) && (
             <View style={styles.infoBox}>
               {card.synonyms?.length > 0 && (
@@ -297,6 +316,14 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'space-between',
     minHeight: 36,
+    gap: 6,
+  },
+  badgesLeft: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    flexWrap: 'wrap',
+    gap: 6,
+    flexShrink: 1,
   },
   posBadge: {
     backgroundColor: '#1A1800',
@@ -311,6 +338,28 @@ const styles = StyleSheet.create({
     fontSize: 11,
     fontWeight: '800',
     letterSpacing: 0.8,
+  },
+  missedBadge: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 4,
+    paddingHorizontal: 8,
+    paddingVertical: 4,
+    borderRadius: 10,
+    borderWidth: 1,
+  },
+  missedBadgeHigh: {
+    backgroundColor: '#2B0E0E',
+    borderColor: '#7F2323',
+  },
+  missedBadgeMed: {
+    backgroundColor: '#251D06',
+    borderColor: '#665012',
+  },
+  missedBadgeText: {
+    fontSize: 10,
+    fontWeight: '800',
+    letterSpacing: 0.5,
   },
   ttsControls: {
     flexDirection: 'row',

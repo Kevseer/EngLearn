@@ -20,6 +20,7 @@ const STACK_VISIBLE = 3;
 export interface SwipeCardDeckHandle {
   swipeLeft: () => void;
   swipeRight: () => void;
+  undoToCard: (targetIndex: number, fromDirection: -1 | 1) => boolean;
   getCurrentIndex: () => number;
 }
 
@@ -189,7 +190,6 @@ function SwipeCardDeckInner<T extends { id: string }>(
     totalCardsSV.value = cards.length;
   }, [cards.length, totalCardsSV]);
 
-  // Yeni deste / tekrar turu yüklendiğinde tüm state ve shared value'ları atomik sıfırla
   useEffect(() => {
     activeIndexSV.value = 0;
     translateX.value = 0;
@@ -244,14 +244,35 @@ function SwipeCardDeckInner<T extends { id: string }>(
     [activeIndexSV, commitSwipeJS, isAnimatingSV, totalCardsSV, translateX, translateY]
   );
 
+  const undoToCard = useCallback(
+    (targetIndex: number, fromDirection: -1 | 1): boolean => {
+      if (isAnimatingSV.value || targetIndex < 0 || targetIndex >= cardsRef.current.length) {
+        return false;
+      }
+      isAnimatingSV.value = true;
+      translateX.value = fromDirection * EXIT_DISTANCE * 0.75;
+      translateY.value = -12;
+      activeIndexSV.value = targetIndex;
+      setCurrentIndex(targetIndex);
+
+      translateY.value = withSpring(0, { damping: 18, stiffness: 230 });
+      translateX.value = withSpring(0, { damping: 18, stiffness: 230 }, () => {
+        isAnimatingSV.value = false;
+      });
+      return true;
+    },
+    [activeIndexSV, isAnimatingSV, translateX, translateY]
+  );
+
   useImperativeHandle(
     ref,
     () => ({
       swipeLeft: () => triggerProgrammaticSwipe(-1),
       swipeRight: () => triggerProgrammaticSwipe(1),
+      undoToCard,
       getCurrentIndex: () => activeIndexSV.value,
     }),
-    [activeIndexSV, triggerProgrammaticSwipe]
+    [activeIndexSV, triggerProgrammaticSwipe, undoToCard]
   );
 
   const panGesture = Gesture.Pan()
@@ -294,7 +315,6 @@ function SwipeCardDeckInner<T extends { id: string }>(
       }
     })
     .onFinalize(() => {
-      // OS kesintisi / iptal durumunda kartın asla havada veya ekran dışında asılı kalmamasını garantile
       if (!isAnimatingSV.value && (translateX.value !== 0 || translateY.value !== 0)) {
         translateX.value = withSpring(0, { damping: 17, stiffness: 240, mass: 0.8 });
         translateY.value = withSpring(0, { damping: 17, stiffness: 240, mass: 0.8 });

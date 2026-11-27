@@ -5,6 +5,8 @@ import { createJSONStorage, persist } from 'zustand/middleware';
 import type { SpeechAccent } from '../utils/speech';
 import { getLocalDateKey } from '../utils/text';
 
+const DAILY_GOAL_PRESETS = [10, 15, 30, 45] as const;
+
 const createSafeAsyncStorage = () => ({
   getItem: async (name: string) => {
     try {
@@ -48,7 +50,6 @@ export interface Reading {
   translation: string;
 }
 
-// Seviye tespit (placement) testi sonucu — kalıcı saklanır
 export interface PlacementAnswer {
   questionId: string;
   word: string;
@@ -69,18 +70,24 @@ export interface PlacementResult {
   answers: PlacementAnswer[];
 }
 
+export interface UndoStepPayload {
+  wasRight: boolean;
+  wordId: string;
+  prevStreak: number;
+  prevFailedCount: number | undefined;
+  wasNewlyCountedDaily: boolean;
+}
+
 interface VocabularyState {
   level: string | null;
   chapter: number | null;
   words: Word[];
   reading: Reading | null;
-  // failedWords kalıcı hafızada (AsyncStorage) tutulacak: { 'A1-1-1': 2, 'A1-1-3': 1 }
   failedWords: Record<string, number>;
 
   totalSteps: number;
   wrongAnswers: number;
 
-  // O anki mini-tur (5 kelime) ve hangi tur olduğumuz (0, 1, 2)
   currentBatch: Word[];
   groupIndex: number;
 
@@ -88,33 +95,35 @@ interface VocabularyState {
   streak: number;
   lastStreakDate: string | null;
 
-  // Onboarding seviye belirleme testinin önerdiği seviye (kalıcı)
+  // Günlük kelime hedefi sistemi (kalıcı, yerel saat dilimi bazlı)
+  dailyGoal: number;
+  dailyWordsCount: number;
+  dailyWordsDate: string | null;
+  dailyLearnedIds: Record<string, boolean>;
+
   userLevel: string | null;
-
-  // Tamamlanan bölümler (kalıcı): { 'A2-11': true }
   completedChapters: Record<string, boolean>;
-
-  // Seviye tespit testi son sonucu (kalıcı)
   placementResult: PlacementResult | null;
-
-  // Flashcard swipe öğreticisi gösterildi mi? (kalıcı)
   hasSeenSwipeTutorial: boolean;
 
-  // Offline TTS seslendirme tercihleri (kalıcı)
   speechAccent: SpeechAccent;
   speechSlow: boolean;
 
   loadChapter: (level: string, chapter: number, chapterData: { words: Word[]; reading?: Reading | null }) => void;
   addFailedWord: (wordId: string) => void;
   removeFailedWord: (wordId: string) => void;
+  restoreFailedWordCount: (wordId: string, prevCount: number | undefined) => void;
   clearFailedWords: () => void;
   recordStepResult: (isCorrect: boolean) => void;
   resetChapterProgress: () => void;
   setCurrentBatch: (batch: Word[]) => void;
   nextGroup: () => void;
-  addLearnedWord: () => void;
+  addLearnedWord: (wordId?: string) => boolean;
+  undoFlashcardStep: (payload: UndoStepPayload) => void;
   resetStreak: () => void;
   resetStreakIfNewDay: () => void;
+  syncDailyProgress: () => void;
+  cycleDailyGoal: () => void;
   setUserLevel: (level: string) => void;
   markChapterComplete: (level: string, chapter: number) => void;
   isChapterComplete: (level: string, chapter: number) => boolean;
@@ -140,6 +149,11 @@ export const useVocabularyStore = create<VocabularyState>()(
 
       streak: 0,
       lastStreakDate: null,
+
+      dailyGoal: 15,
+      dailyWordsCount: 0,
+      dailyWordsDate: null,
+      dailyLearnedIds: {},
 
       userLevel: null,
       completedChapters: {},
@@ -182,6 +196,21 @@ export const useVocabularyStore = create<VocabularyState>()(
           return { failedWords: rest };
         }),
 
+      restoreFailedWordCount: (wordId, prevCount) =>
+        set((state) => {
+          if (!wordId) return state;
+          if (prevCount === undefined || prevCount <= 0) {
+            const { [wordId]: _removed, ...rest } = state.failedWords;
+            return { failedWords: rest };
+          }
+          return {
+            failedWords: {
+              ...state.failedWords,
+              [wordId]: prevCount,
+            },
+          };
+        }),
+
       clearFailedWords: () => set({ failedWords: {} }),
 
       recordStepResult: (isCorrect) =>
@@ -200,13 +229,70 @@ export const useVocabularyStore = create<VocabularyState>()(
           currentBatch: [],
         })),
 
-      addLearnedWord: () =>
+      addLearnedWord: (wordId) => {
+        const today = getLocalDateKey();
+        let newlyCounted = false;
         set((state) => {
-          const today = getLocalDateKey();
-          const isSameDay = state.lastStreakDate === today;
+          const isSameStreakDay = state.lastStreakDate === today;
+          const isSameGoalDay = state.dailyWordsDate === today;
+          const baseLearnedIds = isSameGoalDay ? state.dailyLearnedIds : {};
+          const baseCount = isSameGoalDay ? state.dailyWordsCount : 0;
+
+          let nextCount = baseCount;
+          let nextLearnedIds = baseLearnedIds;
+
+          if (!wordId) {
+            nextCount = baseCount + 1;
+            newlyCounted = true;
+          } else if (!baseLearnedIds[wordId]) {
+            nextCount = baseCount + 1;
+            nextLearnedIds = { ...baseLearnedIds, [wordId]: true };
+            newlyCounted = true;
+          }
+
           return {
-            streak: isSameDay ? state.streak + 1 : 1,
+            streak: isSameStreakDay ? state.streak + 1 : 1,
             lastStreakDate: today,
+            dailyWordsDate: today,
+            dailyWordsCount: nextCount,
+            dailyLearnedIds: nextLearnedIds,
+          };
+        });
+        return newlyCounted;
+      },
+
+      undoFlashcardStep: ({ wasRight, wordId, prevStreak, prevFailedCount, wasNewlyCountedDaily }) =>
+        set((state) => {
+          const nextTotalSteps = Math.max(0, state.totalSteps - 1);
+          const nextWrong = wasRight ? state.wrongAnswers : Math.max(0, state.wrongAnswers - 1);
+
+          let nextFailedWords = state.failedWords;
+          if (!wasRight && wordId) {
+            if (prevFailedCount === undefined || prevFailedCount <= 0) {
+              const { [wordId]: _removed, ...rest } = state.failedWords;
+              nextFailedWords = rest;
+            } else {
+              nextFailedWords = { ...state.failedWords, [wordId]: prevFailedCount };
+            }
+          }
+
+          let nextDailyCount = state.dailyWordsCount;
+          let nextDailyIds = state.dailyLearnedIds;
+          if (wasRight && wasNewlyCountedDaily) {
+            nextDailyCount = Math.max(0, state.dailyWordsCount - 1);
+            if (wordId && state.dailyLearnedIds[wordId]) {
+              const { [wordId]: _removedId, ...restIds } = state.dailyLearnedIds;
+              nextDailyIds = restIds;
+            }
+          }
+
+          return {
+            totalSteps: nextTotalSteps,
+            wrongAnswers: nextWrong,
+            streak: prevStreak,
+            failedWords: nextFailedWords,
+            dailyWordsCount: nextDailyCount,
+            dailyLearnedIds: nextDailyIds,
           };
         }),
 
@@ -215,10 +301,31 @@ export const useVocabularyStore = create<VocabularyState>()(
       resetStreakIfNewDay: () => {
         const state = get();
         const today = getLocalDateKey();
+        const updates: Partial<VocabularyState> = {};
         if (state.lastStreakDate && state.lastStreakDate !== today) {
-          set({ streak: 0, lastStreakDate: today });
+          updates.streak = 0;
+          updates.lastStreakDate = today;
+        }
+        if (state.dailyWordsDate && state.dailyWordsDate !== today) {
+          updates.dailyWordsDate = today;
+          updates.dailyWordsCount = 0;
+          updates.dailyLearnedIds = {};
+        }
+        if (Object.keys(updates).length > 0) {
+          set(updates);
         }
       },
+
+      syncDailyProgress: () => {
+        get().resetStreakIfNewDay();
+      },
+
+      cycleDailyGoal: () =>
+        set((state) => {
+          const idx = DAILY_GOAL_PRESETS.indexOf(state.dailyGoal as (typeof DAILY_GOAL_PRESETS)[number]);
+          const nextGoal = DAILY_GOAL_PRESETS[(idx + 1) % DAILY_GOAL_PRESETS.length];
+          return { dailyGoal: nextGoal };
+        }),
 
       setUserLevel: (level) => set({ userLevel: level }),
 
@@ -251,6 +358,10 @@ export const useVocabularyStore = create<VocabularyState>()(
         failedWords: state.failedWords,
         streak: state.streak,
         lastStreakDate: state.lastStreakDate,
+        dailyGoal: state.dailyGoal,
+        dailyWordsCount: state.dailyWordsCount,
+        dailyWordsDate: state.dailyWordsDate,
+        dailyLearnedIds: state.dailyLearnedIds,
         userLevel: state.userLevel,
         completedChapters: state.completedChapters,
         placementResult: state.placementResult,
