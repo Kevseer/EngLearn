@@ -33,7 +33,8 @@ function mulberry32(seed) { let a = seed >>> 0; return function () { a |= 0; a =
 
 const FUNC = new Set(['about','above','across','after','and','but','or','the','a','an','i','you','he','she','it','we','they','shall','may','will','can','must','should','would','could','might','this','that','not','very','too','also','here','there','instead','somewhere','abroad','else','such','own']);
 
-function capitalize(s) { return s ? s.charAt(0).toUpperCase() + s.slice(1) : s; }
+function capitalizeEn(s) { return s ? s.charAt(0).toLocaleUpperCase('en-US') + s.slice(1) : s; }
+function capitalizeTr(s) { return s ? s.charAt(0).toLocaleUpperCase('tr-TR') + s.slice(1) : s; }
 
 // Bir seviyenin soru-uygun kelimelerini döndür
 function eligibleWords(words) {
@@ -99,12 +100,12 @@ function buildLevel(level, words) {
     const w = takeWord(pool); if (!w) break;
     const distractors = pickDistractors(pool, w.translation, 3, c => c.translation, rng);
     if (distractors.length < 3) continue;
-    const options = shuffle([capitalize(w.translation), ...distractors.map(capitalize)], rng);
+    const options = shuffle([capitalizeTr(w.translation), ...distractors.map(capitalizeTr)], rng);
     questions.push({
       id: `placement-${level.toLowerCase()}-${String(++idx).padStart(3, '0')}`,
       level, type: 'meaning_en_to_tr', word: w.word,
       question: `What does "${w.word}" mean?`,
-      options, answer: capitalize(w.translation),
+      options, answer: capitalizeTr(w.translation),
     });
   }
   // 7 meaning_tr_to_en
@@ -112,12 +113,12 @@ function buildLevel(level, words) {
     const w = takeWord(pool); if (!w) break;
     const distractors = pickDistractors(pool, w.word, 3, c => c.word, rng);
     if (distractors.length < 3) continue;
-    const options = shuffle([capitalize(w.word), ...distractors.map(capitalize)], rng);
+    const options = shuffle([capitalizeEn(w.word), ...distractors.map(capitalizeEn)], rng);
     questions.push({
       id: `placement-${level.toLowerCase()}-${String(++idx).padStart(3, '0')}`,
       level, type: 'meaning_tr_to_en', word: w.word,
       question: `Which word means "${w.translation}"?`,
-      options, answer: capitalize(w.word),
+      options, answer: capitalizeEn(w.word),
     });
   }
   // 6 gap_fill
