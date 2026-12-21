@@ -9,14 +9,17 @@ EngLearn, Oxford Word List'lerine (A1 → C1) dayalı İngilizce kelime öğrenm
 ## Öne Çıkanlar
 
 - **4.500 kelime**, 5 CEFR seviyesinde (A1, A2, B1, B2, C1) — her seviye **60 chapter × 15 kelime**.
-- **Chapter başına 3 mini-tur:** 5 flashcard → eşleştirme → 5 yeni kelime → eşleştirme → 5 daha → eşleştirme → bağlamsal okuma.
+- **Chapter başına 3 mini-tur:** 5 flashcard → eşleştirme (üç kez), ardından başarı ekranı ve bağlamsal okuma. Bilemediğin kartlar, bilene kadar tekrar gelir.
+- **Telaffuz (metin okuma):** kelimeleri, örnek cümleleri ve hikayelerin tamamını dinle; US/UK aksanı ve yavaş mod (`expo-speech` ile cihazın ses motoru).
+- **Günlük hedef:** günde 10 / 15 / 30 / 45 farklı kelime; ana ekranda ilerleme çubuğu.
+- **Geri alma:** yanlışlıkla yapılan swipe, hem çalışmada hem tekrarda geri alınabilir.
 - **Kelime tabanlı seviye tespit testi (Find My Level)** — 100 soruluk lokal bank, her seviyeden 2 soru ile dengeli seçim.
-- **Zor kelimeler tekrar modu:** "Don't know" diye işaretlenen kelimeler birikiyor ve ana ekrandan tekrar çalışılabiliyor.
-- **Chapter tamamlama takibi:** bitirilen chapter butonları yeşile dönüyor, onay simgesi ekleniyor (kalıcı).
-- **Swipe UX:** ilk girişte tek seferlik öğretici overlay + ilk kartta küçük ipucu + alternatif `DON'T KNOW` / `I KNOW` butonları.
+- **Zor kelimeler tekrar modu:** "Don't know" denen kelimeler birikir ve ana ekrandan, en çok hata yapılan önce gelecek şekilde tekrar edilir. "Got It" kelimeyi listeden çıkarır.
+- **Etkileşimli okuma:** her chapter'ın Türkçe çevirili kendi hikayesi var; vurgulu kelimeye dokununca anlamı ve telaffuzu gelir.
+- **Chapter tamamlama takibi:** bitirilen chapter butonları yeşile döner, onay simgesi eklenir.
+- **Swipe UX:** tek seferlik öğretici overlay + ilk kartta ipucu + ekran butonları (`DON'T KNOW` / `UNDO` / `I KNOW`).
 - **Konfeti** kutlaması (chapter bitince).
-- **Okuma parçaları**, o chapter'ın 15 kelimesinden tema çerçeveli şekilde build-time'da üretiliyor.
-- Kalıcı: **streak**, **önerilen seviye**, **tamamlanan chapter'lar**, **zor kelimeler**, **swipe öğretici bayrağı** (Zustand + AsyncStorage).
+- İlerleme cihazda kalıcı olarak saklanır (Zustand + AsyncStorage).
 - **Tamamen çevrimdışı** — backend yok, API anahtarı yok, telemetri yok.
 
 ---
@@ -27,8 +30,8 @@ EngLearn, Oxford Word List'lerine (A1 → C1) dayalı İngilizce kelime öğrenm
 - **React Native 0.81**, **React 19**, **TypeScript** (strict)
 - **Expo Router 6** (dosya tabanlı routing)
 - **Zustand 5** + `zustand/middleware` `persist` + `@react-native-async-storage/async-storage`
-- `react-native-deck-swiper`, `react-native-confetti-cannon`
-- Dokunsal geri bildirim: `expo-haptics`
+- `react-native-gesture-handler` + `react-native-reanimated` (özel swipe destesi), `react-native-confetti-cannon`
+- Telaffuz: `expo-speech`, dokunsal geri bildirim: `expo-haptics`
 
 Yalnızca **build zamanında** kullanılan, runtime'da gerekli olmayan araçlar:
 
@@ -38,7 +41,7 @@ Yalnızca **build zamanında** kullanılan, runtime'da gerekli olmayan araçlar:
 
 ## Gereksinimler
 
-- **Node.js** 18 veya 20 LTS
+- **Node.js** 20.19+ LTS
 - **npm** (proje lockfile'ı npm kullanır)
 - Android için: **Android Studio**, **Android SDK** (PATH'te `adb`), **JDK 17 veya 21**
 - iOS için: macOS + Xcode (bu repoda iOS henüz doğrulanmadı)
@@ -96,15 +99,15 @@ android/app/build/outputs/apk/release/app-release.apk
 ## Uygulama Akışı
 
 ```
-Ana Ekran (seviye + chapter grid)
-   ├── Find My Level     → 10 soruluk vocab testi → sonuç + cevap incelemesi → "Recommended: B1" rozeti
-   ├── Review Hard Words (N)  → zor işaretlenen kelimeleri swipe ile tekrar et
+Ana Ekran (günlük hedef + seviye + chapter grid)
+   ├── Find My Level     → 10 soruluk vocab testi → sonuç + cevap incelemesi → "Recommended Level: B1" rozeti
+   ├── Review Hard Words (N)  → bilinemeyen kelimeler, en çok hata yapılan önce
    └── Chapter
         ├── Flashcard (5)  → Eşleştirme (5)
         ├── Flashcard (5)  → Eşleştirme (5)
         ├── Flashcard (5)  → Eşleştirme (5)
         ├── Success ekranı (konfeti)
-        └── Reading (chapter'ın 15 kelimesini içeren tema çerçeveli mini hikaye)
+        └── Reading (chapter kelimeleriyle hikaye; dinle, çevir, kelimeye dokun)
               └── FINISH CHAPTER  → chapter'ı yeşil işaretler, ana ekrana döner
 ```
 
@@ -115,13 +118,17 @@ Ana Ekran (seviye + chapter grid)
 ```
 app/                  Expo Router ekranları
   _layout.tsx           Kök Stack kaydı
-  index.tsx             Ana ekran (seviyeler + chapter'lar + review/test butonları)
-  flashcards.tsx        Swipe desti (5'er kartlık mini-turlar)
+  index.tsx             Ana ekran (günlük hedef, seviyeler, chapter'lar, review/test butonları)
+  flashcards.tsx        Çalışma turları (5 kart, geri alma)
   matching.tsx          Eşleştirme mini oyunu
   success.tsx           Chapter bitiş ekranı (konfeti)
-  reading.tsx           Tema çerçeveli okuma + FINISH CHAPTER
+  reading.tsx           Etkileşimli hikaye + FINISH CHAPTER
   review.tsx            Zor kelimeler tekrar modu
   onboarding.tsx        Find My Level seviye testi
+
+components/
+  SwipeCardDeck.tsx     Gesture tabanlı, geri almalı swipe destesi
+  FlashcardItem.tsx     Flashcard yüzleri + ses kontrolleri
 
 assets/
   bee.png               Ana ekran illüstrasyonu
@@ -137,35 +144,44 @@ store/
 utils/
   wordHelper.ts         Chapter/grup yardımcıları, ID lookup, reading okuyucu
   placement.ts          Dengeli soru seçimi (2/seviye) + puanlama
+  speech.ts             Metin okuma sarmalayıcısı
+  text.ts               Locale güvenli büyük/küçük harf (İ/I) + yerel tarih anahtarı
 
 hooks/                  Color scheme hook'u (root layout kullanıyor)
-scripts/                Veri üretim pipeline'ı (aşağıda)
-android/                Native proje (npx expo prebuild ile üretilir)
+scripts/                Veri pipeline'ı (aşağıda)
+android/                Native proje (expo prebuild ile üretilir, git'e girmez)
 ```
 
 ---
 
 ## Veri Üretim Pipeline'ı (scripts/)
 
-Tüm script'ler **deterministic ve güvenli olduğu yerlerde idempotent**'tır; JSON verisini kaynaktan yeniden üretmek için varlar.
+Doğruluk kaynağı, `assets/data/` altındaki commit'lenmiş JSON'dur; uygulamayı çalıştırmak için hiçbir script gerekmez. v2.0'dan itibaren örnek cümleler ve okuma parçaları şablon çıktısı değil, tek tek yazılmış içeriktir.
 
-| Script | Amaç | Ne zaman çalıştırılır |
-|---|---|---|
-| `buildWords.js` | PDF'den çıkarılan metni parse eder → A1…C1 JSON üretir (her biri 900), eksikleri `manualWords.js`'ten tamamlar | PDF veya manuel ekleme güncellenince |
-| `manualWords.js` | Bir seviyenin PDF'inde 900 benzersiz kelime yoksa, açığı kapatan elle eklenen kelimeler | Manuel eklemelerin kaynağı |
-| `shuffleWords.js` | Deterministic Fisher–Yates shuffle (seviye başına sabit seed) — chapter'ların alfabetik kalmaması için | `buildWords.js`'ten sonra **bir kez**. ⚠️ Idempotent değil — tekrar çalıştırırsanız yeniden karışır |
-| `verifyShuffle.js` | Kabul kontrolü: her seviye 60×15, duplicate yok, baş harfler karışık | Shuffle'dan sonra |
-| `fetchPOS.js` | Her kelimenin sözcük türünü Datamuse'tan çeker (cache'li) | Bir kez (cache: `.cache/pos.json`) |
-| `buildSentences.js` | Her kelimeye POS uyumlu şablon örnek cümle üretir | POS çekiminden sonra |
-| `fetchSynonyms.js` | Datamuse'tan synonym/antonym; sıkı filtre + kara liste ile | Bir kez (cache: `.cache/datamuse.json`) |
-| `auditSynonyms.js` | Synonym/antonym çiftleri için çift yönlü + POS denetimi | Çekim sonrası / temizlik için |
-| `buildReadings.js` | Her chapter için 15 kelimesinden tema çerçeveli reading üretir | Kelime verisi kesinleşince |
-| `verifyReadings.js` | Kapsama + uzunluk + yasaklı kalıp denetimi | Reading üretiminden sonra |
-| `auditReadings.js` | Gramer denetimi (artikel, iyelik, kısaltma, sayı) | Reading üretiminden sonra |
-| `buildPlacement.js` | Gerçek kelime verisinden 100 soruluk placement bankı üretir | Bir kez / kelime verisi değişince |
-| `reset-project.js` | (Expo şablonundan miras) `app/` klasörünü sıfırlar — **güvenle silinebilir** |
+> ⚠️ `buildWords.js`, `shuffleWords.js`, `buildSentences.js` ve `buildReadings.js` v1 üretim akışına aittir. Yeniden çalıştırmak **v2 içeriğinin üzerine yazar**.
 
-Reading sistemi için tam dokümantasyon: [READING_CHECKPOINT.md](READING_CHECKPOINT.md).
+**Güncel (denetim ve bakım)**
+
+| Script | Amaç |
+|---|---|
+| `auditContentQuality.js` | Kelime, cümle, okuma ve placement verisinin kalite denetimi |
+| `verifyShuffle.js` | Her seviye 60×15, duplicate yok, baş harfler karışık |
+| `verifyReadings.js`, `auditReadings.js`, `auditSynonyms.js` | Reading ve synonym/antonym kontrolleri (v1 için yazıldı) |
+| `buildPlacement.js` | Placement bankını kelime verisinden yeniden üretir |
+| `repairOxfordMeanings.py` | Türkçe anlam ve sözcük türlerini Oxford PDF'lerinden yeniden çıkarır (PyMuPDF gerekir) |
+| `exportShards.py`, `mergeContentShards.py` | Kelimeleri parçalar halinde dışa aktarır, yazılan cümle/reading'leri geri birleştirir (parça dosyaları `.cache/` altında, repoda yok) |
+| `buildGoldenIcons.py` | `assets/image.png`'den ikon ve splash üretir (Pillow, NumPy gerekir) |
+
+**Eski (v1 üretimi)**
+
+| Script | Amaç |
+|---|---|
+| `buildWords.js`, `manualWords.js` | PDF metni + elle eklemeler → seviye başına 900 kelime |
+| `shuffleWords.js` | Seed'li karıştırma (idempotent değil) |
+| `fetchPOS.js`, `fetchSynonyms.js` | Bir kerelik Datamuse çekimleri |
+| `buildSentences.js`, `buildReadings.js` | Şablon tabanlı cümle ve okuma parçaları |
+
+[READING_CHECKPOINT.md](READING_CHECKPOINT.md), v1'in şablon tabanlı reading sistemini anlatır ve tarihçe için saklanır.
 
 ---
 
@@ -177,7 +193,9 @@ Reading sistemi için tam dokümantasyon: [READING_CHECKPOINT.md](READING_CHECKP
 - `placementResult` — son test sonucu (cevaplar, puan, completedAt) — incelemek için
 - `completedChapters` — `{ 'A2-11': true, ... }` — yeşil chapter butonları için
 - `failedWords` — `{ 'A1-12-3': 2, ... }` — review modu için
-- `streak`, `lastStreakDate` — günlük streak
+- `streak`, `lastStreakDate` — art arda "I know" sayısı; hata yapınca veya yeni günde sıfırlanır
+- `dailyGoal`, `dailyWordsCount`, `dailyWordsDate`, `dailyLearnedIds` — günlük hedef ilerlemesi
+- `speechAccent`, `speechSlow` — telaffuz tercihleri
 - `hasSeenSwipeTutorial` — tek seferlik öğretici bayrağı
 
 Aktif chapter verisi (mevcut deste, grup indeksi, reading text) yalnızca RAM'de tutulur.
