@@ -5,43 +5,12 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
+import { useCanToggleAccent } from '../hooks/use-can-toggle-accent';
 import { Word, useVocabularyStore } from '../store/useVocabularyStore';
+import { STORY_TOKEN_SPLIT, buildInflectionLookup } from '../utils/inflections';
 import { speakEnglish, stopSpeech } from '../utils/speech';
 import { toEnUpper } from '../utils/text';
 import { getChapterReading, getChapterWords } from '../utils/wordHelper';
-
-/**
- * Bir bölüm kelimesi için olası İngilizce çekimli biçimleri (çoğul, geçmiş zaman, -ing vb.) üretir.
- */
-function buildWordInflections(baseWord: string): string[] {
-  const w = baseWord.toLowerCase().trim();
-  if (!w) return [];
-  const forms = new Set<string>([w, `${w}s`, `${w}es`, `${w}d`, `${w}ed`, `${w}ing`, `${w}er`, `${w}est`, `${w}ly`]);
-
-  if (w.endsWith('e') && w.length > 2) {
-    const stem = w.slice(0, -1);
-    forms.add(`${stem}ing`);
-    forms.add(`${stem}ed`);
-    forms.add(`${stem}er`);
-    forms.add(`${stem}est`);
-  }
-  if (w.endsWith('y') && w.length > 2) {
-    const stem = w.slice(0, -1);
-    forms.add(`${stem}ies`);
-    forms.add(`${stem}ied`);
-    forms.add(`${stem}ier`);
-    forms.add(`${stem}iest`);
-    forms.add(`${stem}ily`);
-  }
-  if (w.length >= 3 && /[aeiou][bcdfghjklmnpqrstvwxz]$/.test(w)) {
-    const last = w[w.length - 1];
-    forms.add(`${w}${last}ed`);
-    forms.add(`${w}${last}ing`);
-    forms.add(`${w}${last}er`);
-    forms.add(`${w}${last}est`);
-  }
-  return Array.from(forms);
-}
 
 export default function ReadingScreen() {
   const router = useRouter();
@@ -51,10 +20,12 @@ export default function ReadingScreen() {
   const storeReading = useVocabularyStore((state) => state.reading);
   const storeWords = useVocabularyStore((state) => state.words);
   const markChapterComplete = useVocabularyStore((state) => state.markChapterComplete);
+  const saveChapterProgress = useVocabularyStore((state) => state.saveChapterProgress);
   const speechAccent = useVocabularyStore((state) => state.speechAccent);
   const speechSlow = useVocabularyStore((state) => state.speechSlow);
   const toggleSpeechAccent = useVocabularyStore((state) => state.toggleSpeechAccent);
   const toggleSpeechSlow = useVocabularyStore((state) => state.toggleSpeechSlow);
+  const canToggleAccent = useCanToggleAccent();
 
   const [showTranslation, setShowTranslation] = useState(false);
   const [isSpeakingStory, setIsSpeakingStory] = useState(false);
@@ -74,23 +45,11 @@ export default function ReadingScreen() {
     return [];
   }, [chapter, level, storeWords]);
 
-  const inflectionLookup = useMemo(() => {
-    const map = new Map<string, Word>();
-    // Çok yaygın bağlaç/artikeller bölüm kelimesi değilse eşleşmez; bölüm kelimesi olsa bile tam eşleşme önceliklidir
-    for (const w of chapterWords) {
-      for (const inf of buildWordInflections(w.word)) {
-        if (!map.has(inf)) {
-          map.set(inf, w);
-        }
-      }
-      map.set(w.word.toLowerCase(), w);
-    }
-    return map;
-  }, [chapterWords]);
+  const inflectionLookup = useMemo(() => buildInflectionLookup(chapterWords), [chapterWords]);
 
   const storyTokens = useMemo(() => {
     if (!reading?.text) return [];
-    return String(reading.text).split(/([A-Za-z'-]+)/);
+    return String(reading.text).split(STORY_TOKEN_SPLIT);
   }, [reading?.text]);
 
   useEffect(() => {
@@ -98,6 +57,23 @@ export default function ReadingScreen() {
       stopSpeech();
     };
   }, []);
+
+  useEffect(() => {
+    const { level: activeLevel, chapter: activeChapter } = useVocabularyStore.getState();
+    if (activeLevel === level && activeChapter === Number(chapter)) {
+      saveChapterProgress({ phase: 'reading' });
+    }
+  }, [level, chapter, saveChapterProgress]);
+
+  // Kapatma: bölümü tamamlanmış saymaz, bir sonraki girişte okuma aşamasından devam edilir
+  const handleClose = () => {
+    if (isFinishingRef.current) return;
+    isFinishingRef.current = true;
+    stopSpeech();
+    Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
+    router.dismissAll();
+    router.push('/');
+  };
 
   const handleFinish = () => {
     if (isFinishingRef.current) return;
@@ -190,7 +166,7 @@ export default function ReadingScreen() {
     return (
       <View style={styles.loadingContainer}>
         <Text style={styles.loadingText}>Loading Story...</Text>
-        <TouchableOpacity style={styles.backBtn} onPress={handleFinish}>
+        <TouchableOpacity style={styles.backBtn} onPress={handleClose}>
           <Text style={styles.backBtnText}>{toEnUpper('Go Back')}</Text>
         </TouchableOpacity>
       </View>
@@ -201,7 +177,7 @@ export default function ReadingScreen() {
     <View style={styles.container}>
       <View style={[styles.header, { paddingTop: Math.max(insets.top, 16) + 10 }]}>
         <TouchableOpacity
-          onPress={handleFinish}
+          onPress={handleClose}
           hitSlop={{ top: 10, bottom: 10, left: 10, right: 10 }}
         >
           <MaterialCommunityIcons name="close" size={26} color="#FFF" />
@@ -238,11 +214,13 @@ export default function ReadingScreen() {
           </TouchableOpacity>
 
           <View style={styles.audioOptions}>
-            <TouchableOpacity style={styles.audioChip} onPress={handleAccentSwitch}>
-              <Text style={styles.audioChipText}>
-                {speechAccent === 'en-US' ? 'US' : 'UK'}
-              </Text>
-            </TouchableOpacity>
+            {canToggleAccent ? (
+              <TouchableOpacity style={styles.audioChip} onPress={handleAccentSwitch}>
+                <Text style={styles.audioChipText}>
+                  {speechAccent === 'en-US' ? 'US' : 'UK'}
+                </Text>
+              </TouchableOpacity>
+            ) : null}
 
             <TouchableOpacity
               style={[styles.audioChip, speechSlow && styles.audioChipActive]}

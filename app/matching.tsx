@@ -1,11 +1,11 @@
 import { MaterialCommunityIcons } from '@expo/vector-icons';
 import * as Haptics from 'expo-haptics';
-import { useLocalSearchParams, useRouter } from 'expo-router';
-import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { useFocusEffect, useLocalSearchParams, useRouter } from 'expo-router';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { useVocabularyStore } from '../store/useVocabularyStore';
+import { getChapterKey, useVocabularyStore } from '../store/useVocabularyStore';
 import { toEnUpper } from '../utils/text';
 import { GROUPS_PER_CHAPTER, getGroupWords } from '../utils/wordHelper';
 
@@ -32,6 +32,7 @@ export default function MatchingGame() {
   const groupIndex = useVocabularyStore((state) => state.groupIndex);
   const nextGroup = useVocabularyStore((state) => state.nextGroup);
   const recordStepResult = useVocabularyStore((state) => state.recordStepResult);
+  const saveChapterProgress = useVocabularyStore((state) => state.saveChapterProgress);
 
   const effectiveBatch = useMemo(() => {
     if (currentBatch && currentBatch.length > 0) return currentBatch;
@@ -47,6 +48,7 @@ export default function MatchingGame() {
   const [errorPair, setErrorPair] = useState<{ left: string; right: string } | null>(null);
 
   const isContinuingRef = useRef(false);
+  const matchedRef = useRef<string[]>([]);
   const errorTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   useEffect(() => {
@@ -62,13 +64,27 @@ export default function MatchingGame() {
 
       setLeftWords(shuffle(left));
       setRightWords(shuffle(right));
-      setMatchedPairs([]);
+      const saved =
+        useVocabularyStore.getState().chapterProgress[getChapterKey(String(level), String(chapter))];
+      const restored =
+        saved?.phase === 'matching'
+          ? saved.matchedIds.filter((id) => effectiveBatch.some((w) => w.id === id))
+          : [];
+      matchedRef.current = restored;
+      setMatchedPairs(restored);
       setSelectedLeft(null);
       setSelectedRight(null);
       setErrorPair(null);
       isContinuingRef.current = false;
     }
-  }, [effectiveBatch]);
+  }, [effectiveBatch, level, chapter]);
+
+  // Başarı ekranından geri dönüldüğünde "Continue" ve kapatma butonu kilitli kalmasın
+  useFocusEffect(
+    useCallback(() => {
+      isContinuingRef.current = false;
+    }, [])
+  );
 
   useEffect(() => {
     if (!selectedLeft || !selectedRight) return;
@@ -76,11 +92,16 @@ export default function MatchingGame() {
     if (selectedLeft === selectedRight) {
       recordStepResult(true);
       Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success);
-      setMatchedPairs((prev) => (prev.includes(selectedLeft) ? prev : [...prev, selectedLeft]));
+      if (!matchedRef.current.includes(selectedLeft)) {
+        matchedRef.current = [...matchedRef.current, selectedLeft];
+      }
+      setMatchedPairs(matchedRef.current);
+      saveChapterProgress({ phase: 'matching', matchedIds: matchedRef.current });
       setSelectedLeft(null);
       setSelectedRight(null);
     } else {
       recordStepResult(false);
+      saveChapterProgress({ phase: 'matching', matchedIds: matchedRef.current });
       Haptics.notificationAsync(Haptics.NotificationFeedbackType.Error);
       setErrorPair({ left: selectedLeft, right: selectedRight });
 
@@ -90,7 +111,7 @@ export default function MatchingGame() {
         setSelectedRight(null);
       }, 450);
     }
-  }, [selectedLeft, selectedRight, recordStepResult]);
+  }, [selectedLeft, selectedRight, recordStepResult, saveChapterProgress]);
 
   const allMatched = leftWords.length > 0 && matchedPairs.length === leftWords.length;
 
@@ -112,12 +133,20 @@ export default function MatchingGame() {
     Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium);
 
     if (groupIndex >= GROUPS_PER_CHAPTER - 1) {
+      saveChapterProgress({ phase: 'success' });
       router.push({
         pathname: '/success',
         params: { level: String(level), chapter: String(chapter) },
       });
     } else {
       nextGroup();
+      saveChapterProgress({
+        phase: 'cards',
+        roundIds: [],
+        roundDone: 0,
+        roundFailedIds: [],
+        matchedIds: [],
+      });
       router.back();
     }
   };

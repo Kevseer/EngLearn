@@ -7,7 +7,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { useVocabularyStore } from '../store/useVocabularyStore';
 import { toEnUpper } from '../utils/text';
-import { getChapters } from '../utils/wordHelper';
+import { GROUPS_PER_CHAPTER, getChapters } from '../utils/wordHelper';
 
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'] as const;
 
@@ -18,6 +18,7 @@ export default function LevelsScreen() {
   const userLevel = useVocabularyStore((state) => state.userLevel);
   const failedWords = useVocabularyStore((state) => state.failedWords);
   const completedChapters = useVocabularyStore((state) => state.completedChapters);
+  const chapterProgress = useVocabularyStore((state) => state.chapterProgress);
   const dailyGoal = useVocabularyStore((state) => state.dailyGoal);
   const dailyWordsCount = useVocabularyStore((state) => state.dailyWordsCount);
   const syncDailyProgress = useVocabularyStore((state) => state.syncDailyProgress);
@@ -69,10 +70,22 @@ export default function LevelsScreen() {
       <View style={styles.chaptersGrid}>
         {chapters.map((ch) => {
           const completed = !!completedChapters[`${level}-${ch}`];
+          const progress = chapterProgress[`${level}-${ch}`];
+          const inProgress =
+            !!progress &&
+            (progress.phase !== 'cards' || progress.groupIndex > 0 || progress.totalSteps > 0);
+          const setsDone =
+            progress?.phase === 'success' || progress?.phase === 'reading'
+              ? GROUPS_PER_CHAPTER
+              : (progress?.groupIndex ?? 0);
           return (
             <TouchableOpacity
               key={ch}
-              style={[styles.chapterBtn, completed && styles.chapterBtnDone]}
+              style={[
+                styles.chapterBtn,
+                completed && styles.chapterBtnDone,
+                inProgress && styles.chapterBtnInProgress,
+              ]}
               activeOpacity={0.75}
               onPress={() =>
                 safePush({
@@ -91,6 +104,28 @@ export default function LevelsScreen() {
                   color="#4CAF50"
                   style={styles.chapterCheck}
                 />
+              )}
+              {inProgress && progress.phase === 'reading' && (
+                <MaterialCommunityIcons
+                  name="book-open-variant"
+                  size={13}
+                  color="#FFD700"
+                  style={styles.chapterReadingIcon}
+                />
+              )}
+              {inProgress && (
+                <View style={styles.setRow}>
+                  {Array.from({ length: GROUPS_PER_CHAPTER }, (_, i) => (
+                    <View
+                      key={i}
+                      style={[
+                        styles.setSegment,
+                        i === setsDone && styles.setSegmentCurrent,
+                        i < setsDone && styles.setSegmentDone,
+                      ]}
+                    />
+                  ))}
+                </View>
               )}
             </TouchableOpacity>
           );
@@ -411,6 +446,34 @@ const styles = StyleSheet.create({
   chapterBtnDone: {
     backgroundColor: '#0E2010',
     borderColor: '#4CAF50',
+  },
+  chapterBtnInProgress: {
+    borderColor: '#FFD700',
+  },
+  chapterReadingIcon: {
+    position: 'absolute',
+    top: 6,
+    left: 6,
+  },
+  setRow: {
+    position: 'absolute',
+    bottom: 5,
+    left: 14,
+    right: 14,
+    flexDirection: 'row',
+    gap: 3,
+  },
+  setSegment: {
+    flex: 1,
+    height: 3,
+    borderRadius: 2,
+    backgroundColor: '#444',
+  },
+  setSegmentCurrent: {
+    backgroundColor: '#7A6700',
+  },
+  setSegmentDone: {
+    backgroundColor: '#FFD700',
   },
   chapterBtnText: {
     color: '#FFD700',

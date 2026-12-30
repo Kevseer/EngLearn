@@ -20,6 +20,8 @@ export default function SuccessScreen() {
   const totalSteps = useVocabularyStore((state) => state.totalSteps);
   const wrongAnswers = useVocabularyStore((state) => state.wrongAnswers);
 
+  const saveChapterProgress = useVocabularyStore((state) => state.saveChapterProgress);
+
   const navLockRef = useRef(false);
 
   const chapterWords = level && chapter ? getChapterWords(String(level), Number(chapter)) : [];
@@ -32,6 +34,13 @@ export default function SuccessScreen() {
   useEffect(() => {
     Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success);
   }, []);
+
+  useEffect(() => {
+    const { level: activeLevel, chapter: activeChapter } = useVocabularyStore.getState();
+    if (activeLevel === level && activeChapter === Number(chapter)) {
+      saveChapterProgress({ phase: 'success' });
+    }
+  }, [level, chapter, saveChapterProgress]);
 
   const handleGoToStory = () => {
     if (navLockRef.current) return;
