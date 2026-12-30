@@ -3054,7 +3054,7 @@
     },
     {
       "id": "A1-54-4",
-      "word": "TRUE",
+      "word": "True",
       "translation": "Doğru",
       "meanings": [
         "Gerçek"
@@ -6586,7 +6586,7 @@
     },
     {
       "id": "A1-18-5",
-      "word": "FALSE",
+      "word": "False",
       "translation": "Yanlış",
       "meanings": [
         "Sahte"
@@ -8646,16 +8646,17 @@
     {
       "id": "A1-40-15",
       "word": "Practice",
-      "translation": "Pratik yapmak",
+      "translation": "Alıştırma",
       "meanings": [
-        "Alıştırma yapmak"
+        "Pratik",
+        "Uygulama"
       ],
-      "sentence": "Young musicians practice simple flute melodies every afternoon at four.",
+      "sentence": "Daily practice helps young musicians play the flute more confidently.",
       "synonyms": [
-        "Train"
+        "Training"
       ],
       "opposites": [],
-      "pos": "verb"
+      "pos": "noun"
     },
     {
       "id": "A1-30-13",
@@ -11734,8 +11735,8 @@
     {
       "chapter": 46,
       "title": "A1 Chapter 46 · The Ninety Candles",
-      "text": "It was the day before Derya's grandpa turned ninety. Derya wanted to make a cake, but she did not know how. \"You may use my kitchen,\" said the woman next door. \"That is my old book.\" Derya did not have much time. She was hungry, but she worked hard. Recipes did not interest her before; now they did. She ran her finger down the page, read the steps and poured flour into the bowl. \"You need to practice,\" said the woman, \"but you have a fine start.\" Grandpa had a fantastic party. \"How did you learn?\" he asked. Derya smiled. \"Now I have a new business idea!\"",
-      "translation": "Derya'nın dedesinin doksan yaşına girmesine bir gün kalmıştı. Derya bir pasta yapmak istiyordu ama nasıl yapılacağını bilmiyordu. Yan komşusu kadın, \"Mutfağımı kullanabilirsin,\" dedi. \"Şu da benim eski kitabım.\" Derya'nın çok zamanı yoktu. Acıkmıştı ama sıkı çalıştı. Tarifler eskiden onu hiç ilgilendirmezdi; şimdi ilgilendiriyordu. Parmağını sayfada aşağıya doğru gezdirdi, adımları okudu ve unu kâseye döktü. \"Pratik yapman lazım,\" dedi kadın, \"ama iyi bir başlangıç yaptın.\" Dede için harika bir parti oldu. \"Nasıl öğrendin?\" diye sordu. Derya gülümsedi. \"Şimdi yeni bir iş fikrim var!\""
+      "text": "It was the day before Derya's grandpa turned ninety. Derya wanted to make a cake, but she did not know how. \"You may use my kitchen,\" said the woman next door. \"That is my old book.\" Derya did not have much time. She was hungry, but she worked hard. Recipes did not interest her before; now they did. She ran her finger down the page, read the steps and poured flour into the bowl. \"You need some practice,\" said the woman, \"but you have a fine start.\" Grandpa had a fantastic party. \"How did you learn?\" he asked. Derya smiled. \"Now I have a new business idea!\"",
+      "translation": "Derya'nın dedesinin doksan yaşına girmesine bir gün kalmıştı. Derya bir pasta yapmak istiyordu ama nasıl yapılacağını bilmiyordu. Yan komşusu kadın, \"Mutfağımı kullanabilirsin,\" dedi. \"Şu da benim eski kitabım.\" Derya'nın çok zamanı yoktu. Acıkmıştı ama sıkı çalıştı. Tarifler eskiden onu hiç ilgilendirmezdi; şimdi ilgilendiriyordu. Parmağını sayfada aşağıya doğru gezdirdi, adımları okudu ve unu kâseye döktü. \"Biraz alıştırmaya ihtiyacın var,\" dedi kadın, \"ama iyi bir başlangıç yaptın.\" Dede için harika bir parti oldu. \"Nasıl öğrendin?\" diye sordu. Derya gülümsedi. \"Şimdi yeni bir iş fikrim var!\""
     },
     {
       "chapter": 47,

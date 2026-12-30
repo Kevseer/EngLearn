@@ -2306,10 +2306,9 @@
         "Patika",
         "Yol"
       ],
-      "sentence": "We followed a narrow forest track all the way to the lake.",
+      "sentence": "We found fresh deer tracks in the snow behind the cabin.",
       "synonyms": [
-        "Trail",
-        "Path"
+        "Trail"
       ],
       "opposites": [],
       "pos": "noun"
@@ -3902,7 +3901,7 @@
         "Ücret",
         "Kur"
       ],
-      "sentence": "The number of cyclists in the city is growing at a fast rate.",
+      "sentence": "The unemployment rate in our city fell to five percent last year.",
       "synonyms": [],
       "opposites": [],
       "pos": "noun"
@@ -8331,9 +8330,9 @@
     {
       "id": "A2-47-13",
       "word": "Tablet",
-      "translation": "Tablet",
+      "translation": "Hap",
       "meanings": [
-        "Hap"
+        "Tablet"
       ],
       "sentence": "Swallow one vitamin tablet with breakfast every morning during winter.",
       "synonyms": [],
