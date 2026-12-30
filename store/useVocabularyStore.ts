@@ -70,6 +70,35 @@ export interface PlacementResult {
   answers: PlacementAnswer[];
 }
 
+export type ChapterPhase = 'cards' | 'matching' | 'success' | 'reading';
+
+/** Yarım kalan bir bölümün kalıcı devam noktası. */
+export interface ChapterProgress {
+  phase: ChapterPhase;
+  groupIndex: number;
+  /** Aktif turda henüz kaydırılmamış kartlar (boşsa setin tamamı). */
+  roundIds: string[];
+  /** Aktif turda kaydırılmış kart sayısı (başlıktaki "Card x / y" için). */
+  roundDone: number;
+  /** "Bilmiyorum" denip sonraki tura kalacak kartlar. */
+  roundFailedIds: string[];
+  /** Eşleştirmede bulunan çiftler. */
+  matchedIds: string[];
+  totalSteps: number;
+  wrongAnswers: number;
+  /** Bölümün kelimeleri değişirse kaydı geçersiz saymak için. */
+  wordIds: string[];
+  updatedAt: string;
+}
+
+export type ChapterProgressPatch = Partial<
+  Pick<ChapterProgress, 'phase' | 'roundIds' | 'roundDone' | 'roundFailedIds' | 'matchedIds'>
+>;
+
+export function getChapterKey(level: string, chapter: number | string): string {
+  return `${level}-${chapter}`;
+}
+
 export interface UndoStepPayload {
   wasRight: boolean;
   wordId: string;
@@ -103,6 +132,7 @@ interface VocabularyState {
 
   userLevel: string | null;
   completedChapters: Record<string, boolean>;
+  chapterProgress: Record<string, ChapterProgress>;
   placementResult: PlacementResult | null;
   hasSeenSwipeTutorial: boolean;
 
@@ -116,6 +146,7 @@ interface VocabularyState {
   clearFailedWords: () => void;
   recordStepResult: (isCorrect: boolean) => void;
   resetChapterProgress: () => void;
+  saveChapterProgress: (patch: ChapterProgressPatch) => void;
   setCurrentBatch: (batch: Word[]) => void;
   nextGroup: () => void;
   addLearnedWord: (wordId?: string) => boolean;
@@ -157,6 +188,7 @@ export const useVocabularyStore = create<VocabularyState>()(
 
       userLevel: null,
       completedChapters: {},
+      chapterProgress: {},
       placementResult: null,
       hasSeenSwipeTutorial: false,
 
@@ -165,15 +197,24 @@ export const useVocabularyStore = create<VocabularyState>()(
 
       loadChapter: (level, chapter, chapterData) => {
         const words = [...chapterData.words];
+        const key = getChapterKey(level, chapter);
+        const saved = get().chapterProgress[key];
+        const isValid =
+          !!saved &&
+          saved.wordIds.length === words.length &&
+          saved.wordIds.every((id, i) => id === words[i].id);
+        const { [key]: _stale, ...otherProgress } = get().chapterProgress;
+
         set({
           level,
           chapter,
           words,
           reading: chapterData.reading || null,
-          groupIndex: 0,
+          groupIndex: isValid ? saved.groupIndex : 0,
           currentBatch: [],
-          totalSteps: 0,
-          wrongAnswers: 0,
+          totalSteps: isValid ? saved.totalSteps : 0,
+          wrongAnswers: isValid ? saved.wrongAnswers : 0,
+          ...(saved && !isValid ? { chapterProgress: otherProgress } : null),
         });
       },
 
@@ -220,6 +261,33 @@ export const useVocabularyStore = create<VocabularyState>()(
         })),
 
       resetChapterProgress: () => set({ totalSteps: 0, wrongAnswers: 0 }),
+
+      saveChapterProgress: (patch) =>
+        set((state) => {
+          if (!state.level || !state.chapter || state.words.length === 0) return state;
+          const key = getChapterKey(state.level, state.chapter);
+          const previous = state.chapterProgress[key];
+          return {
+            chapterProgress: {
+              ...state.chapterProgress,
+              [key]: {
+                ...(previous ?? {
+                  phase: 'cards',
+                  roundIds: [],
+                  roundDone: 0,
+                  roundFailedIds: [],
+                  matchedIds: [],
+                }),
+                ...patch,
+                groupIndex: state.groupIndex,
+                totalSteps: state.totalSteps,
+                wrongAnswers: state.wrongAnswers,
+                wordIds: state.words.map((w) => w.id),
+                updatedAt: new Date().toISOString(),
+              },
+            },
+          };
+        }),
 
       setCurrentBatch: (batch) => set({ currentBatch: batch }),
 
@@ -330,9 +398,14 @@ export const useVocabularyStore = create<VocabularyState>()(
       setUserLevel: (level) => set({ userLevel: level }),
 
       markChapterComplete: (level, chapter) =>
-        set((state) => ({
-          completedChapters: { ...state.completedChapters, [`${level}-${chapter}`]: true },
-        })),
+        set((state) => {
+          const key = getChapterKey(level, chapter);
+          const { [key]: _finished, ...chapterProgress } = state.chapterProgress;
+          return {
+            completedChapters: { ...state.completedChapters, [key]: true },
+            chapterProgress,
+          };
+        }),
 
       isChapterComplete: (level, chapter) => !!get().completedChapters[`${level}-${chapter}`],
 
@@ -364,6 +437,7 @@ export const useVocabularyStore = create<VocabularyState>()(
         dailyLearnedIds: state.dailyLearnedIds,
         userLevel: state.userLevel,
         completedChapters: state.completedChapters,
+        chapterProgress: state.chapterProgress,
         placementResult: state.placementResult,
         hasSeenSwipeTutorial: state.hasSeenSwipeTutorial,
         speechAccent: state.speechAccent,

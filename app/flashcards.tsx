@@ -7,7 +7,12 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { FlashcardItem } from '../components/FlashcardItem';
 import { SwipeCardDeck, SwipeCardDeckHandle } from '../components/SwipeCardDeck';
-import { Word, useVocabularyStore } from '../store/useVocabularyStore';
+import {
+  ChapterProgress,
+  Word,
+  getChapterKey,
+  useVocabularyStore,
+} from '../store/useVocabularyStore';
 import { stopSpeech } from '../utils/speech';
 import { toEnUpper } from '../utils/text';
 import { GROUPS_PER_CHAPTER, GROUP_SIZE, getChapterReading, getChapterWords } from '../utils/wordHelper';
@@ -25,7 +30,11 @@ interface UndoHistoryEntry {
 export default function FlashcardsScreen() {
   const router = useRouter();
   const insets = useSafeAreaInsets();
-  const { level, chapter } = useLocalSearchParams<{ level: string; chapter: string }>();
+  const { level, chapter, resume } = useLocalSearchParams<{
+    level: string;
+    chapter: string;
+    resume?: string;
+  }>();
 
   const loadChapter = useVocabularyStore((state) => state.loadChapter);
   const words = useVocabularyStore((state) => state.words);
@@ -41,12 +50,18 @@ export default function FlashcardsScreen() {
   const streak = useVocabularyStore((state) => state.streak);
   const hasSeenSwipeTutorial = useVocabularyStore((state) => state.hasSeenSwipeTutorial);
   const setSwipeTutorialSeen = useVocabularyStore((state) => state.setSwipeTutorialSeen);
+  const saveChapterProgress = useVocabularyStore((state) => state.saveChapterProgress);
 
   const [deck, setDeck] = useState<Word[]>([]);
   const [isLoaded, setIsLoaded] = useState(false);
   const [roundCounter, setRoundCounter] = useState(0);
   const [swipedInRound, setSwipedInRound] = useState(0);
   const [canUndo, setCanUndo] = useState(false);
+  const [roundOffset, setRoundOffset] = useState(0);
+  const [isHydrated, setIsHydrated] = useState(() => useVocabularyStore.persist.hasHydrated());
+  const [resumeMatching, setResumeMatching] = useState(false);
+  // Matching'e devam ederken bu ekran yığında altta kalır; geri dönülene kadar boş görünür
+  const [isBridging, setIsBridging] = useState(false);
 
   const [showTutorial, setShowTutorial] = useState(!hasSeenSwipeTutorial);
   const [showHint, setShowHint] = useState(true);
@@ -57,6 +72,9 @@ export default function FlashcardsScreen() {
   const deckRef = useRef<SwipeCardDeckHandle>(null);
   const isNavigatingRef = useRef(false);
   const activeGroupRef = useRef(-1);
+  const resumeRef = useRef<ChapterProgress | null>(null);
+  const roundRef = useRef({ deck, offset: roundOffset });
+  roundRef.current = { deck, offset: roundOffset };
 
   useEffect(() => {
     return () => {
@@ -64,8 +82,16 @@ export default function FlashcardsScreen() {
     };
   }, []);
 
+  // Kayıtlı ilerleme AsyncStorage'dan okunmadan devam kararı verilmez
   useEffect(() => {
-    if (level && chapter && !isLoaded) {
+    if (isHydrated) return;
+    const unsubscribe = useVocabularyStore.persist.onFinishHydration(() => setIsHydrated(true));
+    if (useVocabularyStore.persist.hasHydrated()) setIsHydrated(true);
+    return unsubscribe;
+  }, [isHydrated]);
+
+  useEffect(() => {
+    if (isHydrated && level && chapter && !isLoaded) {
       resetStreakIfNewDay();
       const chapterNumber = Number(chapter);
       const chapterWords = getChapterWords(String(level), chapterNumber);
@@ -76,10 +102,21 @@ export default function FlashcardsScreen() {
           words: chapterWords,
           reading: chapterReading,
         });
+
+        const key = getChapterKey(String(level), chapterNumber);
+        const saved = useVocabularyStore.getState().chapterProgress[key] ?? null;
+        if (saved?.phase === 'success' || saved?.phase === 'reading') {
+          router.replace({
+            pathname: saved.phase === 'success' ? '/success' : '/reading',
+            params: { level: String(level), chapter: String(chapter), resume: '1' },
+          });
+          return;
+        }
+        resumeRef.current = saved;
         setIsLoaded(true);
       }
     }
-  }, [level, chapter, isLoaded, loadChapter, resetStreakIfNewDay]);
+  }, [isHydrated, level, chapter, isLoaded, loadChapter, resetStreakIfNewDay, router]);
 
   useEffect(() => {
     if (isLoaded && words.length > 0) {
@@ -92,7 +129,32 @@ export default function FlashcardsScreen() {
         setCanUndo(false);
         isNavigatingRef.current = false;
         activeGroupRef.current = groupIndex;
-        setDeck([...groupWords]);
+
+        let nextDeck = groupWords;
+        let offset = 0;
+        const saved = resumeRef.current;
+        resumeRef.current = null;
+        setIsBridging(saved?.phase === 'matching' && saved.groupIndex === groupIndex);
+        if (saved && saved.groupIndex === groupIndex) {
+          if (saved.phase === 'matching') {
+            setResumeMatching(true);
+          } else {
+            const pick = (ids: string[]) =>
+              ids.flatMap((id) => groupWords.filter((w) => w.id === id));
+            const remaining = pick(saved.roundIds);
+            const failed = pick(saved.roundFailedIds);
+            if (remaining.length > 0) {
+              nextDeck = remaining;
+              offset = saved.roundDone;
+              failedCardsRef.current = failed;
+            } else if (failed.length > 0) {
+              nextDeck = failed;
+            }
+          }
+        }
+
+        setDeck([...nextDeck]);
+        setRoundOffset(offset);
         setSwipedInRound(0);
         setRoundCounter((prev) => prev + 1);
       }
@@ -102,7 +164,9 @@ export default function FlashcardsScreen() {
   useFocusEffect(
     useCallback(() => {
       if (isNavigatingRef.current && isLoaded && words.length > 0 && activeGroupRef.current === groupIndex) {
+        // isNavigatingRef yalnızca push çağrıldıktan sonra true olur; ilk odaklanma köprüyü kapatmaz
         isNavigatingRef.current = false;
+        setIsBridging(false);
         const startIdx = groupIndex * GROUP_SIZE;
         const groupWords = words.slice(startIdx, startIdx + GROUP_SIZE);
         if (groupWords.length > 0) {
@@ -110,11 +174,40 @@ export default function FlashcardsScreen() {
           undoStackRef.current = [];
           setCanUndo(false);
           setDeck([...groupWords]);
+          setRoundOffset(0);
           setSwipedInRound(0);
           setRoundCounter((prev) => prev + 1);
         }
       }
     }, [isLoaded, words, groupIndex])
+  );
+
+  // Eşleştirme aşamasında kalındıysa doğrudan oraya geç. Bu ekran yığında altta kalır
+  // (matching "router.back" ile buraya döner). useFocusEffect'ten sonra tanımlı olmalı.
+  useEffect(() => {
+    if (!resumeMatching) return;
+    setResumeMatching(false);
+    isNavigatingRef.current = true;
+    setCurrentBatch(words.slice(groupIndex * GROUP_SIZE, (groupIndex + 1) * GROUP_SIZE));
+    router.push({
+      pathname: '/matching',
+      params: { level: String(level), chapter: String(chapter), resume: '1' },
+    });
+  }, [resumeMatching, words, groupIndex, level, chapter, router, setCurrentBatch]);
+
+  /** Aktif turu, ilk `swiped` kartı geçilmiş sayarak kalıcı olarak kaydeder. */
+  const persistRound = useCallback(
+    (swiped: number) => {
+      const { deck: roundDeck, offset } = roundRef.current;
+      saveChapterProgress({
+        phase: 'cards',
+        roundIds: roundDeck.slice(swiped).map((c) => c.id),
+        roundDone: offset + swiped,
+        roundFailedIds: failedCardsRef.current.map((c) => c.id),
+        matchedIds: [],
+      });
+    },
+    [saveChapterProgress]
   );
 
   useEffect(() => {
@@ -181,8 +274,9 @@ export default function FlashcardsScreen() {
       });
       setCanUndo(true);
       setSwipedInRound((c) => c + 1);
+      persistRound(index + 1);
     },
-    [addFailedWord, recordStepResult, resetStreak, showHint]
+    [addFailedWord, persistRound, recordStepResult, resetStreak, showHint]
   );
 
   const handleSwipeRight = useCallback(
@@ -209,8 +303,9 @@ export default function FlashcardsScreen() {
       });
       setCanUndo(true);
       setSwipedInRound((c) => c + 1);
+      persistRound(index + 1);
     },
-    [addLearnedWord, recordStepResult, showHint]
+    [addLearnedWord, persistRound, recordStepResult, showHint]
   );
 
   const handleUndo = () => {
@@ -237,6 +332,7 @@ export default function FlashcardsScreen() {
     });
 
     setSwipedInRound((c) => Math.max(0, c - 1));
+    persistRound(last.cardIndex);
   };
 
   const handleSwipedAll = useCallback(() => {
@@ -247,8 +343,15 @@ export default function FlashcardsScreen() {
       undoStackRef.current = [];
       setCanUndo(false);
       setDeck(remaining);
+      setRoundOffset(0);
       setSwipedInRound(0);
       setRoundCounter((prev) => prev + 1);
+      saveChapterProgress({
+        phase: 'cards',
+        roundIds: remaining.map((c) => c.id),
+        roundDone: 0,
+        roundFailedIds: [],
+      });
       return;
     }
 
@@ -260,12 +363,19 @@ export default function FlashcardsScreen() {
     const startIdx = groupIndex * GROUP_SIZE;
     const groupWords = words.slice(startIdx, startIdx + GROUP_SIZE);
     setCurrentBatch(groupWords);
+    saveChapterProgress({
+      phase: 'matching',
+      roundIds: [],
+      roundDone: 0,
+      roundFailedIds: [],
+      matchedIds: [],
+    });
 
     router.push({
       pathname: '/matching',
       params: { level: String(level), chapter: String(chapter) },
     });
-  }, [chapter, groupIndex, level, router, setCurrentBatch, words]);
+  }, [chapter, groupIndex, level, router, saveChapterProgress, setCurrentBatch, words]);
 
   const handleKnowButton = () => {
     if (showHint) setShowHint(false);
@@ -283,17 +393,21 @@ export default function FlashcardsScreen() {
     setSwipeTutorialSeen();
   };
 
-  if (deck.length === 0) {
+  if (isBridging || deck.length === 0) {
     return (
       <View style={styles.loadingContainer}>
-        <Text style={styles.loadingText}>Preparing cards...</Text>
+        {!isBridging && !resume ? <Text style={styles.loadingText}>Preparing cards...</Text> : null}
       </View>
     );
   }
 
   const totalSets = Math.max(1, Math.min(GROUPS_PER_CHAPTER, Math.ceil(words.length / GROUP_SIZE)));
-  const currentCardDisplay = Math.min(swipedInRound + 1, deck.length);
-  const currentSetProgressPct = Math.min(100, Math.round((swipedInRound / deck.length) * 100));
+  const roundSize = roundOffset + deck.length;
+  const currentCardDisplay = Math.min(roundOffset + swipedInRound + 1, roundSize);
+  const currentSetProgressPct = Math.min(
+    100,
+    Math.round(((roundOffset + swipedInRound) / roundSize) * 100)
+  );
 
   return (
     <View style={styles.container}>
@@ -312,7 +426,7 @@ export default function FlashcardsScreen() {
             {level} - Chapter {chapter}
           </Text>
           <Text style={styles.headerSubtitle}>
-            Set {groupIndex + 1} / {totalSets}  ·  Card {currentCardDisplay} / {deck.length}
+            Set {groupIndex + 1} / {totalSets}  ·  Card {currentCardDisplay} / {roundSize}
           </Text>
         </View>
 

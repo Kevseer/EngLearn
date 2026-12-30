@@ -3,6 +3,7 @@ import * as Haptics from 'expo-haptics';
 import React, { useEffect, useMemo, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 
+import { useCanToggleAccent } from '../hooks/use-can-toggle-accent';
 import { Word, useVocabularyStore } from '../store/useVocabularyStore';
 import { speakEnglish, stopSpeech } from '../utils/speech';
 import { toEnUpper } from '../utils/text';
@@ -49,6 +50,7 @@ export function FlashcardItem({ card, isTopCard, missedCount = 0 }: FlashcardIte
   const speechSlow = useVocabularyStore((state) => state.speechSlow);
   const toggleSpeechAccent = useVocabularyStore((state) => state.toggleSpeechAccent);
   const toggleSpeechSlow = useVocabularyStore((state) => state.toggleSpeechSlow);
+  const canToggleAccent = useCanToggleAccent();
 
   useEffect(() => {
     setFlipped(false);
@@ -139,13 +141,15 @@ export function FlashcardItem({ card, isTopCard, missedCount = 0 }: FlashcardIte
         </View>
 
         <View style={styles.ttsControls}>
-          <TouchableOpacity
-            style={styles.ttsChip}
-            onPress={handleAccentToggle}
-            hitSlop={{ top: 8, bottom: 8, left: 6, right: 6 }}
-          >
-            <Text style={styles.ttsChipText}>{accentShort}</Text>
-          </TouchableOpacity>
+          {canToggleAccent ? (
+            <TouchableOpacity
+              style={styles.ttsChip}
+              onPress={handleAccentToggle}
+              hitSlop={{ top: 8, bottom: 8, left: 6, right: 6 }}
+            >
+              <Text style={styles.ttsChipText}>{accentShort}</Text>
+            </TouchableOpacity>
+          ) : null}
 
           <TouchableOpacity
             style={[styles.ttsChip, speechSlow && styles.ttsChipActive]}

@@ -109,7 +109,9 @@ def main():
             else:
                 print(f'UYARI: {lvl} Chapter {ch} okuma parçası eksik!')
 
-        level_data['readings'] = readings_list
+        # Okuma parçaları content/ + scripts/applyReadings.js ile yönetiliyor; yalnızca bilerek ez.
+        if '--overwrite-readings' in sys.argv:
+            level_data['readings'] = readings_list
 
         with open(data_path, 'w', encoding='utf-8') as f:
             json.dump(level_data, f, ensure_ascii=False, indent=2)

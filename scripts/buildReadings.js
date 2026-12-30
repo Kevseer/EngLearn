@@ -25,6 +25,12 @@ const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const CHAPTER_SIZE = 15;
 const DRY = process.argv.includes('--dry');
 
+// Okuma parçaları artık elle yazılıyor (content/ + scripts/applyReadings.js).
+if (!DRY && !process.argv.includes('--force')) {
+  console.error('Durduruldu: bu script el yazımı hikayelerin üzerine yazar. Bilerek yapıyorsan --force ekle.');
+  process.exit(1);
+}
+
 const pos = JSON.parse(fs.readFileSync(POS_FILE, 'utf-8'));
 
 // ---- Deterministic PRNG (chapter'a göre sabit tema/varyant seçimi) ----
