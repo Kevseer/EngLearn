@@ -90,7 +90,7 @@ function audit() {
 
       // Türkçe 'İ' yerine yanlışlıkla 'I' ile başlayan bozuk büyük harf kontrolü
       // (Gerçekten noktasız 'I' ile başlayan Türkçe kökler hariç tutulur: Isıtmak, Isırmak, Ilıman, Işık, Iska vb.)
-      const VALID_TR_DOTLESS_I = /^(Isı|Isi|Isır|Iska|Islak|Islah|Islık|Ismarla|Israr|Issız|Işık|Işıltı|Işıma|Ilık|Ilıman|Ilımlı|Irmak|Irk|Izgara|Izdırap|Istakoz|Ispanak|Itır)/;
+      const VALID_TR_DOTLESS_I = /^(Isı|Isi|Isır|Iska|Islak|Islah|Islık|Ismarla|Israr|Issız|Işık|Işıltı|Işıma|Işın|Ilık|Ilıman|Ilımlı|Irmak|Irk|Izgara|Izdırap|Istakoz|Ispanak|Itır)/;
       const checkTrI = (str) =>
         /^I[a-zçğıöşü]/.test(str) &&
         !VALID_TR_DOTLESS_I.test(str) &&

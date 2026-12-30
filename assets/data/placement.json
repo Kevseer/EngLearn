@@ -5,43 +5,43 @@
       "id": "placement-a1-001",
       "level": "A1",
       "type": "meaning_en_to_tr",
-      "word": "Today",
-      "question": "What does \"Today\" mean?",
+      "word": "End",
+      "question": "What does \"End\" mean?",
       "options": [
-        "Bugün",
-        "Sarışın",
-        "Köpek",
-        "Bal"
+        "Sona ermek",
+        "Buz",
+        "Perşembe",
+        "Sent"
       ],
-      "answer": "Bugün"
+      "answer": "Sona ermek"
     },
     {
       "id": "placement-a1-002",
       "level": "A1",
       "type": "meaning_en_to_tr",
-      "word": "Best",
-      "question": "What does \"Best\" mean?",
+      "word": "Write",
+      "question": "What does \"Write\" mean?",
       "options": [
-        "En iyi",
+        "Yazmak",
         "Banka",
-        "Çeyrek",
-        "Üzgün"
+        "Seçmek",
+        "Favori"
       ],
-      "answer": "En iyi"
+      "answer": "Yazmak"
     },
     {
       "id": "placement-a1-003",
       "level": "A1",
       "type": "meaning_en_to_tr",
-      "word": "November",
-      "question": "What does \"November\" mean?",
+      "word": "Song",
+      "question": "What does \"Song\" mean?",
       "options": [
-        "Soğukluk",
-        "Bisiklete binmek",
+        "Düşmek",
+        "Rahatlamak",
         "Uyumak",
-        "Kasım"
+        "Şarkı"
       ],
-      "answer": "Kasım"
+      "answer": "Şarkı"
     },
     {
       "id": "placement-a1-004",
@@ -50,10 +50,10 @@
       "word": "Pound",
       "question": "What does \"Pound\" mean?",
       "options": [
-        "Tekne",
-        "Kahverengi",
+        "Kafe",
+        "Fark",
         "Sterlin",
-        "Futbol"
+        "Elli"
       ],
       "answer": "Sterlin"
     },
@@ -61,29 +61,29 @@
       "id": "placement-a1-005",
       "level": "A1",
       "type": "meaning_en_to_tr",
-      "word": "Ice",
-      "question": "What does \"Ice\" mean?",
+      "word": "Ever",
+      "question": "What does \"Ever\" mean?",
       "options": [
-        "Tek",
-        "Buz",
-        "Yaşamak",
-        "Esas"
+        "Biber",
+        "Hiç",
+        "Teşekkür",
+        "Altında"
       ],
-      "answer": "Buz"
+      "answer": "Hiç"
     },
     {
       "id": "placement-a1-006",
       "level": "A1",
       "type": "meaning_en_to_tr",
-      "word": "Film",
-      "question": "What does \"Film\" mean?",
+      "word": "One",
+      "question": "What does \"One\" mean?",
       "options": [
         "Şeker",
-        "Yollamak",
-        "Film",
-        "Altmış"
+        "Bitirmek",
+        "Bir",
+        "Konu"
       ],
-      "answer": "Film"
+      "answer": "Bir"
     },
     {
       "id": "placement-a1-007",
@@ -93,9 +93,9 @@
       "question": "What does \"Hat\" mean?",
       "options": [
         "Şapka",
-        "Meydana gelmek",
-        "Kek",
-        "İnmek"
+        "Çeyrek",
+        "Yemek yemek",
+        "Dönmek"
       ],
       "answer": "Şapka"
     },
@@ -103,71 +103,71 @@
       "id": "placement-a1-008",
       "level": "A1",
       "type": "meaning_tr_to_en",
-      "word": "Discuss",
-      "question": "Which word means \"Görüşmek\"?",
+      "word": "Street",
+      "question": "Which word means \"Cadde\"?",
       "options": [
-        "Discuss",
-        "Project",
-        "Fourth",
-        "Sunday"
+        "Street",
+        "Museum",
+        "Elephant",
+        "North"
       ],
-      "answer": "Discuss"
+      "answer": "Street"
     },
     {
       "id": "placement-a1-009",
       "level": "A1",
       "type": "meaning_tr_to_en",
-      "word": "Weekend",
-      "question": "Which word means \"Hafta sonu\"?",
+      "word": "Sport",
+      "question": "Which word means \"Spor\"?",
       "options": [
         "Possible",
-        "Bath",
-        "Weekend",
-        "Always"
+        "Point",
+        "Sport",
+        "Actor"
       ],
-      "answer": "Weekend"
+      "answer": "Sport"
     },
     {
       "id": "placement-a1-010",
       "level": "A1",
       "type": "meaning_tr_to_en",
-      "word": "Famous",
-      "question": "Which word means \"Ünlü\"?",
+      "word": "All",
+      "question": "Which word means \"Tüm\"?",
       "options": [
-        "Win",
-        "Famous",
-        "Event",
-        "Ready"
+        "Cow",
+        "All",
+        "Butter",
+        "Part"
       ],
-      "answer": "Famous"
+      "answer": "All"
     },
     {
       "id": "placement-a1-011",
       "level": "A1",
       "type": "meaning_tr_to_en",
-      "word": "Any",
-      "question": "Which word means \"Lalettayin\"?",
+      "word": "White",
+      "question": "Which word means \"Beyaz\"?",
       "options": [
-        "Any",
-        "Shop",
-        "Writer",
-        "Wake"
+        "White",
+        "Partner",
+        "Show",
+        "Dog"
       ],
-      "answer": "Any"
+      "answer": "White"
     },
     {
       "id": "placement-a1-012",
       "level": "A1",
       "type": "meaning_tr_to_en",
-      "word": "FALSE",
-      "question": "Which word means \"Takma\"?",
+      "word": "Yellow",
+      "question": "Which word means \"Sarı\"?",
       "options": [
-        "FALSE",
-        "Phrase",
-        "Far",
-        "Every"
+        "Yellow",
+        "Outside",
+        "Map",
+        "Sick"
       ],
-      "answer": "FALSE"
+      "answer": "Yellow"
     },
     {
       "id": "placement-a1-013",
@@ -176,10 +176,10 @@
       "word": "Tall",
       "question": "Which word means \"Uzun\"?",
       "options": [
-        "Drive",
-        "Yeah",
+        "Vacation",
+        "Snake",
         "Tall",
-        "Station"
+        "Routine"
       ],
       "answer": "Tall"
     },
@@ -187,57 +187,57 @@
       "id": "placement-a1-014",
       "level": "A1",
       "type": "meaning_tr_to_en",
-      "word": "Apartment",
-      "question": "Which word means \"Daire\"?",
+      "word": "Shop",
+      "question": "Which word means \"Mağaza\"?",
       "options": [
         "Personal",
         "February",
-        "Practise",
-        "Apartment"
+        "Message",
+        "Shop"
       ],
-      "answer": "Apartment"
+      "answer": "Shop"
     },
     {
       "id": "placement-a1-015",
       "level": "A1",
       "type": "gap_fill",
-      "word": "Jeans",
-      "question": "Blue cotton ____ are comfortable clothes for weekend country walks.",
+      "word": "Spend",
+      "question": "I do not want to ____ too much money on new shoes.",
       "options": [
-        "hobby",
-        "party",
+        "teenager",
+        "milk",
         "win",
-        "jeans"
+        "spend"
       ],
-      "answer": "jeans"
+      "answer": "spend"
     },
     {
       "id": "placement-a1-016",
       "level": "A1",
       "type": "gap_fill",
-      "word": "Piece",
-      "question": "Grandma placed a generous ____ of apple cake on my plate.",
+      "word": "TRUE",
+      "question": "Is it ____ that the new museum opens on Monday?",
       "options": [
-        "career",
+        "what",
         "front",
-        "piece",
-        "month"
+        "true",
+        "people"
       ],
-      "answer": "piece"
+      "answer": "true"
     },
     {
       "id": "placement-a1-017",
       "level": "A1",
       "type": "gap_fill",
-      "word": "Have",
-      "question": "They ____ two small cats and a friendly brown dog.",
+      "word": "Three",
+      "question": "There are ____ red apples in the kitchen bowl.",
       "options": [
-        "holiday",
-        "sugar",
-        "have",
-        "possible"
+        "grandfather",
+        "rule",
+        "three",
+        "rainbow"
       ],
-      "answer": "have"
+      "answer": "three"
     },
     {
       "id": "placement-a1-018",
@@ -247,7 +247,7 @@
       "question": "This necklace is made from ____ silver and sea glass.",
       "options": [
         "doctor",
-        "call",
+        "be",
         "real",
         "september"
       ],
@@ -257,71 +257,71 @@
       "id": "placement-a1-019",
       "level": "A1",
       "type": "gap_fill",
-      "word": "Climb",
-      "question": "Agile village goats ____ steep mountain rocks without slipping.",
+      "word": "Baby",
+      "question": "The sleepy ____ smiled softly inside her warm wooden crib.",
       "options": [
-        "last",
-        "newspaper",
+        "wait",
+        "exciting",
         "win",
-        "climb"
+        "baby"
       ],
-      "answer": "climb"
+      "answer": "baby"
     },
     {
       "id": "placement-a1-020",
       "level": "A1",
       "type": "gap_fill",
-      "word": "Break",
-      "question": "Old shoelaces often ____ right when you are hurrying outside.",
+      "word": "Hope",
+      "question": "Gardeners ____ gentle overnight rain softens the dry flower beds.",
       "options": [
-        "break",
+        "hope",
         "dialogue",
         "umbrella",
         "enjoy"
       ],
-      "answer": "break"
+      "answer": "hope"
     },
     {
       "id": "placement-a2-001",
       "level": "A2",
       "type": "meaning_en_to_tr",
-      "word": "Accident",
-      "question": "What does \"Accident\" mean?",
+      "word": "Tie",
+      "question": "What does \"Tie\" mean?",
       "options": [
-        "Büsbütün",
-        "Kürek",
-        "Rastlantı",
-        "Rahat"
+        "İşe almak",
+        "Onunki",
+        "Bağlamak",
+        "Desen"
       ],
-      "answer": "Rastlantı"
+      "answer": "Bağlamak"
     },
     {
       "id": "placement-a2-002",
       "level": "A2",
       "type": "meaning_en_to_tr",
-      "word": "Search",
-      "question": "What does \"Search\" mean?",
+      "word": "Whose",
+      "question": "What does \"Whose\" mean?",
       "options": [
         "Allah",
-        "Araştırmak",
-        "Sabıkalı",
+        "Kimin",
+        "Suçlu",
         "Hiçbiri"
       ],
-      "answer": "Araştırmak"
+      "answer": "Kimin"
     },
     {
       "id": "placement-a2-003",
       "level": "A2",
       "type": "meaning_en_to_tr",
-      "word": "Research",
-      "question": "What does \"Research\" mean?",
+      "word": "Yawn",
+      "question": "What does \"Yawn\" mean?",
       "options": [
-        "İncelemek",
-        "Değinmek",
+        "Esneme",
+        "Bahsetmek",
         "Kurulamak",
-        "Henüz"
+        "Atmak"
       ],
-      "answer": "İncelemek"
+      "answer": "Esneme"
     },
     {
       "id": "placement-a2-004",
@@ -330,40 +330,40 @@
       "word": "Alive",
       "question": "What does \"Alive\" mean?",
       "options": [
-        "Diri",
-        "Doğmak",
-        "Gürültücü",
-        "Gönül"
+        "Canlı",
+        "Kocaman",
+        "Rol",
+        "Kova"
       ],
-      "answer": "Diri"
+      "answer": "Canlı"
     },
     {
       "id": "placement-a2-005",
       "level": "A2",
       "type": "meaning_en_to_tr",
-      "word": "Technology",
-      "question": "What does \"Technology\" mean?",
+      "word": "Except",
+      "question": "What does \"Except\" mean?",
       "options": [
-        "Harp",
-        "Antik",
-        "Teknoloji",
-        "Yazar"
+        "Savaş",
+        "Tatlı",
+        "Haricinde",
+        "Daire"
       ],
-      "answer": "Teknoloji"
+      "answer": "Haricinde"
     },
     {
       "id": "placement-a2-006",
       "level": "A2",
       "type": "meaning_en_to_tr",
-      "word": "Chick",
-      "question": "What does \"Chick\" mean?",
+      "word": "Extremely",
+      "question": "What does \"Extremely\" mean?",
       "options": [
-        "Civciv",
-        "Asker",
-        "Halka",
-        "Organize etmek"
+        "Son derece",
+        "Mango",
+        "Aptalca",
+        "Engellemek"
       ],
-      "answer": "Civciv"
+      "answer": "Son derece"
     },
     {
       "id": "placement-a2-007",
@@ -373,9 +373,9 @@
       "question": "What does \"Blueberry\" mean?",
       "options": [
         "Yaban mersini",
-        "Postalamak",
-        "Eğitim",
-        "Tepki göstermek"
+        "Uzman",
+        "Dikkat",
+        "Yelken sporu"
       ],
       "answer": "Yaban mersini"
     },
@@ -383,43 +383,43 @@
       "id": "placement-a2-008",
       "level": "A2",
       "type": "meaning_tr_to_en",
-      "word": "Least",
-      "question": "Which word means \"En az\"?",
+      "word": "Parking",
+      "question": "Which word means \"Park etme\"?",
       "options": [
         "Nervous",
-        "International",
-        "Least",
-        "Public"
+        "Pass",
+        "Parking",
+        "Clap"
       ],
-      "answer": "Least"
+      "answer": "Parking"
     },
     {
       "id": "placement-a2-009",
       "level": "A2",
       "type": "meaning_tr_to_en",
-      "word": "Pocket",
-      "question": "Which word means \"Cep\"?",
+      "word": "Wow",
+      "question": "Which word means \"Vay be\"?",
       "options": [
-        "Wave",
-        "Apricot",
-        "Pocket",
+        "Anybody",
+        "Contain",
+        "Wow",
         "Novel"
       ],
-      "answer": "Pocket"
+      "answer": "Wow"
     },
     {
       "id": "placement-a2-010",
       "level": "A2",
       "type": "meaning_tr_to_en",
-      "word": "Clothing",
-      "question": "Which word means \"Giysi\"?",
+      "word": "Response",
+      "question": "Which word means \"Cevap\"?",
       "options": [
-        "Grass",
-        "Clothing",
-        "Succeed",
-        "Employer"
+        "Smoke",
+        "Response",
+        "Hurt",
+        "Item"
       ],
-      "answer": "Clothing"
+      "answer": "Response"
     },
     {
       "id": "placement-a2-011",
@@ -429,7 +429,7 @@
       "question": "Which word means \"Süpürge\"?",
       "options": [
         "Rest",
-        "Image",
+        "Lifestyle",
         "Cause",
         "Broom"
       ],
@@ -439,43 +439,43 @@
       "id": "placement-a2-012",
       "level": "A2",
       "type": "meaning_tr_to_en",
-      "word": "Lantern",
-      "question": "Which word means \"Fener\"?",
+      "word": "Earth",
+      "question": "Which word means \"Dünya\"?",
       "options": [
-        "Promise",
-        "Lantern",
-        "Energy",
+        "Among",
+        "Earth",
+        "Mail",
         "Link"
       ],
-      "answer": "Lantern"
+      "answer": "Earth"
     },
     {
       "id": "placement-a2-013",
       "level": "A2",
       "type": "meaning_tr_to_en",
-      "word": "Mail",
-      "question": "Which word means \"Postalamak\"?",
+      "word": "Expert",
+      "question": "Which word means \"Uzman\"?",
       "options": [
-        "Valley",
-        "Cycle",
-        "Turtle",
-        "Mail"
+        "Feature",
+        "Moth",
+        "Middle",
+        "Expert"
       ],
-      "answer": "Mail"
+      "answer": "Expert"
     },
     {
       "id": "placement-a2-014",
       "level": "A2",
       "type": "meaning_tr_to_en",
-      "word": "Evidence",
-      "question": "Which word means \"Kanıt\"?",
+      "word": "Lawyer",
+      "question": "Which word means \"Avukat\"?",
       "options": [
-        "Evidence",
-        "Working",
-        "Plum",
+        "Lawyer",
+        "Detective",
+        "Wood",
         "Unhappy"
       ],
-      "answer": "Evidence"
+      "answer": "Lawyer"
     },
     {
       "id": "placement-a2-015",
@@ -484,10 +484,10 @@
       "word": "Material",
       "question": "This light cotton ____ feels cool and comfortable in hot weather.",
       "options": [
-        "seem",
+        "mail",
         "material",
-        "included",
-        "slippery"
+        "wet",
+        "closed"
       ],
       "answer": "material"
     },
@@ -495,15 +495,15 @@
       "id": "placement-a2-016",
       "level": "A2",
       "type": "gap_fill",
-      "word": "Suit",
-      "question": "Would ten o'clock tomorrow morning ____ you for a quick phone call?",
+      "word": "Queen",
+      "question": "Crowds gathered outside the palace gates to wave at the ____.",
       "options": [
-        "suit",
-        "gun",
-        "wheel",
-        "major"
+        "queen",
+        "voice",
+        "invent",
+        "solution"
       ],
-      "answer": "suit"
+      "answer": "queen"
     },
     {
       "id": "placement-a2-017",
@@ -512,9 +512,9 @@
       "word": "Department",
       "question": "Men's winter coats are sold in the second-floor clothing ____.",
       "options": [
-        "active",
+        "symbol",
         "department",
-        "clap",
+        "pop",
         "kneel"
       ],
       "answer": "department"
@@ -526,10 +526,10 @@
       "word": "Allow",
       "question": "Museums rarely ____ visitors to use flash cameras near old paintings.",
       "options": [
-        "golf",
-        "successful",
+        "marry",
+        "muddy",
         "allow",
-        "blink"
+        "ship"
       ],
       "answer": "allow"
     },
@@ -537,43 +537,43 @@
       "id": "placement-a2-019",
       "level": "A2",
       "type": "gap_fill",
-      "word": "Monkey",
-      "question": "A clever little ____ climbed up the tall banana tree quickly.",
+      "word": "Female",
+      "question": "A ____ lion usually hunts food for her young cubs.",
       "options": [
-        "motorcycle",
-        "monkey",
-        "according",
-        "marry"
+        "united",
+        "female",
+        "broom",
+        "strategy"
       ],
-      "answer": "monkey"
+      "answer": "female"
     },
     {
       "id": "placement-a2-020",
       "level": "A2",
       "type": "gap_fill",
-      "word": "Process",
-      "question": "Workers at the dairy ____ fresh milk into butter and yoghurt.",
+      "word": "Involve",
+      "question": "Does your new office job ____ travelling to other cities often?",
       "options": [
         "war",
-        "process",
-        "boss",
+        "involve",
+        "source",
         "pack"
       ],
-      "answer": "process"
+      "answer": "involve"
     },
     {
       "id": "placement-b1-001",
       "level": "B1",
       "type": "meaning_en_to_tr",
-      "word": "Political",
-      "question": "What does \"Political\" mean?",
+      "word": "Effective",
+      "question": "What does \"Effective\" mean?",
       "options": [
-        "Çekimser kalmak",
-        "Örneklemek",
-        "Yorulmak bilmeyen",
-        "Politik"
+        "Eğilim göstermek",
+        "Akla yatkın",
+        "Ortam",
+        "Etkili"
       ],
-      "answer": "Politik"
+      "answer": "Etkili"
     },
     {
       "id": "placement-b1-002",
@@ -582,82 +582,82 @@
       "word": "Embarrassing",
       "question": "What does \"Embarrassing\" mean?",
       "options": [
-        "Derleme",
-        "Can sıkıcı",
+        "Sinir bozucu",
+        "Utanç verici",
         "Tekmelemek",
-        "Kabiliyet"
+        "Takdir etmek"
       ],
-      "answer": "Can sıkıcı"
+      "answer": "Utanç verici"
     },
     {
       "id": "placement-b1-003",
       "level": "B1",
       "type": "meaning_en_to_tr",
-      "word": "Reliable",
-      "question": "What does \"Reliable\" mean?",
+      "word": "Identity",
+      "question": "What does \"Identity\" mean?",
       "options": [
-        "Güvenilir",
-        "Oyuncu",
-        "Dondurulmuş",
-        "Alındı"
+        "Kimlik",
+        "Soluk almak",
+        "Oy vermek",
+        "Parası yetmek"
       ],
-      "answer": "Güvenilir"
+      "answer": "Kimlik"
     },
     {
       "id": "placement-b1-004",
       "level": "B1",
       "type": "meaning_en_to_tr",
-      "word": "Bell",
-      "question": "What does \"Bell\" mean?",
+      "word": "Quit",
+      "question": "What does \"Quit\" mean?",
       "options": [
-        "Çan",
+        "Bırakmak",
         "Deprem",
-        "İncelemek",
+        "Emekli olmak",
         "Uyum yeteneği"
       ],
-      "answer": "Çan"
+      "answer": "Bırakmak"
     },
     {
       "id": "placement-b1-005",
       "level": "B1",
       "type": "meaning_en_to_tr",
-      "word": "Neighbourhood",
-      "question": "What does \"Neighbourhood\" mean?",
+      "word": "Generalize",
+      "question": "What does \"Generalize\" mean?",
       "options": [
         "Aşmak",
-        "Yaprak vermek",
-        "Muamele",
-        "Mahalle"
+        "Yaprak",
+        "Tedavi",
+        "Genellemek"
       ],
-      "answer": "Mahalle"
+      "answer": "Genellemek"
     },
     {
       "id": "placement-b1-006",
       "level": "B1",
       "type": "meaning_en_to_tr",
-      "word": "Confide",
-      "question": "What does \"Confide\" mean?",
+      "word": "Fancy",
+      "question": "What does \"Fancy\" mean?",
       "options": [
-        "Toplam",
-        "Sırrını açmak",
+        "Derin düşünme",
+        "Süslü",
         "Taramak",
-        "Akü"
+        "Pil"
       ],
-      "answer": "Sırrını açmak"
+      "answer": "Süslü"
     },
     {
       "id": "placement-b1-007",
       "level": "B1",
       "type": "meaning_en_to_tr",
-      "word": "Odd",
-      "question": "What does \"Odd\" mean?",
+      "word": "Disperse",
+      "question": "What does \"Disperse\" mean?",
       "options": [
-        "Dünya çapındaki",
+        "Patlama",
         "Sinyal vermek",
-        "İçtenlik",
-        "Acayip"
+        "Olaylı",
+        "Dağıtmak"
       ],
-      "answer": "Acayip"
+      "answer": "Dağıtmak"
     },
     {
       "id": "placement-b1-008",
@@ -667,7 +667,7 @@
       "question": "Which word means \"Teslim etmek\"?",
       "options": [
         "Ugly",
-        "Assimilate",
+        "Underwear",
         "Racing",
         "Deliver"
       ],
@@ -677,29 +677,29 @@
       "id": "placement-b1-009",
       "level": "B1",
       "type": "meaning_tr_to_en",
-      "word": "Illuminate",
-      "question": "Which word means \"Aydınlatmak\"?",
+      "word": "Violent",
+      "question": "Which word means \"Şiddetli\"?",
       "options": [
         "Risk",
-        "Illuminate",
+        "Violent",
         "Viewer",
-        "Personally"
+        "Loss"
       ],
-      "answer": "Illuminate"
+      "answer": "Violent"
     },
     {
       "id": "placement-b1-010",
       "level": "B1",
       "type": "meaning_tr_to_en",
-      "word": "Cloth",
-      "question": "Which word means \"Kumaş\"?",
+      "word": "Ceiling",
+      "question": "Which word means \"Tavan\"?",
       "options": [
         "Yard",
-        "Cloth",
+        "Ceiling",
         "Conclude",
         "Relative"
       ],
-      "answer": "Cloth"
+      "answer": "Ceiling"
     },
     {
       "id": "placement-b1-011",
@@ -709,8 +709,8 @@
       "question": "Which word means \"Yeterlilik\"?",
       "options": [
         "Growth",
-        "Attract",
-        "Plenty",
+        "Indeed",
+        "Originally",
         "Proficiency"
       ],
       "answer": "Proficiency"
@@ -720,12 +720,12 @@
       "level": "B1",
       "type": "meaning_tr_to_en",
       "word": "Expand",
-      "question": "Which word means \"Yayılmak\"?",
+      "question": "Which word means \"Genişlemek\"?",
       "options": [
         "Tape",
         "Quotation",
         "Expand",
-        "Mild"
+        "Profit"
       ],
       "answer": "Expand"
     },
@@ -736,10 +736,10 @@
       "word": "Coloured",
       "question": "Which word means \"Renkli\"?",
       "options": [
-        "Heedless",
-        "Till",
+        "Brave",
+        "Assignment",
         "Coloured",
-        "Union"
+        "Examine"
       ],
       "answer": "Coloured"
     },
@@ -750,10 +750,10 @@
       "word": "Iron",
       "question": "Which word means \"Ütülemek\"?",
       "options": [
-        "Global",
+        "Assimilate",
         "Injured",
         "Iron",
-        "Spirit"
+        "Bury"
       ],
       "answer": "Iron"
     },
@@ -761,155 +761,155 @@
       "id": "placement-b1-015",
       "level": "B1",
       "type": "gap_fill",
-      "word": "Indicate",
-      "question": "Darkening clouds along the western horizon usually ____ an approaching evening storm.",
+      "word": "Consequence",
+      "question": "Rising sea levels are a serious ____ of melting polar glaciers.",
       "options": [
-        "indicate",
-        "spread",
-        "annoying",
-        "shell"
+        "consequence",
+        "receipt",
+        "aggravate",
+        "percentage"
       ],
-      "answer": "indicate"
+      "answer": "consequence"
     },
     {
       "id": "placement-b1-016",
       "level": "B1",
       "type": "gap_fill",
-      "word": "Kiss",
-      "question": "Parents often ____ their young children on the forehead before turning off bedroom lights.",
+      "word": "Soil",
+      "question": "Adding organic compost enriches sandy garden ____ and helps summer vegetables grow faster.",
       "options": [
-        "kiss",
-        "gather",
-        "indoors",
-        "emit"
+        "battery",
+        "performance",
+        "soil",
+        "revitalize"
       ],
-      "answer": "kiss"
+      "answer": "soil"
     },
     {
       "id": "placement-b1-017",
       "level": "B1",
       "type": "gap_fill",
-      "word": "Qualification",
-      "question": "A recognised nursing ____ opens career opportunities in hospitals around the world.",
+      "word": "Dressed",
+      "question": "Guests arrived ____ in smart evening clothes for the charity gala.",
       "options": [
-        "utilization",
-        "slice",
         "qualification",
-        "laziness"
+        "slice",
+        "balance",
+        "dressed"
       ],
-      "answer": "qualification"
+      "answer": "dressed"
     },
     {
       "id": "placement-b1-018",
       "level": "B1",
       "type": "gap_fill",
-      "word": "Access",
-      "question": "Students use university library cards to gain online ____ to academic journals.",
+      "word": "Proud",
+      "question": "Her parents looked ____ when she received her architecture diploma on stage.",
       "options": [
-        "aimless",
-        "motionless",
-        "playful",
-        "access"
+        "poisonous",
+        "access",
+        "breathe",
+        "proud"
       ],
-      "answer": "access"
+      "answer": "proud"
     },
     {
       "id": "placement-b1-019",
       "level": "B1",
       "type": "gap_fill",
-      "word": "Summary",
-      "question": "Please attach a one-page executive ____ at the front of your engineering report.",
+      "word": "Total",
+      "question": "Checking the bill carefully showed that the final ____ included a service charge.",
       "options": [
-        "annoying",
         "port",
+        "total",
         "summary",
         "effort"
       ],
-      "answer": "summary"
+      "answer": "total"
     },
     {
       "id": "placement-b1-020",
       "level": "B1",
       "type": "gap_fill",
-      "word": "Fry",
-      "question": "Street vendors ____ fresh dough rings in hot oil early every morning.",
+      "word": "Motionless",
+      "question": "The wild deer stood completely ____ among the trees until the hikers passed.",
       "options": [
-        "reaction",
-        "emotion",
         "photographer",
-        "fry"
+        "fry",
+        "motionless",
+        "liberate"
       ],
-      "answer": "fry"
+      "answer": "motionless"
     },
     {
       "id": "placement-b2-001",
       "level": "B2",
       "type": "meaning_en_to_tr",
-      "word": "Convincing",
-      "question": "What does \"Convincing\" mean?",
+      "word": "Interaction",
+      "question": "What does \"Interaction\" mean?",
       "options": [
-        "İnandırıcı",
+        "Etkileşim",
         "Disiplin",
-        "Madenci",
-        "Başarıyla tamamlamak"
+        "Logo",
+        "Sayısız"
       ],
-      "answer": "İnandırıcı"
+      "answer": "Etkileşim"
     },
     {
       "id": "placement-b2-002",
       "level": "B2",
       "type": "meaning_en_to_tr",
-      "word": "District",
-      "question": "What does \"District\" mean?",
+      "word": "Negotiation",
+      "question": "What does \"Negotiation\" mean?",
       "options": [
-        "Kazmak",
-        "Semt",
-        "Ateşli",
-        "Fail"
+        "Mandıra",
+        "Müzakere",
+        "Dinamik",
+        "Organik"
       ],
-      "answer": "Semt"
+      "answer": "Müzakere"
     },
     {
       "id": "placement-b2-003",
       "level": "B2",
       "type": "meaning_en_to_tr",
-      "word": "Obey",
-      "question": "What does \"Obey\" mean?",
+      "word": "Oppose",
+      "question": "What does \"Oppose\" mean?",
       "options": [
-        "Layıkıyle",
+        "Yeterince",
         "Serbestçe",
-        "Göç",
-        "İtaat etmek"
+        "Sık",
+        "Karşı çıkmak"
       ],
-      "answer": "İtaat etmek"
+      "answer": "Karşı çıkmak"
     },
     {
       "id": "placement-b2-004",
       "level": "B2",
       "type": "meaning_en_to_tr",
-      "word": "Inner",
-      "question": "What does \"Inner\" mean?",
+      "word": "Harbour",
+      "question": "What does \"Harbour\" mean?",
       "options": [
-        "Sahte",
-        "İhtilaf",
-        "Çalı",
-        "İç"
+        "Acı",
+        "Tür",
+        "Donuk",
+        "Barındırmak"
       ],
-      "answer": "İç"
+      "answer": "Barındırmak"
     },
     {
       "id": "placement-b2-005",
       "level": "B2",
       "type": "meaning_en_to_tr",
-      "word": "Booking",
-      "question": "What does \"Booking\" mean?",
+      "word": "Enjoyable",
+      "question": "What does \"Enjoyable\" mean?",
       "options": [
-        "Rezervasyon",
-        "Ayrıntılı",
-        "Kolaylık",
-        "Ödünç para"
+        "Zevkli",
+        "Cesur",
+        "Emretmek",
+        "Kurum"
       ],
-      "answer": "Rezervasyon"
+      "answer": "Zevkli"
     },
     {
       "id": "placement-b2-006",
@@ -918,66 +918,66 @@
       "word": "Foundation",
       "question": "What does \"Foundation\" mean?",
       "options": [
-        "Rozet",
-        "Dayanak",
-        "Senelik",
-        "Efendi"
+        "Görev",
+        "Temel",
+        "Baskı",
+        "Tartışmalı"
       ],
-      "answer": "Dayanak"
+      "answer": "Temel"
     },
     {
       "id": "placement-b2-007",
       "level": "B2",
       "type": "meaning_en_to_tr",
-      "word": "Compound",
-      "question": "What does \"Compound\" mean?",
+      "word": "Apparently",
+      "question": "What does \"Apparently\" mean?",
       "options": [
-        "Keşfetmek",
-        "Etraflı",
-        "Şiddetlendirmek",
-        "Örnekleme"
+        "Meraklı",
+        "Olasılık",
+        "Görünüşte",
+        "Yerleştirmek"
       ],
-      "answer": "Şiddetlendirmek"
+      "answer": "Görünüşte"
     },
     {
       "id": "placement-b2-008",
       "level": "B2",
       "type": "meaning_tr_to_en",
-      "word": "Isolate",
-      "question": "Which word means \"Soyutlamak\"?",
+      "word": "Corporate",
+      "question": "Which word means \"Kurumsal\"?",
       "options": [
         "Curriculum",
-        "Estate",
-        "Compose",
-        "Isolate"
+        "Assign",
+        "Evaluation",
+        "Corporate"
       ],
-      "answer": "Isolate"
+      "answer": "Corporate"
     },
     {
       "id": "placement-b2-009",
       "level": "B2",
       "type": "meaning_tr_to_en",
-      "word": "Analyst",
-      "question": "Which word means \"Çözümlemeci\"?",
+      "word": "Maximum",
+      "question": "Which word means \"Maksimum\"?",
       "options": [
-        "Arise",
-        "Navigation",
-        "Analyst",
-        "Colony"
+        "Openly",
+        "Minister",
+        "Maximum",
+        "Dealer"
       ],
-      "answer": "Analyst"
+      "answer": "Maximum"
     },
     {
       "id": "placement-b2-010",
       "level": "B2",
       "type": "meaning_tr_to_en",
       "word": "Concentration",
-      "question": "Which word means \"Yığma\"?",
+      "question": "Which word means \"Konsantrasyon\"?",
       "options": [
         "Concentration",
-        "Evident",
+        "Assessment",
         "Licence",
-        "Hidden"
+        "Notion"
       ],
       "answer": "Concentration"
     },
@@ -985,43 +985,43 @@
       "id": "placement-b2-011",
       "level": "B2",
       "type": "meaning_tr_to_en",
-      "word": "Navigation",
-      "question": "Which word means \"Navigasyon\"?",
+      "word": "Minister",
+      "question": "Which word means \"Bakan\"?",
       "options": [
-        "Accurate",
-        "Corporation",
-        "Navigation",
-        "Notebook"
+        "Monster",
+        "Appropriate",
+        "Minister",
+        "Exposure"
       ],
-      "answer": "Navigation"
+      "answer": "Minister"
     },
     {
       "id": "placement-b2-012",
       "level": "B2",
       "type": "meaning_tr_to_en",
-      "word": "Deadly",
-      "question": "Which word means \"Ölümcül\"?",
+      "word": "Illustrate",
+      "question": "Which word means \"Örneklerle açıklamak\"?",
       "options": [
-        "Immigration",
-        "Deadly",
-        "Abandon",
-        "Collapse"
+        "Frequent",
+        "Illustrate",
+        "Preference",
+        "Bent"
       ],
-      "answer": "Deadly"
+      "answer": "Illustrate"
     },
     {
       "id": "placement-b2-013",
       "level": "B2",
       "type": "meaning_tr_to_en",
-      "word": "Economist",
-      "question": "Which word means \"Ekonomist\"?",
+      "word": "Hunting",
+      "question": "Which word means \"Avcılık\"?",
       "options": [
-        "Economist",
+        "Hunting",
         "Pill",
-        "Popularity",
+        "Historian",
         "Component"
       ],
-      "answer": "Economist"
+      "answer": "Hunting"
     },
     {
       "id": "placement-b2-014",
@@ -1031,7 +1031,7 @@
       "question": "Which word means \"Hapishane\"?",
       "options": [
         "Operator",
-        "Embrace",
+        "Impatient",
         "Jail",
         "Ambulance"
       ],
@@ -1041,197 +1041,197 @@
       "id": "placement-b2-015",
       "level": "B2",
       "type": "gap_fill",
-      "word": "Impressed",
-      "question": "Visiting architects were genuinely ____ by the library's natural lighting and timber roof.",
+      "word": "Loyal",
+      "question": "She remained a ____ friend who stood by him throughout his most difficult years.",
       "options": [
         "investigation",
-        "asset",
-        "furious",
-        "impressed"
+        "perspective",
+        "dive",
+        "loyal"
       ],
-      "answer": "impressed"
+      "answer": "loyal"
     },
     {
       "id": "placement-b2-016",
       "level": "B2",
       "type": "gap_fill",
-      "word": "Fool",
-      "question": "Brightly coloured synthetic gems can easily ____ inexperienced buyers at antique markets.",
+      "word": "Federal",
+      "question": "Both state governors requested urgent disaster assistance from the ____ emergency agency.",
       "options": [
-        "miner",
+        "melt",
         "fee",
-        "fool",
-        "crop"
+        "federal",
+        "expertise"
       ],
-      "answer": "fool"
+      "answer": "federal"
     },
     {
       "id": "placement-b2-017",
       "level": "B2",
       "type": "gap_fill",
-      "word": "Component",
-      "question": "Microchips remain a critical ____ in everything from washing machines to medical ventilators.",
+      "word": "Consumption",
+      "question": "Smart meters helped university dormitories cut electricity ____ by eighteen percent last winter.",
       "options": [
-        "inform",
-        "component",
-        "agenda",
-        "deliberate"
+        "judgement",
+        "consumption",
+        "efficient",
+        "exhibit"
       ],
-      "answer": "component"
+      "answer": "consumption"
     },
     {
       "id": "placement-b2-018",
       "level": "B2",
       "type": "gap_fill",
-      "word": "Humour",
-      "question": "Gentle self-deprecating ____ helped the keynote speaker win over a tired afternoon audience.",
+      "word": "Bullet",
+      "question": "Museum conservators removed a lead musket ____ lodged inside the oak tavern door.",
       "options": [
-        "chase",
-        "depressed",
-        "decrease",
-        "humour"
+        "framework",
+        "inhabitant",
+        "exit",
+        "bullet"
       ],
-      "answer": "humour"
+      "answer": "bullet"
     },
     {
       "id": "placement-b2-019",
       "level": "B2",
       "type": "gap_fill",
-      "word": "Conventional",
-      "question": "Solar roof tiles now generate electricity far more cleanly than ____ coal-fired stations.",
+      "word": "Origin",
+      "question": "Linguists traced the unusual dialect word back to its medieval Venetian maritime ____.",
       "options": [
-        "conventional",
-        "clarify",
-        "commander",
-        "contemporary"
+        "origin",
+        "part-time",
+        "assess",
+        "emotional"
       ],
-      "answer": "conventional"
+      "answer": "origin"
     },
     {
       "id": "placement-b2-020",
       "level": "B2",
       "type": "gap_fill",
-      "word": "Decoration",
-      "question": "Hand-painted ceramic tile ____ adorns the interior dome of the sixteenth-century bathhouse.",
+      "word": "Alien",
+      "question": "Under nineteenth-century port regulations, every arriving ____ had to register with harbour customs.",
       "options": [
-        "measurement",
-        "finding",
-        "cue",
-        "decoration"
+        "offender",
+        "imply",
+        "establish",
+        "alien"
       ],
-      "answer": "decoration"
+      "answer": "alien"
     },
     {
       "id": "placement-c1-001",
       "level": "C1",
       "type": "meaning_en_to_tr",
-      "word": "Expenditure",
-      "question": "What does \"Expenditure\" mean?",
+      "word": "Enquire",
+      "question": "What does \"Enquire\" mean?",
       "options": [
-        "Hüsran",
-        "Masraf",
-        "Muhabir",
+        "Denklem",
+        "Soru sormak",
+        "Ardışık",
         "Danışma"
       ],
-      "answer": "Masraf"
+      "answer": "Soru sormak"
     },
     {
       "id": "placement-c1-002",
       "level": "C1",
       "type": "meaning_en_to_tr",
-      "word": "Forth",
-      "question": "What does \"Forth\" mean?",
+      "word": "Mainland",
+      "question": "What does \"Mainland\" mean?",
       "options": [
         "Savunma yapmak",
-        "Başka",
-        "Kayıt",
-        "Bakır"
+        "Ana kara",
+        "Listeleme",
+        "Bir avuç"
       ],
-      "answer": "Başka"
+      "answer": "Ana kara"
     },
     {
       "id": "placement-c1-003",
       "level": "C1",
       "type": "meaning_en_to_tr",
-      "word": "Duo",
-      "question": "What does \"Duo\" mean?",
+      "word": "Displace",
+      "question": "What does \"Displace\" mean?",
       "options": [
-        "Amatör",
-        "Riayet",
-        "Kaydolmak",
-        "İkili"
+        "Üretken",
+        "Uyum",
+        "Razı olmak",
+        "Yerinden etmek"
       ],
-      "answer": "İkili"
+      "answer": "Yerinden etmek"
     },
     {
       "id": "placement-c1-004",
       "level": "C1",
       "type": "meaning_en_to_tr",
-      "word": "Decision-making",
-      "question": "What does \"Decision-making\" mean?",
+      "word": "Plea",
+      "question": "What does \"Plea\" mean?",
       "options": [
-        "Karar verme",
-        "Demir dövmek",
-        "Yoğunluk",
-        "Yardım"
+        "Savunma",
+        "Yanıltıcı",
+        "Karmaşıklık",
+        "Koruma"
       ],
-      "answer": "Karar verme"
+      "answer": "Savunma"
     },
     {
       "id": "placement-c1-005",
       "level": "C1",
       "type": "meaning_en_to_tr",
-      "word": "Dense",
-      "question": "What does \"Dense\" mean?",
+      "word": "Enrol",
+      "question": "What does \"Enrol\" mean?",
       "options": [
-        "Komşu",
-        "Yoğun",
-        "Sömürge",
-        "Eritmek"
+        "Manipüle etmek",
+        "Kaydolmak",
+        "İşleme",
+        "Gelir"
       ],
-      "answer": "Yoğun"
+      "answer": "Kaydolmak"
     },
     {
       "id": "placement-c1-006",
       "level": "C1",
       "type": "meaning_en_to_tr",
-      "word": "Integrated",
-      "question": "What does \"Integrated\" mean?",
+      "word": "Absence",
+      "question": "What does \"Absence\" mean?",
       "options": [
-        "Karışma",
-        "Taciz",
-        "Bütünleşmiş",
-        "Cemaat"
+        "Absürt",
+        "Güdü",
+        "Yokluk",
+        "Darbe"
       ],
-      "answer": "Bütünleşmiş"
+      "answer": "Yokluk"
     },
     {
       "id": "placement-c1-007",
       "level": "C1",
       "type": "meaning_en_to_tr",
-      "word": "Legislation",
-      "question": "What does \"Legislation\" mean?",
+      "word": "Epidemic",
+      "question": "What does \"Epidemic\" mean?",
       "options": [
-        "Kanunlar",
-        "Suistimal etmek",
-        "İkramiye",
-        "Aksi"
+        "Salgın",
+        "Arka plan",
+        "Demir dövmek",
+        "Çok sevilen"
       ],
-      "answer": "Kanunlar"
+      "answer": "Salgın"
     },
     {
       "id": "placement-c1-008",
       "level": "C1",
       "type": "meaning_tr_to_en",
-      "word": "Kidnap",
-      "question": "Which word means \"(adam/çocuk) kaçırmak\"?",
+      "word": "Consecutive",
+      "question": "Which word means \"Ardışık\"?",
       "options": [
-        "Distress",
-        "Hazard",
-        "Gut",
-        "Kidnap"
+        "Identification",
+        "Passing",
+        "Copyright",
+        "Consecutive"
       ],
-      "answer": "Kidnap"
+      "answer": "Consecutive"
     },
     {
       "id": "placement-c1-009",
@@ -1240,10 +1240,10 @@
       "word": "Equality",
       "question": "Which word means \"Eşitlik\"?",
       "options": [
-        "Maintenance",
-        "Meantime",
+        "Devil",
+        "Effectiveness",
         "Equality",
-        "Oral"
+        "Operational"
       ],
       "answer": "Equality"
     },
@@ -1251,57 +1251,57 @@
       "id": "placement-c1-010",
       "level": "C1",
       "type": "meaning_tr_to_en",
-      "word": "Empower",
-      "question": "Which word means \"İzin vermek\"?",
+      "word": "Contemplate",
+      "question": "Which word means \"Düşünüp taşınmak\"?",
       "options": [
-        "Documentation",
+        "Insider",
         "Conception",
-        "Empower",
-        "Equation"
+        "Contemplate",
+        "Correlate"
       ],
-      "answer": "Empower"
+      "answer": "Contemplate"
     },
     {
       "id": "placement-c1-011",
       "level": "C1",
       "type": "meaning_tr_to_en",
-      "word": "Closure",
-      "question": "Which word means \"Kapanma\"?",
+      "word": "Capitalism",
+      "question": "Which word means \"Kapitalizm\"?",
       "options": [
-        "Closure",
-        "Gut",
-        "Prevention",
+        "Capitalism",
+        "Copyright",
+        "Implementation",
         "Faculty"
       ],
-      "answer": "Closure"
+      "answer": "Capitalism"
     },
     {
       "id": "placement-c1-012",
       "level": "C1",
       "type": "meaning_tr_to_en",
-      "word": "Discourse",
-      "question": "Which word means \"Söylem\"?",
+      "word": "Appoint",
+      "question": "Which word means \"Atamak\"?",
       "options": [
         "Dedicated",
-        "Moderate",
-        "Discourse",
-        "Brutal"
+        "Classification",
+        "Appoint",
+        "Accumulate"
       ],
-      "answer": "Discourse"
+      "answer": "Appoint"
     },
     {
       "id": "placement-c1-013",
       "level": "C1",
       "type": "meaning_tr_to_en",
-      "word": "Petition",
-      "question": "Which word means \"Dilekçe\"?",
+      "word": "Authentic",
+      "question": "Which word means \"Özgün\"?",
       "options": [
-        "Discrimination",
-        "Initiate",
-        "Isolation",
-        "Petition"
+        "Courtesy",
+        "Aspiration",
+        "Lawsuit",
+        "Authentic"
       ],
-      "answer": "Petition"
+      "answer": "Authentic"
     },
     {
       "id": "placement-c1-014",
@@ -1310,8 +1310,8 @@
       "word": "Disclosure",
       "question": "Which word means \"İfşa\"?",
       "options": [
-        "Compensate",
-        "Genocide",
+        "Dissolve",
+        "Endorsement",
         "Humanitarian",
         "Disclosure"
       ],
@@ -1321,85 +1321,85 @@
       "id": "placement-c1-015",
       "level": "C1",
       "type": "gap_fill",
-      "word": "Magnitude",
-      "question": "Satellite imagery revealed the staggering geographic ____ of last summer's boreal wildfires.",
+      "word": "Empirical",
+      "question": "Rigorous ____ evidence contradicted the economist's long-standing assumptions regarding minimum wage hikes.",
       "options": [
-        "assurance",
-        "magnitude",
-        "enquire",
+        "compelling",
+        "empirical",
+        "portfolio",
         "collaborate"
       ],
-      "answer": "magnitude"
+      "answer": "empirical"
     },
     {
       "id": "placement-c1-016",
       "level": "C1",
       "type": "gap_fill",
-      "word": "Niche",
-      "question": "Master masons helped ____ marble effigies securely along the cathedral's vaulted nave.",
+      "word": "Anonymous",
+      "question": "The investigative journalist verified leaked documents received from an ____ whistle-blower inside treasury.",
       "options": [
-        "oversee",
-        "encompass",
-        "niche",
-        "pathway"
+        "assertion",
+        "personnel",
+        "anonymous",
+        "delegate"
       ],
-      "answer": "niche"
+      "answer": "anonymous"
     },
     {
       "id": "placement-c1-017",
       "level": "C1",
       "type": "gap_fill",
-      "word": "Fate",
-      "question": "A single casting vote in senate sealed the ____ of the ambitious transit bill.",
+      "word": "Appetite",
+      "question": "Institutional investors showed little ____ for speculative junk bonds amid rising default rates.",
       "options": [
-        "dedicated",
-        "fate",
-        "consecutive",
-        "attendance"
+        "explosive",
+        "appetite",
+        "conceive",
+        "license"
       ],
-      "answer": "fate"
+      "answer": "appetite"
     },
     {
       "id": "placement-c1-018",
       "level": "C1",
       "type": "gap_fill",
-      "word": "Compute",
-      "question": "Super____rs accurately compute complex atmospheric fluid dynamics within mere milliseconds.",
+      "word": "Admission",
+      "question": "The executive's startling public ____ of negligence triggered an immediate shareholder inquiry.",
       "options": [
-        "non-profit",
-        "assemble",
-        "compassion",
-        "compute"
+        "encouraging",
+        "humanitarian",
+        "grasp",
+        "admission"
       ],
-      "answer": "compute"
+      "answer": "admission"
     },
     {
       "id": "placement-c1-019",
       "level": "C1",
       "type": "gap_fill",
-      "word": "Genocide",
-      "question": "International tribunals prosecute wartime commanders responsible for orchestrating ethnic ____.",
+      "word": "Endorsement",
+      "question": "The environmental coalition's ____ boosted the candidate's credibility among younger voters.",
       "options": [
-        "genocide",
-        "gaze",
         "differentiate",
-        "machinery"
+        "endorsement",
+        "domain",
+        "moderate"
       ],
-      "answer": "genocide"
+      "answer": "endorsement"
     },
     {
       "id": "placement-c1-020",
       "level": "C1",
       "type": "gap_fill",
-      "word": "Composition",
-      "question": "Spectroscopic analysis revealed the exact mineral ____ of meteorite fragments recovered in Antarctica.",
+      "word": "Bounce",
+      "question": "Children watched flat river stones ____ five times across the glassy lagoon.",
       "options": [
-        "excess",
-        "composition",
-        "pledge",
-        "amid"
+        "constitution",
+        "justification",
+        "bounce",
+        "absent"
       ],
-      "answer": "composition"
+      "answer": "bounce"
     }
   ]
 }
