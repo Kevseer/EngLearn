@@ -30,7 +30,11 @@ interface UndoHistoryEntry {
 export default function FlashcardsScreen() {
   const router = useRouter();
   const insets = useSafeAreaInsets();
-  const { level, chapter } = useLocalSearchParams<{ level: string; chapter: string }>();
+  const { level, chapter, resume } = useLocalSearchParams<{
+    level: string;
+    chapter: string;
+    resume?: string;
+  }>();
 
   const loadChapter = useVocabularyStore((state) => state.loadChapter);
   const words = useVocabularyStore((state) => state.words);
@@ -56,6 +60,8 @@ export default function FlashcardsScreen() {
   const [roundOffset, setRoundOffset] = useState(0);
   const [isHydrated, setIsHydrated] = useState(() => useVocabularyStore.persist.hasHydrated());
   const [resumeMatching, setResumeMatching] = useState(false);
+  // Matching'e devam ederken bu ekran yığında altta kalır; geri dönülene kadar boş görünür
+  const [isBridging, setIsBridging] = useState(false);
 
   const [showTutorial, setShowTutorial] = useState(!hasSeenSwipeTutorial);
   const [showHint, setShowHint] = useState(true);
@@ -102,7 +108,7 @@ export default function FlashcardsScreen() {
         if (saved?.phase === 'success' || saved?.phase === 'reading') {
           router.replace({
             pathname: saved.phase === 'success' ? '/success' : '/reading',
-            params: { level: String(level), chapter: String(chapter) },
+            params: { level: String(level), chapter: String(chapter), resume: '1' },
           });
           return;
         }
@@ -128,6 +134,7 @@ export default function FlashcardsScreen() {
         let offset = 0;
         const saved = resumeRef.current;
         resumeRef.current = null;
+        setIsBridging(saved?.phase === 'matching' && saved.groupIndex === groupIndex);
         if (saved && saved.groupIndex === groupIndex) {
           if (saved.phase === 'matching') {
             setResumeMatching(true);
@@ -157,7 +164,9 @@ export default function FlashcardsScreen() {
   useFocusEffect(
     useCallback(() => {
       if (isNavigatingRef.current && isLoaded && words.length > 0 && activeGroupRef.current === groupIndex) {
+        // isNavigatingRef yalnızca push çağrıldıktan sonra true olur; ilk odaklanma köprüyü kapatmaz
         isNavigatingRef.current = false;
+        setIsBridging(false);
         const startIdx = groupIndex * GROUP_SIZE;
         const groupWords = words.slice(startIdx, startIdx + GROUP_SIZE);
         if (groupWords.length > 0) {
@@ -182,7 +191,7 @@ export default function FlashcardsScreen() {
     setCurrentBatch(words.slice(groupIndex * GROUP_SIZE, (groupIndex + 1) * GROUP_SIZE));
     router.push({
       pathname: '/matching',
-      params: { level: String(level), chapter: String(chapter) },
+      params: { level: String(level), chapter: String(chapter), resume: '1' },
     });
   }, [resumeMatching, words, groupIndex, level, chapter, router, setCurrentBatch]);
 
@@ -384,10 +393,10 @@ export default function FlashcardsScreen() {
     setSwipeTutorialSeen();
   };
 
-  if (deck.length === 0) {
+  if (isBridging || deck.length === 0) {
     return (
       <View style={styles.loadingContainer}>
-        <Text style={styles.loadingText}>Preparing cards...</Text>
+        {!isBridging && !resume ? <Text style={styles.loadingText}>Preparing cards...</Text> : null}
       </View>
     );
   }

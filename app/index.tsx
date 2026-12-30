@@ -90,7 +90,11 @@ export default function LevelsScreen() {
               onPress={() =>
                 safePush({
                   pathname: '/flashcards',
-                  params: { level, chapter: String(ch) },
+                  params: {
+                    level,
+                    chapter: String(ch),
+                    ...(progress && progress.phase !== 'cards' ? { resume: '1' } : null),
+                  },
                 })
               }
             >

@@ -15,7 +15,14 @@ export default function RootLayout() {
     <GestureHandlerRootView style={{ flex: 1, backgroundColor: '#000' }}>
       <SafeAreaProvider>
         <ThemeProvider value={DarkTheme}>
-          <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: '#000' } }}>
+          {/* Varsayılan Android geçişi yerine yalnızca opaklık; devam geçişleri (resume) anlık */}
+          <Stack
+            screenOptions={({ route }) => ({
+              headerShown: false,
+              contentStyle: { backgroundColor: '#000' },
+              animation: (route.params as { resume?: string } | undefined)?.resume ? 'none' : 'fade',
+            })}
+          >
             <Stack.Screen name="index" />
             <Stack.Screen name="flashcards" />
             <Stack.Screen name="matching" />
