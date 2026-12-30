@@ -1,5 +1,7 @@
 # EngLearn — Düzeltme & Geliştirme Yol Haritası
 
+> **Tarihsel belge.** Bu yol haritası projenin ilk düzeltme dönemine aittir ve güncellenmiyor: işaretsiz kutular açık iş anlamına gelmez, anlatılan sorunların bir kısmı çoktan çözüldü. Güncel durum için [README.tr.md](README.tr.md) dosyasına bakın.
+
 > Hedef: Kişisel proje, sonrasında yayınlama düşünülüyor.
 > Strateji: İyi parçaları koru, kırık akışı ve veri katmanını kökten düzelt.
 
