@@ -2,7 +2,7 @@
  * Bölüm kelimelerinin metinde geçebilecek çekimli biçimleri. Okuma ekranındaki vurgulama ve
  * scripts/validateReadings.js aynı kuralı kullanır.
  */
-const IRREGULAR_FORMS: Record<string, string> = {
+export const IRREGULAR_FORMS: Record<string, string> = {
   arise: 'arose arisen', be: 'am is are was were been being', bear: 'bore borne', become: 'became',
   begin: 'began begun', bend: 'bent', bind: 'bound', bite: 'bit bitten', bleed: 'bled', blow: 'blew blown',
   break: 'broke broken', breed: 'bred', bring: 'brought', build: 'built', buy: 'bought', catch: 'caught',
@@ -12,7 +12,7 @@ const IRREGULAR_FORMS: Record<string, string> = {
   flee: 'fled', fly: 'flew flown', foot: 'feet', forbid: 'forbade forbidden', forget: 'forgot forgotten',
   freeze: 'froze frozen', get: 'got gotten', give: 'gave given', go: 'goes went gone', grind: 'ground',
   grow: 'grew grown', hang: 'hung', have: 'has had having', hear: 'heard', hide: 'hid hidden',
-  hold: 'held', keep: 'kept', kneel: 'knelt', know: 'knew known', lay: 'laid', lead: 'led',
+  hold: 'held', keep: 'kept', kneel: 'knelt', know: 'knew known', lay: 'laid', lead: 'led', leap: 'leapt',
   leaf: 'leaves', leave: 'left', lend: 'lent', lie: 'lay lain lying', life: 'lives', light: 'lit',
   lose: 'lost', make: 'made', man: 'men', mean: 'meant', meet: 'met', overcome: 'overcame',
   pay: 'paid', person: 'people', ride: 'rode ridden', ring: 'rang rung', rise: 'rose risen', run: 'ran',

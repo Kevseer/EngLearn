@@ -1,108 +1,29 @@
 # Reading Sistemi — Checkpoint
 
-> Bu döküman reading (okuma parçası) sisteminin kilitlenmiş halini belgeler.
-> Tarih: 2026-05-25 · Durum: ✅ Her iki doğrulama (kriter + gramer) temiz.
+Her bölümün okuma parçası, o bölümün 15 kelimesini kart anlamıyla kullanan tek bir kısa hikayedir.
 
----
+## Kaynak ve uygulama
 
-## 1. Reading Mimarisi
+- Kaynak: `content/pilot_readings.json` + `content/batches/*.json`
+- Doğrulama: `node scripts/validateReadings.js <dosya...>` (argümansız: `assets/data` içindeki 300 parça)
+- Veriye yazma: `node scripts/applyReadings.js` (yalnızca `readings[]` alanı değişir)
+- Uygulama şeması: `{ chapter, title, text, translation }`; okuyucu `utils/wordHelper.ts`
+- Vurgulama kuralı: `utils/inflections.ts` (uygulama ve doğrulayıcı aynı kuralı kullanır)
 
-**Yaklaşım:** "Her kelime için bağımsız cümle" değil → **"Her chapter için çerçeveli sahne"**.
+## Yazım kuralları
 
-```
-chapter (15 kelime)
-  → tema seç (deterministic, chapter'a göre)        # giriş + kapanış cümlesi = sahne çerçevesi
-  → kelimeleri POS'a göre slotlara yerleştir         # isim/fiil/sıfat çiftlenir, zarf/func/sayı tek
-  → riskli fiiller özel güvenli kalıp alır            # hurt, kill, fight...
-  → giriş + orta cümleler + kapanış = reading text
-  → Türkçe taraf: "kelime = anlam" listesi
-```
+1. Kelime sayısı: A1 95–115, A2 110–135, B1 125–150, B2 140–165, C1 150–175 (±5).
+2. Her hedef kelime kartın sözcük türü ve birincil Türkçe anlamıyla kullanılır. Metinde geçen her
+   tekrarı da vurgulandığı için aynı anlamda olmalıdır.
+3. Ağır konular saygılı bir tonda işlenebilir; kanlı veya grafik şiddet yazılmaz (mağaza derecesi 3+).
+4. Yazım: İngiliz yazımı + Oxford `-ize` (`analyse`, `colour`, `neighbour`). İsimler çeşitlendirilir.
+5. Tek karakter, tek olay, tutarlı zaman ve mantık, gerçek bir son. Türkçe doğal olmalı;
+   cümle sayısı eşitliği aranmaz.
+6. Eleştiriden geçemeyip yeniden yazılan her hikaye ikinci bir kontrol turundan geçer.
 
-**Üretim zamanı:** Build-time. Reading'ler `scripts/buildReadings.js` ile üretilip her seviyenin
-JSON'una `readings[]` dizisi olarak **gömülür**. Runtime'da hesaplama yoktur.
+Otomatik doğrulayıcı anlam (homograf) uyumunu denetleyemez; bu kontrol editör turunda yapılır.
 
-**Runtime okuma:** `utils/wordHelper.ts → getChapterReading(level, chapter)` yalnızca gömülü
-`readings[chapter-1]` kaydını okur. Şema: `{ title, text, translation }`.
+## Eski şablon sistemi
 
-**UI:** `app/reading.tsx` değişmedi — hâlâ `reading.title / text / translation` kullanır.
-
-**Veri kaynağı:**
-- POS (sözcük türü): `.cache/pos.json` (Datamuse `md=p`, build-only).
-- Tema havuzu, slot kalıpları, riskli fiiller, sayılamaz/fonksiyon/sayı kelime listeleri:
-  hepsi `scripts/buildReadings.js` içinde sabit (halüsinasyonsuz).
-
----
-
-## 2. Kabul Kriterleri
-
-`scripts/verifyReadings.js` (sayısal) + `scripts/auditReadings.js` (gramer) ikisi birden geçmeli:
-
-| Kriter | Hedef |
-|--------|-------|
-| 15 kelime kapsama | Her chapter'da 15 kelimenin TAMAMI text içinde geçer |
-| Boş reading | 0 |
-| Yasaklı jenerik kalıp | 0 (`This is a X that everyone knows` vb.) |
-| Riskli cümle | 0 (`I want to hurt right now` vb.) |
-| Kelime sayısı | 80–135 (hedef ~80-130) |
-| Cümle sayısı | 8–14 |
-| `a/an` + iyelik/ay-gün/selamlama | 0 |
-| `a` + sayılamaz isim | 0 (→ `some`) |
-| Sayı kelimesi sıfat slotunda | 0 (→ özel "num" kalıbı) |
-| Çift artikel | 0 |
-
-**Son durum:** 300 chapter, tüm kriterler **0 hata**.
-
----
-
-## 3. Bilinen Sınırlar
-
-Bunlar template sisteminin **doğal sınırıdır** (gramatik hata değil, tarz/anlam uyumu):
-
-- **Çerçeveli sahne ≠ tam akıcı hikaye.** Tema giriş/kapanış sahneyi kurar; ortadaki cümleler
-  aynı sahne içinde ama bağımsız gözlemlerdir. Gerçek bir yazarın hikaye akışı yoktur.
-- **POS-anlam uyumsuzluğu (nadir):** `The room looked priceless` gibi cümleler gramatik doğru
-  ama anlamca zorlama olabilir. Kelime gerçek bağlamı yerine gramatik slotuna göre yerleşir.
-  (Not: modal fiiller `ought/must/should...`, sayılar, fonksiyon kelimeleri özel kategorilere
-  alınarak en belirgin uyumsuzluklar giderildi.)
-- **Kelimeler temasız:** Bir chapter'da `dolphin, pea, continent` birlikte olabilir (shuffle
-  sonucu). Tek doğal olaya örmek imkânsız olduğu için sahne "çerçeve" olarak kalır.
-- **Tam doğal kalite için** AI/insan yazımı gerekir; bu, offline + halüsinasyonsuz + build-time
-  + 15-kelime-garantili olma hedefleriyle takas edilmiştir.
-
----
-
-## 4. Yeniden Üretmek İçin Script Sırası
-
-Reading'i sıfırdan yeniden üretmek gerekirse (örn. kelime verisi değişti):
-
-```bash
-# 1. (Gerekirse) POS verisi yoksa çek — .cache/pos.json üretir
-node scripts/fetchPOS.js
-
-# 2. Reading'leri üret ve JSON'lara göm
-node scripts/buildReadings.js
-
-# 3. Sayısal kriterleri doğrula
-node scripts/verifyReadings.js        # → "✅ TÜM READING KRİTERLERİ GEÇTİ"
-
-# 4. Gramer kalitesini doğrula
-node scripts/auditReadings.js         # → "✅ GRAMER DENETİMİ TEMİZ"
-```
-
-**Bağımlılık notu:** `buildReadings.js`, `.cache/pos.json`'a ihtiyaç duyar. Bu cache silinmişse
-önce `fetchPOS.js` çalıştırılmalıdır (internet gerektirir; ~4-5 dk).
-
-**Determinism:** Tema/kalıp seçimi sabit seed (`reading-{level}-{chapter}-v1`) ile yapılır.
-Aynı kelime girdisi her zaman aynı reading'i üretir → kullanıcı progress'i bozulmaz.
-Dağılımı bilerek değiştirmek için seed sonundaki `v1` → `v2` yapılabilir.
-
----
-
-## İlgili Dosyalar
-
-- `scripts/buildReadings.js` — reading generator (tema, slot, riskli fiil, kelime sınıfları)
-- `scripts/verifyReadings.js` — sayısal kabul kriteri doğrulaması
-- `scripts/auditReadings.js` — gramer kalite denetimi
-- `scripts/fetchPOS.js` — POS (sözcük türü) çekimi
-- `utils/wordHelper.ts` — `getChapterReading` (gömülü reading okuyucu)
-- `assets/data/{A1..C1}.json` — `readings[]` gömülü
+`scripts/buildReadings.js` ve `scripts/mergeContentShards.py` hikayelerin üzerine yazmaması için
+sırasıyla `--force` ve `--overwrite-readings` bayraklarının arkasına alındı.
