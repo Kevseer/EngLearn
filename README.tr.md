@@ -10,12 +10,13 @@ EngLearn, Oxford Word List'lerine (A1 → C1) dayalı İngilizce kelime öğrenm
 
 - **4.500 kelime**, 5 CEFR seviyesinde (A1, A2, B1, B2, C1) — her seviye **60 chapter × 15 kelime**.
 - **Chapter başına 3 mini-tur:** 5 flashcard → eşleştirme (üç kez), ardından başarı ekranı ve bağlamsal okuma. Bilemediğin kartlar, bilene kadar tekrar gelir.
-- **Telaffuz (metin okuma):** kelimeleri, örnek cümleleri ve hikayelerin tamamını dinle; US/UK aksanı ve yavaş mod (`expo-speech` ile cihazın ses motoru).
+- **Telaffuz (metin okuma):** kelimeleri, örnek cümleleri ve hikayelerin tamamını dinle; yavaş mod ve US/UK aksan butonu (`expo-speech` ile cihazın ses motoru; buton yalnızca cihaz hem en-US hem en-GB sesi listeliyorsa görünür).
 - **Günlük hedef:** günde 10 / 15 / 30 / 45 farklı kelime; ana ekranda ilerleme çubuğu.
 - **Geri alma:** yanlışlıkla yapılan swipe, hem çalışmada hem tekrarda geri alınabilir.
 - **Kelime tabanlı seviye tespit testi (Find My Level)** — 100 soruluk lokal bank, her seviyeden 2 soru ile dengeli seçim.
 - **Zor kelimeler tekrar modu:** "Don't know" denen kelimeler birikir ve ana ekrandan, en çok hata yapılan önce gelecek şekilde tekrar edilir. "Got It" kelimeyi listeden çıkarır.
 - **Etkileşimli okuma:** her chapter'ın Türkçe çevirili kendi hikayesi var; vurgulu kelimeye dokununca anlamı ve telaffuzu gelir.
+- **Kaldığın yerden devam:** her chapter hangi aşamada kaldığını (flashcard, eşleştirme, success veya okuma), turda kalan kartları ve eşleşen çiftleri hatırlar. Yarım kalan chapter'lar listede işaretlenir.
 - **Chapter tamamlama takibi:** bitirilen chapter butonları yeşile döner, onay simgesi eklenir.
 - **Swipe UX:** tek seferlik öğretici overlay + ilk kartta ipucu + ekran butonları (`DON'T KNOW` / `UNDO` / `I KNOW`).
 - **Konfeti** kutlaması (chapter bitince).
@@ -130,6 +131,8 @@ components/
   SwipeCardDeck.tsx     Gesture tabanlı, geri almalı swipe destesi
   FlashcardItem.tsx     Flashcard yüzleri + ses kontrolleri
 
+content/              300 okuma parçasının kaynağı (pilot + batches) ve yazım notları
+
 assets/
   bee.png               Ana ekran illüstrasyonu
   images/               Uygulama ikonları, splash, adaptive icon'lar
@@ -145,9 +148,10 @@ utils/
   wordHelper.ts         Chapter/grup yardımcıları, ID lookup, reading okuyucu
   placement.ts          Dengeli soru seçimi (2/seviye) + puanlama
   speech.ts             Metin okuma sarmalayıcısı
+  inflections.ts        Hikayede vurgulama için kelime biçimi eşleme (doğrulayıcı da kullanır)
   text.ts               Locale güvenli büyük/küçük harf (İ/I) + yerel tarih anahtarı
 
-hooks/                  Color scheme hook'u (root layout kullanıyor)
+hooks/                  use-can-toggle-accent (US/UK butonunu gösterir)
 scripts/                Veri pipeline'ı (aşağıda)
 android/                Native proje (expo prebuild ile üretilir, git'e girmez)
 ```
@@ -156,17 +160,19 @@ android/                Native proje (expo prebuild ile üretilir, git'e girmez)
 
 ## Veri Üretim Pipeline'ı (scripts/)
 
-Doğruluk kaynağı, `assets/data/` altındaki commit'lenmiş JSON'dur; uygulamayı çalıştırmak için hiçbir script gerekmez. v2.0'dan itibaren örnek cümleler ve okuma parçaları şablon çıktısı değil, tek tek yazılmış içeriktir.
+Uygulamayı çalıştırmak için hiçbir script gerekmez: yalnızca `assets/data/` altındaki commit'lenmiş JSON'u okur. v2.0'dan itibaren örnek cümleler ve okuma parçaları şablon çıktısı değil, tek tek yazılmış içeriktir. Hikayeleri `content/` altında düzenleyin, doğrulayın, sonra `applyReadings.js` ile veriye yazın (yazım kuralları: [READING_CHECKPOINT.md](READING_CHECKPOINT.md)).
 
-> ⚠️ `buildWords.js`, `shuffleWords.js`, `buildSentences.js` ve `buildReadings.js` v1 üretim akışına aittir. Yeniden çalıştırmak **v2 içeriğinin üzerine yazar**.
+> ⚠️ `buildWords.js`, `shuffleWords.js`, `buildSentences.js` ve `buildReadings.js` v1 üretim akışına aittir. Yeniden çalıştırmak **v2 içeriğinin üzerine yazar** (`buildReadings.js` `--force` ister; `mergeContentShards.py` reading'lere yalnızca `--overwrite-readings` ile dokunur).
 
 **Güncel (denetim ve bakım)**
 
 | Script | Amaç |
 |---|---|
+| `validateReadings.js` | Hikaye kontrolü: 15 hedef kelime, vurgulama ve sözcük türü uyumu, seviyeye göre uzunluk, yazım |
+| `applyReadings.js` | `content/` altındaki hikayeleri `assets/data/*.json` içine yazar |
 | `auditContentQuality.js` | Kelime, cümle, okuma ve placement verisinin kalite denetimi |
 | `verifyShuffle.js` | Her seviye 60×15, duplicate yok, baş harfler karışık |
-| `verifyReadings.js`, `auditReadings.js`, `auditSynonyms.js` | Reading ve synonym/antonym kontrolleri (v1 için yazıldı) |
+| `auditSynonyms.js` | Synonym/antonym kontrolü (internet gerekir: Datamuse API'ye sorgu atar) |
 | `buildPlacement.js` | Placement bankını kelime verisinden yeniden üretir |
 | `repairOxfordMeanings.py` | Türkçe anlam ve sözcük türlerini Oxford PDF'lerinden yeniden çıkarır (PyMuPDF gerekir) |
 | `exportShards.py`, `mergeContentShards.py` | Kelimeleri parçalar halinde dışa aktarır, yazılan cümle/reading'leri geri birleştirir (parça dosyaları `.cache/` altında, repoda yok) |
@@ -180,8 +186,7 @@ Doğruluk kaynağı, `assets/data/` altındaki commit'lenmiş JSON'dur; uygulama
 | `shuffleWords.js` | Seed'li karıştırma (idempotent değil) |
 | `fetchPOS.js`, `fetchSynonyms.js` | Bir kerelik Datamuse çekimleri |
 | `buildSentences.js`, `buildReadings.js` | Şablon tabanlı cümle ve okuma parçaları |
-
-[READING_CHECKPOINT.md](READING_CHECKPOINT.md), v1'in şablon tabanlı reading sistemini anlatır ve tarihçe için saklanır.
+| `verifyReadings.js`, `auditReadings.js` | Şablon reading'lerinin kontrolleri; `verifyReadings.js` eski uzunluk sınırlarını kullanır ve güncel hikayelerde başarısız olur |
 
 ---
 
@@ -192,13 +197,14 @@ Doğruluk kaynağı, `assets/data/` altındaki commit'lenmiş JSON'dur; uygulama
 - `userLevel` — Find My Level'den önerilen seviye
 - `placementResult` — son test sonucu (cevaplar, puan, completedAt) — incelemek için
 - `completedChapters` — `{ 'A2-11': true, ... }` — yeşil chapter butonları için
+- `chapterProgress` — chapter bazında devam noktası (aşama, set, kalan ve bilinemeyen kartlar, eşleşen çiftler, skor sayaçları)
 - `failedWords` — `{ 'A1-12-3': 2, ... }` — review modu için
 - `streak`, `lastStreakDate` — art arda "I know" sayısı; hata yapınca veya yeni günde sıfırlanır
 - `dailyGoal`, `dailyWordsCount`, `dailyWordsDate`, `dailyLearnedIds` — günlük hedef ilerlemesi
 - `speechAccent`, `speechSlow` — telaffuz tercihleri
 - `hasSeenSwipeTutorial` — tek seferlik öğretici bayrağı
 
-Aktif chapter verisi (mevcut deste, grup indeksi, reading text) yalnızca RAM'de tutulur.
+Aktif chapter verisi (kelimeler, reading metni, mevcut beşli) RAM'de tutulur ve chapter açılınca JSON ile `chapterProgress`'ten yeniden kurulur.
 
 ---
 
